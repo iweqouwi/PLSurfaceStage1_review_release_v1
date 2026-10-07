@@ -1,0 +1,594 @@
+{
+  "contract_audit": {
+    "max_abs_AO_DM_target_electron_count_difference": 8.852978226059349e-07,
+    "max_abs_AO_NN_target_electron_count_difference": 0.0,
+    "same_dielectric_cavity_true_count": 300,
+    "same_effective_nuclei_and_orca_embedding_true_count": 300,
+    "same_fixed_ses_samples_true_count": 300,
+    "same_frozen_geometry_true_count": 300,
+    "same_pb_lattice_true_count": 300,
+    "state_audit_pass_count": 300,
+    "unique_model_deployment_count": 1
+  },
+  "integrity": {
+    "context_sample_total": 204418,
+    "core_sample_total": 203747,
+    "finite_metric_values": true,
+    "fmm_batching_configs": {
+      "chunk_16384_workers_1": 189,
+      "chunk_4096_workers_1": 14,
+      "chunk_65536_workers_1": 11,
+      "chunk_65536_workers_3": 77,
+      "chunk_8192_workers_1": 9
+    },
+    "metadata_count": 300,
+    "surface_sample_total": 408165,
+    "system_count": 300,
+    "system_metrics_rows": 900,
+    "unique_system_metrics_ids": 300
+  },
+  "method_config": {
+    "eps_in": 2.0,
+    "eps_out": 78.5,
+    "fmm_cic_spacing_angs": 0.25,
+    "fmm_eps": 1e-06,
+    "ionic_strength_m": 0.0,
+    "pb_h_angs": 1.0,
+    "pb_padding_angs": 12.0,
+    "reaction_becke_grid_level": 1,
+    "smooth_width_angs": 0.75
+  },
+  "paired_comparison": {
+    "all": {
+      "absolute_change_ci95_au": [
+        -0.0008404222154288711,
+        -0.0005859509048784262
+      ],
+      "absolute_change_pb_minus_vacuum_au": -0.0007040826554734214,
+      "implicit_pb_mae_mean_au": 0.006892575798619804,
+      "reaction_only_mae_mean_au": 0.0012971350084965954,
+      "reaction_only_mae_median_au": 0.0009529316804933594,
+      "relative_change_percent": -9.26832053498532,
+      "systems_with_pb_mae_equal_or_higher_than_vacuum": 40,
+      "systems_with_pb_mae_lower_than_vacuum": 260,
+      "vacuum_mae_mean_au": 0.007596658454093224
+    },
+    "context_5_to_8A": {
+      "absolute_change_ci95_au": [
+        -0.0007654961261982496,
+        -0.0004832274792506519
+      ],
+      "absolute_change_pb_minus_vacuum_au": -0.0006043158084436349,
+      "implicit_pb_mae_mean_au": 0.005226435063301164,
+      "reaction_only_mae_mean_au": 0.0010843162197709149,
+      "reaction_only_mae_median_au": 0.0007465716169718921,
+      "relative_change_percent": -10.36428792339742,
+      "systems_with_pb_mae_equal_or_higher_than_vacuum": 35,
+      "systems_with_pb_mae_lower_than_vacuum": 265,
+      "vacuum_mae_mean_au": 0.0058307508717448005
+    },
+    "core_le_5A": {
+      "absolute_change_ci95_au": [
+        -0.0009687069962174909,
+        -0.0006774848057965242
+      ],
+      "absolute_change_pb_minus_vacuum_au": -0.000820068500956839,
+      "implicit_pb_mae_mean_au": 0.008599282108785189,
+      "reaction_only_mae_mean_au": 0.001520061088581614,
+      "reaction_only_mae_median_au": 0.001139846013281467,
+      "relative_change_percent": -8.706210597030728,
+      "systems_with_pb_mae_equal_or_higher_than_vacuum": 48,
+      "systems_with_pb_mae_lower_than_vacuum": 252,
+      "vacuum_mae_mean_au": 0.009419350609742028
+    }
+  },
+  "paper_table_1": {
+    "description": "System-macro mean metrics; 95% CIs from 10,000 paired system-bootstrap resamples (seed 20260803).",
+    "rows": [
+      {
+        "implicit_pb_mae_au_ci95_high": 0.00778390048287367,
+        "implicit_pb_mae_au_ci95_low": 0.006197590556403293,
+        "implicit_pb_mae_au_mean": 0.006892575798619804,
+        "implicit_pb_p95_abs_au_ci95_high": 0.01933454671235244,
+        "implicit_pb_p95_abs_au_ci95_low": 0.015815599846690193,
+        "implicit_pb_p95_abs_au_mean": 0.0174198514707026,
+        "implicit_pb_pearson_r_ci95_high": 0.9968217789905006,
+        "implicit_pb_pearson_r_ci95_low": 0.9931725321160537,
+        "implicit_pb_pearson_r_mean": 0.9952911699196542,
+        "implicit_pb_rmse_au_ci95_high": 0.010069672990390858,
+        "implicit_pb_rmse_au_ci95_low": 0.008009550297464496,
+        "implicit_pb_rmse_au_mean": 0.008921042391272595,
+        "implicit_pb_sign_agreement_ci95_high": 0.9980805407708063,
+        "implicit_pb_sign_agreement_ci95_low": 0.9956990879539802,
+        "implicit_pb_sign_agreement_mean": 0.9970363348435682,
+        "implicit_pb_spearman_rho_ci95_high": 0.9966642171849764,
+        "implicit_pb_spearman_rho_ci95_low": 0.9946451323461485,
+        "implicit_pb_spearman_rho_mean": 0.9957775105434103,
+        "n_surface_points": 408165,
+        "n_systems": 300,
+        "pb_mae_lower_system_count": 260,
+        "pb_minus_vacuum_mae_au_ci95_high": -0.0005859509048784262,
+        "pb_minus_vacuum_mae_au_ci95_low": -0.0008404222154288711,
+        "pb_minus_vacuum_mae_au_mean": -0.0007040826554734214,
+        "pb_minus_vacuum_mae_percent": -9.26832053498532,
+        "reaction_only_mae_au_ci95_high": 0.0014497997780812835,
+        "reaction_only_mae_au_ci95_low": 0.001165668977172134,
+        "reaction_only_mae_au_mean": 0.0012971350084965954,
+        "region_key": "all",
+        "surface_region": "All ligand-facing SES",
+        "vacuum_mae_au_ci95_high": 0.008597668911408788,
+        "vacuum_mae_au_ci95_low": 0.0068180477709265976,
+        "vacuum_mae_au_mean": 0.007596658454093224,
+        "vacuum_p95_abs_au_ci95_high": 0.021135023296903407,
+        "vacuum_p95_abs_au_ci95_low": 0.017340577633461644,
+        "vacuum_p95_abs_au_mean": 0.019077165541533124,
+        "vacuum_pearson_r_ci95_high": 0.9937345561772608,
+        "vacuum_pearson_r_ci95_low": 0.989965480619217,
+        "vacuum_pearson_r_mean": 0.9921233079936779,
+        "vacuum_rmse_au_ci95_high": 0.011080044347528496,
+        "vacuum_rmse_au_ci95_low": 0.008775718815380674,
+        "vacuum_rmse_au_mean": 0.009793842997282193,
+        "vacuum_spearman_rho_ci95_high": 0.9921688634819384,
+        "vacuum_spearman_rho_ci95_low": 0.9898416317864691,
+        "vacuum_spearman_rho_mean": 0.9910809470876857
+      },
+      {
+        "implicit_pb_mae_au_ci95_high": 0.009597819040909533,
+        "implicit_pb_mae_au_ci95_low": 0.007784331694305621,
+        "implicit_pb_mae_au_mean": 0.008599282108785189,
+        "implicit_pb_p95_abs_au_ci95_high": 0.020480021221054658,
+        "implicit_pb_p95_abs_au_ci95_low": 0.016883312114049018,
+        "implicit_pb_p95_abs_au_mean": 0.01854201368563336,
+        "implicit_pb_pearson_r_ci95_high": 0.996301394775793,
+        "implicit_pb_pearson_r_ci95_low": 0.9936334028961271,
+        "implicit_pb_pearson_r_mean": 0.9951209407411769,
+        "implicit_pb_rmse_au_ci95_high": 0.011420857363225656,
+        "implicit_pb_rmse_au_ci95_low": 0.00934138851247301,
+        "implicit_pb_rmse_au_mean": 0.010297711860959149,
+        "implicit_pb_sign_agreement_ci95_high": 0.9974920877072404,
+        "implicit_pb_sign_agreement_ci95_low": 0.9943032757125636,
+        "implicit_pb_sign_agreement_mean": 0.9960655212545796,
+        "implicit_pb_spearman_rho_ci95_high": 0.9958468638036515,
+        "implicit_pb_spearman_rho_ci95_low": 0.9935659646601723,
+        "implicit_pb_spearman_rho_mean": 0.994836001564362,
+        "n_surface_points": 203747,
+        "n_systems": 300,
+        "pb_mae_lower_system_count": 252,
+        "pb_minus_vacuum_mae_au_ci95_high": -0.0006774848057965242,
+        "pb_minus_vacuum_mae_au_ci95_low": -0.0009687069962174909,
+        "pb_minus_vacuum_mae_au_mean": -0.000820068500956839,
+        "pb_minus_vacuum_mae_percent": -8.706210597030728,
+        "reaction_only_mae_au_ci95_high": 0.0016771253115759393,
+        "reaction_only_mae_au_ci95_low": 0.0013741048512988148,
+        "reaction_only_mae_au_mean": 0.001520061088581614,
+        "region_key": "core_le_5A",
+        "surface_region": "Pocket core (ligand distance ≤5 Å)",
+        "vacuum_mae_au_ci95_high": 0.010499660106640558,
+        "vacuum_mae_au_ci95_low": 0.008536604778849545,
+        "vacuum_mae_au_mean": 0.009419350609742028,
+        "vacuum_p95_abs_au_ci95_high": 0.02230689767881483,
+        "vacuum_p95_abs_au_ci95_low": 0.018521663901411,
+        "vacuum_p95_abs_au_mean": 0.020278713058981022,
+        "vacuum_pearson_r_ci95_high": 0.9937288919274051,
+        "vacuum_pearson_r_ci95_low": 0.9911199210915633,
+        "vacuum_pearson_r_mean": 0.9925389429917281,
+        "vacuum_rmse_au_ci95_high": 0.012465549539839521,
+        "vacuum_rmse_au_ci95_low": 0.010221560169362875,
+        "vacuum_rmse_au_mean": 0.01124688474598477,
+        "vacuum_spearman_rho_ci95_high": 0.9920355456271044,
+        "vacuum_spearman_rho_ci95_low": 0.9897938441246207,
+        "vacuum_spearman_rho_mean": 0.9909663086167336
+      },
+      {
+        "implicit_pb_mae_au_ci95_high": 0.006090467295435274,
+        "implicit_pb_mae_au_ci95_low": 0.004582244487786347,
+        "implicit_pb_mae_au_mean": 0.005226435063301164,
+        "implicit_pb_p95_abs_au_ci95_high": 0.016390994755907193,
+        "implicit_pb_p95_abs_au_ci95_low": 0.0121066218419843,
+        "implicit_pb_p95_abs_au_mean": 0.013964533745517087,
+        "implicit_pb_pearson_r_ci95_high": 0.9975165085661731,
+        "implicit_pb_pearson_r_ci95_low": 0.9936068333008332,
+        "implicit_pb_pearson_r_mean": 0.9959032184095126,
+        "implicit_pb_rmse_au_ci95_high": 0.008160592439132558,
+        "implicit_pb_rmse_au_ci95_low": 0.005994106973481432,
+        "implicit_pb_rmse_au_mean": 0.006927222215053513,
+        "implicit_pb_sign_agreement_ci95_high": 0.998818158682748,
+        "implicit_pb_sign_agreement_ci95_low": 0.9959394088079992,
+        "implicit_pb_sign_agreement_mean": 0.9976431060865704,
+        "implicit_pb_spearman_rho_ci95_high": 0.9973190333379078,
+        "implicit_pb_spearman_rho_ci95_low": 0.9951012305471127,
+        "implicit_pb_spearman_rho_mean": 0.9963834162980804,
+        "n_surface_points": 204418,
+        "n_systems": 300,
+        "pb_mae_lower_system_count": 265,
+        "pb_minus_vacuum_mae_au_ci95_high": -0.0004832274792506519,
+        "pb_minus_vacuum_mae_au_ci95_low": -0.0007654961261982496,
+        "pb_minus_vacuum_mae_au_mean": -0.0006043158084436349,
+        "pb_minus_vacuum_mae_percent": -10.36428792339742,
+        "reaction_only_mae_au_ci95_high": 0.0012572744749649138,
+        "reaction_only_mae_au_ci95_low": 0.0009502150822106749,
+        "reaction_only_mae_au_mean": 0.0010843162197709149,
+        "region_key": "context_5_to_8A",
+        "surface_region": "Pocket context (5–8 Å)",
+        "vacuum_mae_au_ci95_high": 0.006836688814478097,
+        "vacuum_mae_au_ci95_low": 0.005079277155964727,
+        "vacuum_mae_au_mean": 0.0058307508717448005,
+        "vacuum_p95_abs_au_ci95_high": 0.01856814700611792,
+        "vacuum_p95_abs_au_ci95_low": 0.013355753151318938,
+        "vacuum_p95_abs_au_mean": 0.015560859427375368,
+        "vacuum_pearson_r_ci95_high": 0.9945665059584773,
+        "vacuum_pearson_r_ci95_low": 0.9904448081774236,
+        "vacuum_pearson_r_mean": 0.9927717929374641,
+        "vacuum_rmse_au_ci95_high": 0.009140206008226626,
+        "vacuum_rmse_au_ci95_low": 0.006622021526546822,
+        "vacuum_rmse_au_mean": 0.007695627249851691,
+        "vacuum_spearman_rho_ci95_high": 0.9927127767911708,
+        "vacuum_spearman_rho_ci95_low": 0.9896822246415917,
+        "vacuum_spearman_rho_mean": 0.9912928372290861
+      }
+    ]
+  },
+  "regions": {
+    "all": {
+      "ao_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005414911927163438,
+        "ci95_low": 0.0005234122858836825,
+        "mean": 0.000532369044561943
+      },
+      "bias_au": {
+        "ci95_high": 0.0023788815550712873,
+        "ci95_low": 0.0010109871330622015,
+        "mean": 0.0016645083538904496
+      },
+      "mae_au": {
+        "ci95_high": 0.00778390048287367,
+        "ci95_low": 0.006197590556403293,
+        "mean": 0.006892575798619804
+      },
+      "nn_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005048185139216947,
+        "ci95_low": 0.0004865904536528049,
+        "mean": 0.0004957166778757582
+      },
+      "p95_abs_au": {
+        "ci95_high": 0.01933454671235244,
+        "ci95_low": 0.015815599846690193,
+        "mean": 0.0174198514707026
+      },
+      "pearson_r": {
+        "ci95_high": 0.9968217789905006,
+        "ci95_low": 0.9931725321160537,
+        "mean": 0.9952911699196542
+      },
+      "reaction_pb_mae_au": {
+        "ci95_high": 0.0014497997780812835,
+        "ci95_low": 0.001165668977172134,
+        "mean": 0.0012971350084965954
+      },
+      "rmse_au": {
+        "ci95_high": 0.010069672990390858,
+        "ci95_low": 0.008009550297464496,
+        "mean": 0.008921042391272595
+      },
+      "sign_agreement": {
+        "ci95_high": 0.9980805407708063,
+        "ci95_low": 0.9956990879539802,
+        "mean": 0.9970363348435682
+      },
+      "solvation_minus_vacuum_mae_au": {
+        "ci95_high": -0.0005859509048784262,
+        "ci95_low": -0.0008404222154288711,
+        "mean": -0.0007040826554734214
+      },
+      "spearman_rho": {
+        "ci95_high": 0.9966642171849764,
+        "ci95_low": 0.9946451323461485,
+        "mean": 0.9957775105434103
+      },
+      "system_count": 300,
+      "vacuum_strict_mae_au": {
+        "ci95_high": 0.008597668911408788,
+        "ci95_low": 0.0068180477709265976,
+        "mean": 0.007596658454093224
+      }
+    },
+    "context_5_to_8A": {
+      "ao_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005414911927163438,
+        "ci95_low": 0.0005234122858836825,
+        "mean": 0.000532369044561943
+      },
+      "bias_au": {
+        "ci95_high": 0.0008867278369888524,
+        "ci95_low": 0.00028564393669318285,
+        "mean": 0.00057824861109854
+      },
+      "mae_au": {
+        "ci95_high": 0.006090467295435274,
+        "ci95_low": 0.004582244487786347,
+        "mean": 0.005226435063301164
+      },
+      "nn_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005048185139216947,
+        "ci95_low": 0.0004865904536528049,
+        "mean": 0.0004957166778757582
+      },
+      "p95_abs_au": {
+        "ci95_high": 0.016390994755907193,
+        "ci95_low": 0.0121066218419843,
+        "mean": 0.013964533745517087
+      },
+      "pearson_r": {
+        "ci95_high": 0.9975165085661731,
+        "ci95_low": 0.9936068333008332,
+        "mean": 0.9959032184095126
+      },
+      "reaction_pb_mae_au": {
+        "ci95_high": 0.0012572744749649138,
+        "ci95_low": 0.0009502150822106749,
+        "mean": 0.0010843162197709149
+      },
+      "rmse_au": {
+        "ci95_high": 0.008160592439132558,
+        "ci95_low": 0.005994106973481432,
+        "mean": 0.006927222215053513
+      },
+      "sign_agreement": {
+        "ci95_high": 0.998818158682748,
+        "ci95_low": 0.9959394088079992,
+        "mean": 0.9976431060865704
+      },
+      "solvation_minus_vacuum_mae_au": {
+        "ci95_high": -0.0004832274792506519,
+        "ci95_low": -0.0007654961261982496,
+        "mean": -0.0006043158084436349
+      },
+      "spearman_rho": {
+        "ci95_high": 0.9973190333379078,
+        "ci95_low": 0.9951012305471127,
+        "mean": 0.9963834162980804
+      },
+      "system_count": 300,
+      "vacuum_strict_mae_au": {
+        "ci95_high": 0.006836688814478097,
+        "ci95_low": 0.005079277155964727,
+        "mean": 0.0058307508717448005
+      }
+    },
+    "core_le_5A": {
+      "ao_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005414911927163438,
+        "ci95_low": 0.0005234122858836825,
+        "mean": 0.000532369044561943
+      },
+      "bias_au": {
+        "ci95_high": 0.003917680881822281,
+        "ci95_low": 0.0017348606686449749,
+        "mean": 0.0027809842049765325
+      },
+      "mae_au": {
+        "ci95_high": 0.009597819040909533,
+        "ci95_low": 0.007784331694305621,
+        "mean": 0.008599282108785189
+      },
+      "nn_fmm_vacuum_mae_au": {
+        "ci95_high": 0.0005048185139216947,
+        "ci95_low": 0.0004865904536528049,
+        "mean": 0.0004957166778757582
+      },
+      "p95_abs_au": {
+        "ci95_high": 0.020480021221054658,
+        "ci95_low": 0.016883312114049018,
+        "mean": 0.01854201368563336
+      },
+      "pearson_r": {
+        "ci95_high": 0.996301394775793,
+        "ci95_low": 0.9936334028961271,
+        "mean": 0.9951209407411769
+      },
+      "reaction_pb_mae_au": {
+        "ci95_high": 0.0016771253115759393,
+        "ci95_low": 0.0013741048512988148,
+        "mean": 0.001520061088581614
+      },
+      "rmse_au": {
+        "ci95_high": 0.011420857363225656,
+        "ci95_low": 0.00934138851247301,
+        "mean": 0.010297711860959149
+      },
+      "sign_agreement": {
+        "ci95_high": 0.9974920877072404,
+        "ci95_low": 0.9943032757125636,
+        "mean": 0.9960655212545796
+      },
+      "solvation_minus_vacuum_mae_au": {
+        "ci95_high": -0.0006774848057965242,
+        "ci95_low": -0.0009687069962174909,
+        "mean": -0.000820068500956839
+      },
+      "spearman_rho": {
+        "ci95_high": 0.9958468638036515,
+        "ci95_low": 0.9935659646601723,
+        "mean": 0.994836001564362
+      },
+      "system_count": 300,
+      "vacuum_strict_mae_au": {
+        "ci95_high": 0.010499660106640558,
+        "ci95_low": 0.008536604778849545,
+        "mean": 0.009419350609742028
+      }
+    }
+  },
+  "schema": "paired-pb-full300-final-analysis-v1",
+  "solver_audit": {
+    "ao_plus_nn_iterations_per_system": {
+      "max": 18,
+      "median": 14.0,
+      "min": 12
+    },
+    "interface_edge_count": {
+      "max": 2457288,
+      "median": 563484.5,
+      "min": 180242
+    },
+    "max_reported_residual": 9.998549281838376e-07,
+    "required_free_node_count": {
+      "max": 973818,
+      "median": 240442.5,
+      "min": 86422
+    }
+  },
+  "system_count": 300,
+  "tails": {
+    "all": [
+      {
+        "mae_au": 0.09850990083393428,
+        "pearson_r": 0.7891650373798147,
+        "reaction_pb_mae_au": 0.014533198679877764,
+        "sign_agreement": 0.870926517571885,
+        "system_id": "2feq_9_399_protein",
+        "vacuum_strict_mae_au": 0.11119445641660665
+      },
+      {
+        "mae_au": 0.04452654137078236,
+        "pearson_r": 0.8148451687368308,
+        "reaction_pb_mae_au": 0.007151183912136486,
+        "sign_agreement": 0.9498327759197325,
+        "system_id": "1vyw_20_325_protein",
+        "vacuum_strict_mae_au": 0.049738950131261686
+      },
+      {
+        "mae_au": 0.03042918466298696,
+        "pearson_r": 0.9528270440771153,
+        "reaction_pb_mae_au": 0.002323431840438964,
+        "sign_agreement": 0.9976931949250288,
+        "system_id": "1w1g_69_229_protein",
+        "vacuum_strict_mae_au": 0.03225302500231057
+      },
+      {
+        "mae_au": 0.02455623521222914,
+        "pearson_r": 0.9793051669993652,
+        "reaction_pb_mae_au": 0.004066830055510413,
+        "sign_agreement": 0.9595278246205734,
+        "system_id": "4lgu_12_307_protein",
+        "vacuum_strict_mae_au": 0.028496201636790223
+      },
+      {
+        "mae_au": 0.02235227079356481,
+        "pearson_r": 0.9854467627192561,
+        "reaction_pb_mae_au": 0.0020054002453459324,
+        "sign_agreement": 0.927765237020316,
+        "system_id": "2o1c_65_260_protein",
+        "vacuum_strict_mae_au": 0.0240033995413889
+      },
+      {
+        "mae_au": 0.020140835621320706,
+        "pearson_r": 0.9952380777660262,
+        "reaction_pb_mae_au": 0.0020558889500022085,
+        "sign_agreement": 0.9992348890589136,
+        "system_id": "3gc4_13_414_protein",
+        "vacuum_strict_mae_au": 0.021021449862838597
+      }
+    ],
+    "context_5_to_8A": [
+      {
+        "mae_au": 0.09400379853191053,
+        "pearson_r": 0.8044012540172891,
+        "reaction_pb_mae_au": 0.018963344851158775,
+        "sign_agreement": 0.8070422535211268,
+        "system_id": "2feq_9_399_protein",
+        "vacuum_strict_mae_au": 0.11169943834206954
+      },
+      {
+        "mae_au": 0.04860947752473507,
+        "pearson_r": 0.7590576502299917,
+        "reaction_pb_mae_au": 0.007182705719355122,
+        "sign_agreement": 0.9158576051779935,
+        "system_id": "1vyw_20_325_protein",
+        "vacuum_strict_mae_au": 0.05524899628294247
+      },
+      {
+        "mae_au": 0.027446382983472118,
+        "pearson_r": 0.9796770552768286,
+        "reaction_pb_mae_au": 0.003981242070725712,
+        "sign_agreement": 0.9466666666666667,
+        "system_id": "4lgu_12_307_protein",
+        "vacuum_strict_mae_au": 0.031375932823133834
+      },
+      {
+        "mae_au": 0.01958966359309397,
+        "pearson_r": 0.9910721893760469,
+        "reaction_pb_mae_au": 0.00430620632181379,
+        "sign_agreement": 0.9987046632124352,
+        "system_id": "2xh5_26_388_protein",
+        "vacuum_strict_mae_au": 0.023123466281939304
+      },
+      {
+        "mae_au": 0.016069590303976238,
+        "pearson_r": 0.9885468619783766,
+        "reaction_pb_mae_au": 0.0032152686746199817,
+        "sign_agreement": 1.0,
+        "system_id": "4jx7_19_402_protein",
+        "vacuum_strict_mae_au": 0.018312945992942038
+      },
+      {
+        "mae_au": 0.01562295906614318,
+        "pearson_r": 0.9876630073221571,
+        "reaction_pb_mae_au": 0.0024670723293896656,
+        "sign_agreement": 0.9908350305498982,
+        "system_id": "6ipi_56_204_protein",
+        "vacuum_strict_mae_au": 0.017847206311110815
+      }
+    ],
+    "core_le_5A": [
+      {
+        "mae_au": 0.10231505388897655,
+        "pearson_r": 0.9104195676709906,
+        "reaction_pb_mae_au": 0.010792186357462687,
+        "sign_agreement": 0.9239766081871345,
+        "system_id": "2feq_9_399_protein",
+        "vacuum_strict_mae_au": 0.11076802723510465
+      },
+      {
+        "mae_au": 0.04495601114902984,
+        "pearson_r": 0.9058550370058787,
+        "reaction_pb_mae_au": 0.0017787089976412974,
+        "sign_agreement": 1.0,
+        "system_id": "1w1g_69_229_protein",
+        "vacuum_strict_mae_au": 0.04594143767954837
+      },
+      {
+        "mae_au": 0.03999757017480119,
+        "pearson_r": 0.8521771084989334,
+        "reaction_pb_mae_au": 0.00711621854614607,
+        "sign_agreement": 0.986159169550173,
+        "system_id": "1vyw_20_325_protein",
+        "vacuum_strict_mae_au": 0.0436269661646914
+      },
+      {
+        "mae_au": 0.03329412889627314,
+        "pearson_r": 0.9898504584622597,
+        "reaction_pb_mae_au": 0.0026373007515400997,
+        "sign_agreement": 0.847953216374269,
+        "system_id": "2o1c_65_260_protein",
+        "vacuum_strict_mae_au": 0.03572697250222362
+      },
+      {
+        "mae_au": 0.028445652865728865,
+        "pearson_r": 0.9875187536032901,
+        "reaction_pb_mae_au": 0.004605546453008534,
+        "sign_agreement": 0.9734513274336283,
+        "system_id": "6ipi_56_204_protein",
+        "vacuum_strict_mae_au": 0.03300319653218848
+      },
+      {
+        "mae_au": 0.027888399277341155,
+        "pearson_r": 0.9949289827069785,
+        "reaction_pb_mae_au": 0.0022823160019020557,
+        "sign_agreement": 1.0,
+        "system_id": "3gc4_13_414_protein",
+        "vacuum_strict_mae_au": 0.0285122299111825
+      }
+    ]
+  }
+}

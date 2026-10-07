@@ -1,0 +1,52 @@
+# ============================================================
+# PLSurfaceStage1 review release v1 — Git 忽略规则
+# ============================================================
+
+# ---- Python 编译产物 / 缓存 ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- Python 打包 / 测试 / 类型检查缓存 ----
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.orig
+*.log

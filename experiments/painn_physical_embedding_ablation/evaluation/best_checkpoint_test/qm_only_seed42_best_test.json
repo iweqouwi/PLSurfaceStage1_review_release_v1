@@ -1,0 +1,29 @@
+{
+  "checkpoint": "models/extended_data_table_4/qm_only/seed42/checkpoint.pt",
+  "config": "experiments/painn_physical_embedding_ablation/configs/runs/qm_only_seed42.yaml",
+  "evaluated_at": "2026-08-08T17:28:37.025321+00:00",
+  "metrics": {
+    "current_public": {
+      "all": {
+        "abs_error": 52855.66067326069,
+        "nmape_percent": 0.41323906481215256,
+        "points": 67187568,
+        "reference": 12790576.974441528
+      },
+      "ge_0p1": {
+        "abs_error": 44352.10291296244,
+        "nmape_percent": 0.3689229319073076,
+        "points": 16650088,
+        "reference": 12022050.969741821
+      },
+      "lt_0p1": {
+        "abs_error": 8503.557628035545,
+        "nmape_percent": 1.1064762662703709,
+        "points": 50537480,
+        "reference": 768525.9853515625
+      }
+    }
+  },
+  "split": "test",
+  "systems": 6108
+}

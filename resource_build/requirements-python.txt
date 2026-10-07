@@ -1,0 +1,12 @@
+# Python-only supplements when AmberTools/OpenMM/ORCA are installed separately.
+# Keep NumPy below 2 because ParmEd 3.4.x calls NumPy APIs removed in NumPy 2.
+numpy>=1.24,<2
+scipy>=1.10
+h5py>=3.8
+pandas>=1.5
+parmed>=3.4,<4
+rdkit
+psutil>=5.9
+# The supported preparation paths use ParmEd directly.  The legacy
+# ``md_processor/h5_to_traj.py`` converter remains available for sites that
+# already have pytraj, but it is not required for the released workflow.

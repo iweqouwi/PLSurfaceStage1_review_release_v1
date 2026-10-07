@@ -1,0 +1,108 @@
+{
+  "schema": "iodine-delta-sad-ch3i-transfer-sanity-v1",
+  "definition": "Spherical-average comparison around iodine in one fixed CH3I geometry. The AE side is a FiniteNuc scalar-X2C Molden orbital density. This checks neutral-atom delta transfer and supports a compact gate; it is not a picture-change-corrected density, fitted training set, or general molecular accuracy claim.",
+  "method": "r2scan3c_def2_mtzvpp",
+  "coordinate_unit": "angstrom",
+  "density_unit": "electron/bohr^3",
+  "recommended_profile": "compact_0p35_0p50",
+  "unscaled_neutral_atom_transfer": {
+    "definition": "Shell-wise comparison of the unscaled neutral-I atomic delta with the molecular CH3I AE-minus-ECP delta. No gate and no 28-electron normalization are applied in these metrics.",
+    "shells": {
+      "0p00_0p20_angs": {
+        "inner_radius_angs": 0.0,
+        "outer_radius_angs": 0.2,
+        "comparison_kind": "unscaled_neutral_atom_delta_vs_molecular_AE_minus_ECP_delta",
+        "gate_applied": false,
+        "electron_count_normalization_applied": false,
+        "molecular_ae_minus_ecp_integral_electrons": 24.842614347048013,
+        "unscaled_neutral_atom_delta_integral_electrons": 24.84251337687015,
+        "signed_integral_error_electrons": -0.0001009701778613703,
+        "radial_l1_error_electrons": 0.00017974425174994963,
+        "neutral_atom_vs_molecular_delta_radial_nmae_pct": 0.000723531948928347
+      },
+      "0p20_0p30_angs": {
+        "inner_radius_angs": 0.2,
+        "outer_radius_angs": 0.3,
+        "comparison_kind": "unscaled_neutral_atom_delta_vs_molecular_AE_minus_ECP_delta",
+        "gate_applied": false,
+        "electron_count_normalization_applied": false,
+        "molecular_ae_minus_ecp_integral_electrons": 2.761242347949368,
+        "unscaled_neutral_atom_delta_integral_electrons": 2.7613455191074205,
+        "signed_integral_error_electrons": 0.00010317115805236199,
+        "radial_l1_error_electrons": 0.00010449074900846323,
+        "neutral_atom_vs_molecular_delta_radial_nmae_pct": 0.003784193339134578
+      },
+      "0p30_0p40_angs": {
+        "inner_radius_angs": 0.3,
+        "outer_radius_angs": 0.4,
+        "comparison_kind": "unscaled_neutral_atom_delta_vs_molecular_AE_minus_ECP_delta",
+        "gate_applied": false,
+        "electron_count_normalization_applied": false,
+        "molecular_ae_minus_ecp_integral_electrons": 0.259211597842294,
+        "unscaled_neutral_atom_delta_integral_electrons": 0.25971132897337323,
+        "signed_integral_error_electrons": 0.0004997311310792618,
+        "radial_l1_error_electrons": 0.0004997311310791886,
+        "neutral_atom_vs_molecular_delta_radial_nmae_pct": 0.19278887798192898
+      },
+      "0p40_0p50_angs": {
+        "inner_radius_angs": 0.4,
+        "outer_radius_angs": 0.5,
+        "comparison_kind": "unscaled_neutral_atom_delta_vs_molecular_AE_minus_ECP_delta",
+        "gate_applied": false,
+        "electron_count_normalization_applied": false,
+        "molecular_ae_minus_ecp_integral_electrons": 0.02479985869538773,
+        "unscaled_neutral_atom_delta_integral_electrons": 0.025044601347329384,
+        "signed_integral_error_electrons": 0.0002447426519416526,
+        "radial_l1_error_electrons": 0.0002568077779471694,
+        "neutral_atom_vs_molecular_delta_radial_nmae_pct": 1.0355211338156958
+      }
+    }
+  },
+  "gated_normalized_proxy": {
+    "definition": "Comparison of the deployable C2-gated, electron-count-normalized proxy with the molecular CH3I AE-minus-ECP delta."
+  },
+  "profiles": {
+    "compact_0p35_0p50": {
+      "inner_radius_angs": 0.35,
+      "outer_radius_angs": 0.5,
+      "comparison_kind": "gated_normalized_proxy_vs_molecular_AE_minus_ECP_delta",
+      "gate_applied": true,
+      "electron_count_normalization_applied": true,
+      "molecular_ae_minus_ecp_integral_electrons": 27.88786815657689,
+      "proxy_integral_electrons_on_sample_grid": 27.99995986576309,
+      "signed_integral_error_electrons": 0.11209170918619904,
+      "proxy_vs_molecular_delta_radial_nmae_pct": 0.515111369359723
+    },
+    "wide_0p40_0p60": {
+      "inner_radius_angs": 0.4,
+      "outer_radius_angs": 0.6,
+      "comparison_kind": "gated_normalized_proxy_vs_molecular_AE_minus_ECP_delta",
+      "gate_applied": true,
+      "electron_count_normalization_applied": true,
+      "molecular_ae_minus_ecp_integral_electrons": 27.89518642446562,
+      "proxy_integral_electrons_on_sample_grid": 27.999959884649332,
+      "signed_integral_error_electrons": 0.10477346018371136,
+      "proxy_vs_molecular_delta_radial_nmae_pct": 0.4331924713323025
+    }
+  },
+  "density_diagnostics": {
+    "ae_ch3i": {
+      "occupied_electrons": 62.0,
+      "trace_density_overlap_electrons": 62.00000002059111,
+      "basis_functions": 109,
+      "max_angular_cv_rho_gt_1e-12": 0.030594135024973993
+    },
+    "ecp_ch3i": {
+      "occupied_electrons": 34.0,
+      "trace_density_overlap_electrons": 34.000000017284826,
+      "basis_functions": 70,
+      "max_angular_cv_rho_gt_1e-12": 0.03620444012569645
+    }
+  },
+  "provenance": {
+    "ae_molden_sha256": "4dcd43b9cf573e68f9ede057108c0249e861d9785d18277ce4b62aa1e11b7127",
+    "ecp_molden_sha256": "f9ab68c5143c6432e275419367bfd72a5950a9ba13adb8c69c600bee3fb68de8",
+    "angular_directions": 256,
+    "geometry": "fixed geometry recorded in packaged ORCA inputs"
+  }
+}

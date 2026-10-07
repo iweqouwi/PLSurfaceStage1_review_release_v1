@@ -1,0 +1,18 @@
+
+
+extends: ../shared.yaml
+
+run:
+  seed: 3407
+  gpu_ids: [4]
+  master_port: 30408
+  log_dir: experiments/painn_physical_embedding_ablation/runs/qm_only_seed3407
+  initialization_checkpoint_path: experiments/painn_physical_embedding_ablation/initializations/seed3407.pt
+
+data:
+  loader_seed: 3407
+
+model:
+  qmmm_field:
+    field_input_mode: qm_only
+    field_transform_mode: asinh_rescaled

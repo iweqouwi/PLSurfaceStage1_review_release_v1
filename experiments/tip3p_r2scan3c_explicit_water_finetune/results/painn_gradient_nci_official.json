@@ -1,0 +1,21 @@
+{
+  "status": "official_frozen_cache_result",
+  "reconstruction": "copied from frozen 715-system cache metadata; no model was loaded or executed during release assembly",
+  "model": "PaiNN r2SCAN-3c color-head checkpoint",
+  "checkpoint": "models/tip3p_painn_color_archive/checkpoint.pt",
+  "checkpoint_sha256": "687e824ddb2fed424ad779885832c01277d7f96ede4b8028def1c50e81337900",
+  "reference_level": "TIP3P/r2SCAN-3c",
+  "audit_pdb_ids": 715,
+  "cached_audit_pdb_ids": 715,
+  "geometry_exclusions": [],
+  "source_metrics": "${PLSURFACE_DATA_ROOT}/test_caches/tip3p_r2scan3c_test_715/metadata/painn_nci_latest/metrics.json",
+  "source_metrics_sha256": "52e7cf147a25b9cee730ab017c16e89b136c616e91d4042fb416b5d604a645ff",
+  "gradient_magnitude_nmae_percent": 0.9195033948861372,
+  "gradient_vector_nmae_percent": 1.1630024681556277,
+  "nci_sign_accuracy_percent": 95.2089448420246,
+  "nci_positive_sign_accuracy_percent": 94.665902527338,
+  "nci_negative_sign_accuracy_percent": 95.66281070056345,
+  "nci_sign_accuracy_abs_lambda2_gt_tau_percent": 99.78693221220102,
+  "nci_sign_accuracy_abs_lambda2_gt_2tau_percent": 99.9439313886326,
+  "lambda2_tanh_tau_au": 0.001
+}

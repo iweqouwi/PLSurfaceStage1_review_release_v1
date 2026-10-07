@@ -1,0 +1,10 @@
+{
+  "hardware": "NVIDIA GeForce RTX 5090 (single GPU)",
+  "protocol": "density-only; 816 audited systems; at most 66000 canonical base+dense probes per system; compute_color=false; no autograd",
+  "models": {
+    "PaiNN (zero-shot)": {"systems": 816, "total_wall_seconds": 330.1143450719537, "mean_wall_seconds_per_system": 0.4045518934705315, "source": "r2scan3c_base_train_eval/results/inference_speed.json; identical base checkpoint and geometry cache"},
+    "ChargeE3Net (zero-shot)": {"systems": 816, "total_wall_seconds": 2838.5065334152896, "mean_wall_seconds_per_system": 3.478561928205012, "source": "r2scan3c_base_train_eval/results/inference_speed.json; identical base checkpoint and geometry cache"},
+    "PaiNN (fine-tuned)": {"systems": 816, "total_wall_seconds": 332.39598346612183, "mean_wall_seconds_per_system": 0.4073480189535807},
+    "ChargeE3Net (fine-tuned)": {"systems": 816, "total_wall_seconds": 2837.936125122069, "mean_wall_seconds_per_system": 3.477862898433908}
+  }
+}

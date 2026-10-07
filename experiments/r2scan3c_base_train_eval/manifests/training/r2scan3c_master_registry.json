@@ -1,0 +1,204 @@
+{
+  "audit_csv_sha256": "1f253d171e73a181324ed0915f1e4b5e45f693151a8e6c95a8cb062a80776fcb",
+  "conformation_count_strata": {
+    "1": {
+      "eligible_pdbs": 2329,
+      "train_pdbs": 2096,
+      "validation_pdbs": 233
+    },
+    "2": {
+      "eligible_pdbs": 2580,
+      "train_pdbs": 2322,
+      "validation_pdbs": 258
+    },
+    "3": {
+      "eligible_pdbs": 4291,
+      "train_pdbs": 3862,
+      "validation_pdbs": 429
+    }
+  },
+  "counts": {
+    "audit_excluded_pdb_groups": 76,
+    "audit_withheld_base_pdb_groups": 0,
+    "audit_withheld_base_records": 0,
+    "base_hdf5_pdb_groups": 9200,
+    "base_hdf5_records": 20362,
+    "eligible_pdb_groups_after_audit_exclusion": 9200,
+    "eligible_records_after_audit_exclusion": 20362,
+    "strict_common_test_pdb_groups": 740,
+    "train_pdb_groups": 8280,
+    "train_records": 18326,
+    "validation_pdb_groups": 920,
+    "validation_records": 2036
+  },
+  "coverage_json_sha256": "4cc1a853bf1e62b7702878796b9bab00b33fe05309b6ff623b88073accdf235e",
+  "created_at_utc": "2026-08-12T19:06:22.125303+00:00",
+  "data_root_uri": "${PLSURFACE_DATA_ROOT}/hdf5/r2scan3c_train",
+  "group_rule": "lowercase token before the first underscore in a HDF5 group name",
+  "inventory_sha256": "06b62a51e5c3aba141df654fe0eb83459748d14198ca2cb50a9b0356764c456d",
+  "inventory_source": "frozen_member_cache",
+  "leakage_policy": {
+    "audit_excluded_pdb_count": 76,
+    "audit_pdbs_are_not_training_indices": true,
+    "base_audit_overlap_is_withheld": true,
+    "base_training_hdf5_overlap_with_816_audit_pdbs": 0,
+    "strict_common_test_pdb_count": 740,
+    "unit_of_assignment": "PDB identifier"
+  },
+  "member_cache_shards": [
+    {
+      "bytes": 3805431063,
+      "member_cache": "qmfield_001.57eaffb20a35dbc4.members.json",
+      "member_count": 1000,
+      "members_sha256": "1b2724cb40faa383c49b582d55244084ead5c2aadd89bd939629eb5732e22161",
+      "shard": "qmfield_001.h5"
+    },
+    {
+      "bytes": 3835414127,
+      "member_cache": "qmfield_002.4f24656b911bdba5.members.json",
+      "member_count": 1000,
+      "members_sha256": "8859150d3f0741d7559523b5985bc90f62d0c47e7ad887394025abc9f4a82a7c",
+      "shard": "qmfield_002.h5"
+    },
+    {
+      "bytes": 3865700705,
+      "member_cache": "qmfield_003.0eafff5a58d16ccb.members.json",
+      "member_count": 1000,
+      "members_sha256": "2640debc5f7dd19be6ee9d6a54e1bd8aa24bdc898cac07b70e35b438c2f73b55",
+      "shard": "qmfield_003.h5"
+    },
+    {
+      "bytes": 3863089696,
+      "member_cache": "qmfield_004.c49ce63d4589245a.members.json",
+      "member_count": 1000,
+      "members_sha256": "97c952ca039f37ee055bebbd9552f8c77f4f1e40bf56ae33b1fe71aa57a82dfb",
+      "shard": "qmfield_004.h5"
+    },
+    {
+      "bytes": 3930090699,
+      "member_cache": "qmfield_005.2ad57ef07c592881.members.json",
+      "member_count": 1000,
+      "members_sha256": "cd3419b41c9733321071ee8fb529fc5fc2c0c1f7bd2feee3222ebceecf51cb76",
+      "shard": "qmfield_005.h5"
+    },
+    {
+      "bytes": 3903520215,
+      "member_cache": "qmfield_006.050252e1936ab8fc.members.json",
+      "member_count": 1000,
+      "members_sha256": "46606bbae83bd2c473d37d7f7f6f9f5af0e64893684b95e486b8abcf957877a6",
+      "shard": "qmfield_006.h5"
+    },
+    {
+      "bytes": 3921950215,
+      "member_cache": "qmfield_007.48ec9282b3a1ec7f.members.json",
+      "member_count": 1000,
+      "members_sha256": "6cf5e628a70e2d385e3c84150bb936ef078a3b58e3f74cd8a45057c6f313b06f",
+      "shard": "qmfield_007.h5"
+    },
+    {
+      "bytes": 3944348311,
+      "member_cache": "qmfield_008.b32db7d358103cd8.members.json",
+      "member_count": 1000,
+      "members_sha256": "240bfef6aca70ea1e17136fccb23849be052ac60e90f919caf803d25cf568fe3",
+      "shard": "qmfield_008.h5"
+    },
+    {
+      "bytes": 3973571050,
+      "member_cache": "qmfield_009.255ac686dc002014.members.json",
+      "member_count": 1000,
+      "members_sha256": "3887845d5a98027080a9159bc85e18af01247258484a609171bd2ef25cda0668",
+      "shard": "qmfield_009.h5"
+    },
+    {
+      "bytes": 3974178306,
+      "member_cache": "qmfield_010.4f64815bea411013.members.json",
+      "member_count": 1000,
+      "members_sha256": "97899872dfd8586a1aa1e8fe0b3d219de22aee5313733d93adad8a3e83eda06c",
+      "shard": "qmfield_010.h5"
+    },
+    {
+      "bytes": 3946982145,
+      "member_cache": "qmfield_011.31f1bf469f606ac8.members.json",
+      "member_count": 1000,
+      "members_sha256": "101fc127960565007043c133756e9d5703e9a98e4fe99afc2a38fb43c187c469",
+      "shard": "qmfield_011.h5"
+    },
+    {
+      "bytes": 3964527696,
+      "member_cache": "qmfield_012.1e420dd16b4528ba.members.json",
+      "member_count": 1000,
+      "members_sha256": "4b11b0f3b2f99df46e02b641d39298fc6eb5fec95ee3c948005ac179bcbaf79f",
+      "shard": "qmfield_012.h5"
+    },
+    {
+      "bytes": 3947219049,
+      "member_cache": "qmfield_013.0136d9b92425a3ef.members.json",
+      "member_count": 1000,
+      "members_sha256": "7f36f426d38a85832add03430ba04311b07dcd6a557c2f579724e9ab4341b95c",
+      "shard": "qmfield_013.h5"
+    },
+    {
+      "bytes": 3981016189,
+      "member_cache": "qmfield_014.1a5dfb3fa77fd512.members.json",
+      "member_count": 1000,
+      "members_sha256": "3ed5d2710fdaa73a487ca5ef74149874fd58a220adb95daac697c62104234159",
+      "shard": "qmfield_014.h5"
+    },
+    {
+      "bytes": 3947337536,
+      "member_cache": "qmfield_015.09d3b4d399dd685d.members.json",
+      "member_count": 1000,
+      "members_sha256": "58ffd10d6c4988f77dbff827d4b92eb4f95c3a62a94bcd9b6fa51edc773f9c5b",
+      "shard": "qmfield_015.h5"
+    },
+    {
+      "bytes": 3947846803,
+      "member_cache": "qmfield_016.80bf6da124ec78fd.members.json",
+      "member_count": 1000,
+      "members_sha256": "0f8b7c2242bcf24206fedd74e11d4c3aec24fdef9aa3813037d981fa80e46831",
+      "shard": "qmfield_016.h5"
+    },
+    {
+      "bytes": 3977801639,
+      "member_cache": "qmfield_017.12208c8a1ec961c6.members.json",
+      "member_count": 1000,
+      "members_sha256": "70eb0682f7cea12195bd74f13793731c79cc7513bb124b8cefff39912f5db44c",
+      "shard": "qmfield_017.h5"
+    },
+    {
+      "bytes": 3958479976,
+      "member_cache": "qmfield_018.0e25b15ea22b8565.members.json",
+      "member_count": 1000,
+      "members_sha256": "c57ab2a01b917b0e1125f4f658874242b4de3d0942dcbf6f87f802031e1f5642",
+      "shard": "qmfield_018.h5"
+    },
+    {
+      "bytes": 3924869636,
+      "member_cache": "qmfield_019.1f73d700e3110a74.members.json",
+      "member_count": 1000,
+      "members_sha256": "892c242e809281694a4a6b6b3688ecc1cabf20cbbb4ff806923168b632dd494b",
+      "shard": "qmfield_019.h5"
+    },
+    {
+      "bytes": 3950797735,
+      "member_cache": "qmfield_020.6e90f84d89d15440.members.json",
+      "member_count": 1000,
+      "members_sha256": "56d1143f3aea96f5b8317d1a881fbdc2f2a1ba7b15d54b933af9f12b4a71daec",
+      "shard": "qmfield_020.h5"
+    },
+    {
+      "bytes": 1421930948,
+      "member_cache": "qmfield_021.9500f72b8c51d03b.members.json",
+      "member_count": 362,
+      "members_sha256": "048640932e4de3deb09485fe8674b84f8a2e302d74adeccb70998f58583762cc",
+      "shard": "qmfield_021.h5"
+    }
+  ],
+  "member_cache_uri": "${PLSURFACE_MEMBER_CACHE_DIR}",
+  "reader_order": "sorted HDF5 shard filename, then sorted complete group name",
+  "schema": "plsurface-r2scan3c-release-split-v4",
+  "seed": 42,
+  "split_index_sha256": "67084dc2e293068a9bdacb4a1f203d8f381b28c93148ec168a2278f5a142dab0",
+  "usage_note": "This release split is for future retraining. It is not asserted to be the historical split used for the archived charge3net-3-500-4 or painn_r2scan3c_native_qmmm checkpoints.",
+  "validation_fraction_by_pdb": 0.1
+}

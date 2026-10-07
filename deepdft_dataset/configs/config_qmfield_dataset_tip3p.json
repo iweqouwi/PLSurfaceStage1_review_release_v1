@@ -1,0 +1,32 @@
+{
+  "_comment": "含 TIP3P 显式水 ORCA/r2SCAN-3c 波函数的生产配置；与默认配置递归合并。",
+  "paths": {
+    "data_dir": "/mnt/nas/hk/orca_TIP3P_r2scan3c_dir",
+    "output_dir": "/mnt/nas/hk/QMField_hdf5_TIP3P_r2scan3c",
+    "file_prefix": "qmfield_tip3p_r2scan3c_",
+    "manifest_name": "qmmm_region.json",
+    "build_missing_manifests": true,
+    "sto_table": "/home/hk/project/PLSurfaceStage1/data/free_atom_sto.h5"
+  },
+  "hardware": {
+    "num_cpu_workers": 8,
+    "gpu_ids": [0, 1, 2, 3],
+    "task_queue_size": 32,
+    "preloaded_task_queue_size": 8,
+    "write_queue_size": 12,
+    "preload_wavefunction_in_cpu": true,
+    "precompute_rho_pro_in_cpu": true,
+    "rho_grad_batch_size": 30000,
+    "hessian_batch_size": 10000,
+    "min_rho_grad_batch_size": 512,
+    "min_hessian_batch_size": 128
+  },
+  "sampling": {
+    "component_policy": "connected_components",
+    "target_total_points": 60000
+  },
+  "validation": {
+    "require_orca_count_match": true,
+    "wavefunction_manifest_coord_tolerance_angs": 0.001
+  }
+}

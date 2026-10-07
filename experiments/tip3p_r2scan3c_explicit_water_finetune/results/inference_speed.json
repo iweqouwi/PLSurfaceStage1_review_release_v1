@@ -1,0 +1,11 @@
+{
+  "schema": "plsurface-frozen-cache-inference-speed-v1",
+  "protocol": "full 715-system frozen evaluation records; timings are copied from cache metadata and are not measurements made during release assembly",
+  "hardware": "four-GPU frozen evaluation run; device model was not recorded in the retained metadata",
+  "models": {
+    "ChargeE3Net (fine-tuned)": {"systems": 715, "total_wall_seconds_across_shards": 6444.7354345321655, "max_shard_wall_seconds": 1636.3444075584412, "source": "metadata/charge3net_density_latest/metrics.json"},
+    "PaiNN (fine-tuned)": {"systems": 715, "total_wall_seconds_across_shards": 1584.1576840877533, "max_shard_wall_seconds": 435.7770268917084, "source": "metadata/painn_density_latest/metrics.json"},
+    "ChargeE3Net (base)": {"systems": 715, "total_wall_seconds_across_shards": 6472.773503780365, "max_shard_wall_seconds": 1640.0460169315338, "source": "metadata/charge3net_zero_shot_base/metrics.json"},
+    "PaiNN (base)": {"systems": 715, "timing_status": "not recorded in the retained PaiNN base cache metadata", "source": "metadata/release_cache_audit.json"}
+  }
+}

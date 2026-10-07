@@ -1,0 +1,41 @@
+{
+  "compact_composition": {
+    "base_checkpoint_sha256": "96e12f8cf9d8a4004af6ab61bbf73955944a1d56b10978d28bc20fd1dad18053",
+    "base_state_dict_sha256": "8a3317a59246ca377884cfa7dc6ebd6982c7fddf68f2987acc54bcaec0aa9b9c",
+    "color_head_checkpoint_sha256": "4142e260ca12772f92752e052527c3528c5757f3216fe7d149c1a7cd3ae57031",
+    "color_head_kind": "head_only",
+    "color_head_state_dict_sha256": "fccc102bbe48052a965eeaae6427c938a1ba766606e4efcca29d45ad9a3bdae3",
+    "composed_state_dict_sha256": "f40263bec2e82205be68aea825ee0e48c4318481e1bf4cb514ceff39ce1ea036",
+    "head_keys": [
+      "probe_readout.head_color.0.weight",
+      "probe_readout.head_color.0.bias",
+      "probe_readout.head_color.1.weight",
+      "probe_readout.head_color.1.bias",
+      "probe_readout.head_color.3.weight",
+      "probe_readout.head_color.3.bias",
+      "probe_readout.head_color.5.weight",
+      "probe_readout.head_color.5.bias"
+    ]
+  },
+  "exact_full_state_reconstruction": true,
+  "full_composition": {
+    "base_checkpoint_sha256": "96e12f8cf9d8a4004af6ab61bbf73955944a1d56b10978d28bc20fd1dad18053",
+    "base_state_dict_sha256": "8a3317a59246ca377884cfa7dc6ebd6982c7fddf68f2987acc54bcaec0aa9b9c",
+    "color_head_checkpoint_sha256": "5fbdddb757f22df89df599d4ab323d3b03924d6d6448e647e9983b6fd0f4651b",
+    "color_head_kind": "full_checkpoint",
+    "color_head_state_dict_sha256": "f40263bec2e82205be68aea825ee0e48c4318481e1bf4cb514ceff39ce1ea036",
+    "composed_state_dict_sha256": "f40263bec2e82205be68aea825ee0e48c4318481e1bf4cb514ceff39ce1ea036",
+    "head_keys": [
+      "probe_readout.head_color.0.weight",
+      "probe_readout.head_color.0.bias",
+      "probe_readout.head_color.1.weight",
+      "probe_readout.head_color.1.bias",
+      "probe_readout.head_color.3.weight",
+      "probe_readout.head_color.3.bias",
+      "probe_readout.head_color.5.weight",
+      "probe_readout.head_color.5.bias"
+    ]
+  },
+  "head_only_bytes": 536816,
+  "head_only_sha256": "4142e260ca12772f92752e052527c3528c5757f3216fe7d149c1a7cd3ae57031"
+}

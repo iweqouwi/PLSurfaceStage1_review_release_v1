@@ -1,0 +1,137 @@
+{
+  "schema": "qmfield-split-audit-v1",
+  "status": "pass",
+  "failures": [],
+  "data_root": "/home/data/hk/project/QMField_hdf5_TIP3P_r2scan3c",
+  "dataset_length": 7159,
+  "split_file": "experiments/tip3p_r2scan3c_explicit_water_finetune/manifests/training/split_applicability_domain_715.json",
+  "split_file_sha256": "2405ebf103206123aca5eb6e5b5206e8f8714e0ceaef6e51ce92ad68f3f477ff",
+  "split_manifest": "experiments/tip3p_r2scan3c_explicit_water_finetune/manifests/training/dataset_manifest_applicability_domain_715.json",
+  "split_manifest_sha256": "c0b22c87282ce987f0906274f4e93634d8f7cdbb568dc079c0040643c8279830",
+  "densitydata_order_matches_manifest": true,
+  "index_union_size": 7159,
+  "index_total_entries": 7159,
+  "pdb_group_overlaps": {
+    "train__validation": 0,
+    "train__test": 0,
+    "train__excluded": 0,
+    "validation__test": 0,
+    "validation__excluded": 0,
+    "test__excluded": 0
+  },
+  "partitions": {
+    "train": {
+      "systems": 5727,
+      "pdb_groups": 5727,
+      "base_probes": 343620000,
+      "nci_dense_probes": 34362000,
+      "total_probes": 377982000,
+      "qm_atoms": {
+        "min": 112,
+        "max": 779,
+        "mean": 484.0445259298062
+      },
+      "mm_charges": {
+        "min": 4224,
+        "max": 42092,
+        "mean": 9940.483149991269
+      },
+      "systems_containing_element": {
+        "1": 5727,
+        "6": 5727,
+        "7": 5695,
+        "8": 5727,
+        "9": 758,
+        "15": 408,
+        "16": 4034,
+        "17": 730,
+        "35": 154,
+        "53": 51
+      }
+    },
+    "validation": {
+      "systems": 716,
+      "pdb_groups": 716,
+      "base_probes": 42960000,
+      "nci_dense_probes": 4296000,
+      "total_probes": 47256000,
+      "qm_atoms": {
+        "min": 87,
+        "max": 775,
+        "mean": 471.3086592178771
+      },
+      "mm_charges": {
+        "min": 4615,
+        "max": 36140,
+        "mean": 9888.724860335196
+      },
+      "systems_containing_element": {
+        "1": 716,
+        "6": 716,
+        "7": 712,
+        "8": 716,
+        "9": 86,
+        "15": 49,
+        "16": 516,
+        "17": 90,
+        "35": 22,
+        "53": 9
+      }
+    },
+    "test": {
+      "systems": 715,
+      "pdb_groups": 715,
+      "base_probes": 42900000,
+      "nci_dense_probes": 4290000,
+      "total_probes": 47190000,
+      "qm_atoms": {
+        "min": 182,
+        "max": 774,
+        "mean": 530.020979020979
+      },
+      "mm_charges": {
+        "min": 4957,
+        "max": 32663,
+        "mean": 10485.388811188812
+      },
+      "systems_containing_element": {
+        "1": 715,
+        "6": 715,
+        "7": 714,
+        "8": 715,
+        "9": 134,
+        "15": 46,
+        "16": 549,
+        "17": 98,
+        "35": 18,
+        "53": 5
+      }
+    },
+    "excluded": {
+      "systems": 1,
+      "pdb_groups": 1,
+      "base_probes": 60000,
+      "nci_dense_probes": 6000,
+      "total_probes": 66000,
+      "qm_atoms": {
+        "min": 450,
+        "max": 450,
+        "mean": 450.0
+      },
+      "mm_charges": {
+        "min": 8732,
+        "max": 8732,
+        "mean": 8732.0
+      },
+      "systems_containing_element": {
+        "1": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "16": 1,
+        "35": 1
+      }
+    }
+  }
+}

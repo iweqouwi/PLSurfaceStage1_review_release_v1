@@ -1,0 +1,87 @@
+{
+  "cache": {
+    "all_values_finite": true,
+    "c_contiguous": true,
+    "dtype": "float32",
+    "files": 715,
+    "format": "one float32 NPY array per PDB",
+    "hdf5_pdb_coverage_identical": true,
+    "ordered_filename_nul_and_c_order_payload_sha256": "d1712b952b6f36584d3233b2cb556435fcfebec35542348d9741ed95ee56458a",
+    "path": "density/ChargeE3Net (base)",
+    "shape_per_file": [
+      66000
+    ],
+    "staging_to_destination_payload_sha256_match": true,
+    "systems": 715
+  },
+  "checkpoint": {
+    "config": "configs/release/r2scan3c/charge3net_density.yaml",
+    "epoch": 237,
+    "epochs_completed": 238,
+    "matched_state_keys": 297,
+    "path": "models/r2scan3c_charge3net_paper_archive/checkpoint.pt",
+    "sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65",
+    "step": 600149
+  },
+  "date": "2026-08-14",
+  "frozen_input": {
+    "hdf5": "hdf5/qmfield_tip3p_r2scan3c_test_715.h5",
+    "hdf5_sha256": "bc3b7f535b1f4e0592569b75569ecc3de8c5852d10accf8b3c791f19a2dacf98",
+    "local_verified_copy": "local byte-identical staging copy verified against frozen_hdf5_sha256"
+  },
+  "metric_recomputation": {
+    "destination_cache_path": "density/ChargeE3Net (base)",
+    "destination_npy_recomputation_passed": true,
+    "metric_schema": "density-npy-metrics-v1",
+    "metrics_match_online_accumulators": true,
+    "recomputed_from_each_reloaded_npy_against_frozen_hdf5": true
+  },
+  "metrics": {
+    "density_mae": 0.0014264352086106999,
+    "density_nmape_pct": 0.44733985070443283,
+    "density_pearson_r": 0.9999910496606498,
+    "density_rmse": 0.009240451164244748,
+    "density_spearman_r": 0.9999372666232411,
+    "rho_gt_0p1_density_nmape_pct": 0.4261843036072191,
+    "rho_lt_0p1_density_nmape_pct": 1.0575109675097212
+  },
+  "raw_output_stability": {
+    "public_density_nonfinite_points": 0,
+    "raw_gt100_points": 0,
+    "raw_gt7_points": 0,
+    "raw_max": 5.834285736083984,
+    "raw_min": -12.700675964355469,
+    "raw_nonfinite_points": 0
+  },
+  "run": {
+    "execution": "four disjoint local GPU shards (GPU IDs 0--3)",
+    "max_shard_wall_seconds": 1640.0460169315338,
+    "micro_batch": 2000,
+    "model_alias": "Charge3Net zero-shot",
+    "model_role": "ChargeE3Net (base)",
+    "partition": "test",
+    "probes_per_system": 0,
+    "sampling_seed": 42,
+    "selected_probes": 47190000,
+    "shard_system_counts": [
+      179,
+      179,
+      179,
+      178
+    ],
+    "systems": 715,
+    "total_wall_seconds_across_shards": 6472.773503780365,
+    "valid_density_points": 47189399
+  },
+  "schema": "plsurface-tip3p-charge3net-zero-shot-cache-audit-v1",
+  "source_metrics_sha256": "b2520f7e5ab774dc8d5d50b0ff57a1be39214e23b5b70078d9a5b9b266dc1362",
+  "status": "passed",
+  "system_nmape_distribution": {
+    "max_dataset_index": 199,
+    "max_pct": 0.8925988404387899,
+    "max_system": "3eka_182_TIP3P_complex",
+    "median_pct": 0.4370543137536384,
+    "p95_pct": 0.5892935756574744,
+    "p99_pct": 0.6688297624862791
+  }
+}

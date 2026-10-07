@@ -1,0 +1,867 @@
+{
+  "archive_disjointness": {
+    "archive_pdb_id_count": 9289,
+    "archive_pdb_ids_sha256": "e88aba38766dc5c80c0437e6eb045ef9254a100b37ccb2c211315b1a4157e335",
+    "complex_root": "/mnt/nas/hk/orca_gas_r2scan3c_complex_dir",
+    "directory_pdb_prefix_pattern": "^(?P<pdb>[0-9][A-Za-z0-9]{3})_",
+    "hash_method": "sha256(canonical JSON UTF-8 of sorted lower-case PDB ID array)",
+    "includes_noncanonical_pdb_prefixed_directories": true
+  },
+  "created_utc": "2026-07-29T19:11:10.155103+00:00",
+  "criteria": {
+    "allowed_qm_atomic_numbers": [
+      1,
+      6,
+      7,
+      8,
+      16
+    ],
+    "holo_anchor": "exactly one CIF HETATM component named MOL/LIG/UNL/UNK/DRG with a residue ID",
+    "one_system_per_pdb": true,
+    "pdb_disjoint_against": "every unambiguously PDB-prefixed directory in the current model-A complex root, including noncanonical *_results entries",
+    "protein_directory_pattern": "^(?P<pdb>[0-9][A-Za-z0-9]{3})_(?P<region>\\d+)_(?P<nominal_qm>\\d+)_protein$",
+    "protein_only": "all real QM PDB records are ATOM; no runtime QM ligand role",
+    "qm_real_atom_range_inclusive": [
+      200,
+      500
+    ],
+    "source_loader_preflight": "load_qmmm_system in-memory; no manifest written to NAS"
+  },
+  "development_exclusions": {
+    "pdb_id_count": 57,
+    "pdb_ids": [
+      "1c5q",
+      "1c8k",
+      "1ek1",
+      "1kv5",
+      "1mqg",
+      "1mqh",
+      "1my4",
+      "1n8v",
+      "1qb9",
+      "1xzx",
+      "2fwz",
+      "2g19",
+      "2nq7",
+      "2rox",
+      "2vtm",
+      "3bea",
+      "3dxh",
+      "3e81",
+      "3elj",
+      "3fdt",
+      "3hnb",
+      "3juq",
+      "3m1k",
+      "3pxq",
+      "3wnt",
+      "3zbx",
+      "4agm",
+      "4an9",
+      "4hv7",
+      "4i7p",
+      "4jve",
+      "4lop",
+      "4r18",
+      "4uw1",
+      "4x21",
+      "4ylj",
+      "5dqe",
+      "5mwh",
+      "5o1e",
+      "5oui",
+      "5t9w",
+      "5txy",
+      "5vfj",
+      "5w3i",
+      "5y0x",
+      "5yy4",
+      "5z1c",
+      "6afe",
+      "6cmr",
+      "6df2",
+      "6f5m",
+      "6f9r",
+      "6fzu",
+      "6gxg",
+      "6me4",
+      "6oyt",
+      "6q9y"
+    ],
+    "sources": {
+      "/home/data/hk/project/PLSurfaceStage1/manifests/surface_esp/pilot_30_per_model.json": [
+        "1c5q",
+        "1c8k",
+        "1ek1",
+        "1mqg",
+        "1mqh",
+        "1my4",
+        "1n8v",
+        "1qb9",
+        "1xzx",
+        "2fwz",
+        "2g19",
+        "2nq7",
+        "2rox",
+        "2vtm",
+        "3bea",
+        "3dxh",
+        "3e81",
+        "3elj",
+        "3fdt",
+        "3hnb",
+        "3juq",
+        "3pxq",
+        "3wnt",
+        "3zbx",
+        "4agm",
+        "4an9",
+        "4hv7",
+        "4i7p",
+        "4jve",
+        "4lop",
+        "4uw1",
+        "4x21",
+        "4ylj",
+        "5dqe",
+        "5mwh",
+        "5o1e",
+        "5oui",
+        "5t9w",
+        "5txy",
+        "5w3i",
+        "5y0x",
+        "5yy4",
+        "5z1c",
+        "6afe",
+        "6cmr",
+        "6df2",
+        "6f5m",
+        "6f9r",
+        "6fzu",
+        "6gxg",
+        "6me4",
+        "6oyt",
+        "6q9y"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/manifests/surface_esp/smoke_4gpu.json": [
+        "1kv5",
+        "2nq7",
+        "3hnb"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/1c5q_50_332_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "1c5q"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/1ek1_22_450_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "1ek1"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/1xzx_80_471_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "1xzx"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/2fwz_34_423_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "2fwz"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/2g19_56_326_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "2g19"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/2nq7_66_204_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "2nq7"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/2rox_87_340_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "2rox"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/2vtm_89_251_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "2vtm"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/3bea_26_444_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "3bea"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/3e81_44_256_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "3e81"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/3juq_79_359_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "3juq"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/3zbx_72_434_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "3zbx"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/4agm_87_219_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "4agm"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/4hv7_72_381_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "4hv7"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/4i7p_53_274_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "4i7p"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/4jve_27_365_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "4jve"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/5dqe_54_344_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "5dqe"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/5t9w_25_424_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "5t9w"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/5txy_50_228_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "5txy"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6afe_67_248_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6afe"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6cmr_17_443_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6cmr"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6df2_27_350_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6df2"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6f9r_85_491_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6f9r"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6fzu_16_394_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6fzu"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6gxg_87_218_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6gxg"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/A/6oyt_15_550_complex/ecp_consistent/protein_only_bound_unbound_common_surface/metadata.json": [
+        "6oyt"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_1c5q_50_332_complex.json": [
+        "1c5q"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_1ek1_22_450_complex.json": [
+        "1ek1"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_1xzx_80_471_complex.json": [
+        "1xzx"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_2fwz_34_423_complex.json": [
+        "2fwz"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_2g19_56_326_complex.json": [
+        "2g19"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_2nq7_66_204_complex.json": [
+        "2nq7"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_2rox_87_340_complex.json": [
+        "2rox"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_2vtm_89_251_complex.json": [
+        "2vtm"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_3bea_26_444_complex.json": [
+        "3bea"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_3e81_44_256_complex.json": [
+        "3e81"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_3juq_79_359_complex.json": [
+        "3juq"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_3zbx_72_434_complex.json": [
+        "3zbx"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_4agm_87_219_complex.json": [
+        "4agm"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_4hv7_72_381_complex.json": [
+        "4hv7"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_4i7p_53_274_complex.json": [
+        "4i7p"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_4jve_27_365_complex.json": [
+        "4jve"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_5dqe_54_344_complex.json": [
+        "5dqe"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_5t9w_25_424_complex.json": [
+        "5t9w"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_5txy_50_228_complex.json": [
+        "5txy"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6afe_67_248_complex.json": [
+        "6afe"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6cmr_17_443_complex.json": [
+        "6cmr"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6df2_27_350_complex.json": [
+        "6df2"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6f9r_85_491_complex.json": [
+        "6f9r"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6fzu_16_394_complex.json": [
+        "6fzu"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6gxg_87_218_complex.json": [
+        "6gxg"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/A_6oyt_15_550_complex.json": [
+        "6oyt"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_1c8k_58_298_complex.json": [
+        "1c8k"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_1mqg_43_349_complex.json": [
+        "1mqg"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_3hnb_13_192_complex.json": [
+        "3hnb"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_4jve_27_365_complex.json": [
+        "4jve"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_4x21_22_316_complex.json": [
+        "4x21"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_5mwh_21_327_complex.json": [
+        "5mwh"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_5w3i_72_346_complex.json": [
+        "5w3i"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_5y0x_45_475_complex.json": [
+        "5y0x"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/artifacts/_task_results/ecp_consistent/B_6f5m_53_238_complex.json": [
+        "6f5m"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/partial_aggregate.json": [
+        "1mqg",
+        "5t9w",
+        "6df2",
+        "6f5m",
+        "6f9r"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_pilot_90/partial_batch_summary.json": [
+        "1c5q",
+        "1c8k",
+        "1ek1",
+        "1mqg",
+        "1mqh",
+        "1my4",
+        "1n8v",
+        "1qb9",
+        "1xzx",
+        "2fwz",
+        "2g19",
+        "2nq7",
+        "2rox",
+        "2vtm",
+        "3bea",
+        "3dxh",
+        "3e81",
+        "3elj",
+        "3fdt",
+        "3hnb",
+        "3juq",
+        "3pxq",
+        "3wnt",
+        "3zbx",
+        "4agm",
+        "4an9",
+        "4hv7",
+        "4i7p",
+        "4jve",
+        "4lop",
+        "4uw1",
+        "4x21",
+        "4ylj",
+        "5dqe",
+        "5mwh",
+        "5o1e",
+        "5oui",
+        "5t9w",
+        "5txy",
+        "5w3i",
+        "5y0x",
+        "5yy4",
+        "5z1c",
+        "6afe",
+        "6cmr",
+        "6df2",
+        "6f5m",
+        "6f9r",
+        "6fzu",
+        "6gxg",
+        "6me4",
+        "6oyt",
+        "6q9y"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_validation/model_A_1c5q_50_332_all_electron_grid.json": [
+        "1c5q"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_validation/model_A_1c5q_50_332_ecp_mode_surface_comparison.json": [
+        "1c5q"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_validation/model_A_1c5q_50_332_ecp_validation.json": [
+        "1c5q"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_validation/model_A_1kv5_86_33_validation.json": [
+        "1kv5"
+      ],
+      "/home/data/hk/project/PLSurfaceStage1/reports/surface_esp_validation/model_B_4r18_29_28_validation.json": [
+        "4r18"
+      ],
+      "explicit_obvious_dev_ids": [
+        "1c5q",
+        "1kv5",
+        "2nq7",
+        "3m1k",
+        "4r18",
+        "5vfj"
+      ]
+    }
+  },
+  "integrity": {
+    "audit_content_sha256": "a89a05f63d99b0c2e9f64b756b93e87c605c02fe54ddfc67982bc6dcb52ed4e7",
+    "hash_method": "sha256(canonical JSON UTF-8, sorted keys, compact separators)",
+    "manifest_path": "/home/data/hk/project/PLSurfaceStage1/manifests/surface_esp/strict_unbound_300.json",
+    "manifest_sha256": "621b6bfc1874fa48d27a17a99aa0931061ecfd55859e8fd5654cf8ba5574a6f9"
+  },
+  "inventory": {
+    "all_pdb_prefixed_complex_pdb_ids_sha256": "e88aba38766dc5c80c0437e6eb045ef9254a100b37ccb2c211315b1a4157e335",
+    "all_pdb_prefixed_complex_pdb_ids_used_for_disjointness": 9289,
+    "canonical_complex_directories": 20360,
+    "canonical_complex_pdb_ids": 9202,
+    "canonical_protein_directories": 22466,
+    "complex_directories_total": 20546,
+    "excluded_archive_overlap_systems": 20845,
+    "excluded_dev_or_pilot_systems": 0,
+    "noncanonical_pdb_prefixed_complex_directories": 186,
+    "noncanonical_pdb_prefixed_complex_pdb_examples": [
+      "1a7x",
+      "1ezf",
+      "1ilq",
+      "1jif",
+      "1juj",
+      "2aof",
+      "2aoi",
+      "2fx9",
+      "2hmh",
+      "2jb6",
+      "2lbm",
+      "2pk5",
+      "2rjp",
+      "2v83",
+      "2y1n",
+      "3byu",
+      "3d91",
+      "3dda",
+      "3fdm",
+      "3g8e"
+    ],
+    "noncanonical_pdb_prefixed_complex_pdb_ids": 87,
+    "noncanonical_protein_directories": 96,
+    "noncanonical_protein_examples": [
+      "6guf_90_368_complex",
+      "6guk_60_366_complex",
+      "6hdn_85_307_complex",
+      "6hdq_83_335_complex",
+      "6hq3_47_341_complex",
+      "6hq3_78_365_complex",
+      "6hq4_45_421_complex",
+      "6hq4_63_365_complex",
+      "6i11_77_361_complex",
+      "6i13_63_372_complex",
+      "6ikm_7_434_complex",
+      "6jsn_3_464_complex",
+      "6jsn_79_468_complex",
+      "6jt3_14_408_complex",
+      "6jt3_94_357_complex",
+      "6ma4_56_401_complex",
+      "6ma5_90_331_complex",
+      "6maj_44_419_complex",
+      "6mck_21_278_complex",
+      "6mu3_13_283_complex"
+    ],
+    "post_disjoint_preflight_candidates": 1621,
+    "protein_directories_total": 22562
+  },
+  "quick_preflight": {
+    "failed": 321,
+    "failure_examples": {
+      "1aaq_18_561_protein": [
+        "qm_real_atoms_outside_200_500:561"
+      ],
+      "1aaq_96_581_protein": [
+        "qm_real_atoms_outside_200_500:581"
+      ],
+      "1bkj_12_515_protein": [
+        "qm_real_atoms_outside_200_500:515"
+      ],
+      "1ew8_86_175_protein": [
+        "qm_real_atoms_outside_200_500:175"
+      ],
+      "1fiv_24_677_protein": [
+        "qm_real_atoms_outside_200_500:677"
+      ],
+      "1fiv_76_612_protein": [
+        "qm_real_atoms_outside_200_500:612"
+      ],
+      "1fkn_52_588_protein": [
+        "qm_real_atoms_outside_200_500:588"
+      ],
+      "1h7a_43_171_protein": [
+        "qm_real_atoms_outside_200_500:171"
+      ],
+      "1h7a_95_141_protein": [
+        "qm_real_atoms_outside_200_500:141"
+      ],
+      "1hqh_12_127_protein": [
+        "qm_real_atoms_outside_200_500:127"
+      ],
+      "1hqh_57_111_protein": [
+        "qm_real_atoms_outside_200_500:111"
+      ],
+      "1jys_99_196_protein": [
+        "qm_real_atoms_outside_200_500:196"
+      ],
+      "1k6v_34_531_protein": [
+        "qm_real_atoms_outside_200_500:531"
+      ],
+      "1k6v_73_588_protein": [
+        "qm_real_atoms_outside_200_500:588"
+      ],
+      "1lxf_47_99_protein": [
+        "qm_real_atoms_outside_200_500:99"
+      ],
+      "1lyb_8_616_protein": [
+        "qm_real_atoms_outside_200_500:616"
+      ],
+      "1mrn_51_551_protein": [
+        "qm_real_atoms_outside_200_500:551"
+      ],
+      "1o0f_6_177_protein": [
+        "qm_real_atoms_outside_200_500:177"
+      ],
+      "1o0h_70_150_protein": [
+        "qm_real_atoms_outside_200_500:150"
+      ],
+      "1ols_82_501_protein": [
+        "qm_real_atoms_outside_200_500:501"
+      ],
+      "1q6k_67_191_protein": [
+        "qm_real_atoms_outside_200_500:191"
+      ],
+      "1vik_12_651_protein": [
+        "qm_real_atoms_outside_200_500:651"
+      ],
+      "1vik_39_669_protein": [
+        "qm_real_atoms_outside_200_500:669"
+      ],
+      "1vyg_16_558_protein": [
+        "qm_real_atoms_outside_200_500:558"
+      ],
+      "1w1d_4_187_protein": [
+        "qm_real_atoms_outside_200_500:187"
+      ],
+      "1w1d_79_187_protein": [
+        "qm_real_atoms_outside_200_500:187"
+      ],
+      "1xkk_33_545_protein": [
+        "qm_real_atoms_outside_200_500:545"
+      ],
+      "1xkk_5_555_protein": [
+        "qm_real_atoms_outside_200_500:555"
+      ],
+      "1xkk_69_516_protein": [
+        "qm_real_atoms_outside_200_500:516"
+      ],
+      "1xn2_29_705_protein": [
+        "qm_real_atoms_outside_200_500:705"
+      ],
+      "1xt3_74_193_protein": [
+        "qm_real_atoms_outside_200_500:193"
+      ],
+      "1zpa_27_523_protein": [
+        "qm_real_atoms_outside_200_500:523"
+      ],
+      "1zz3_14_121_protein": [
+        "qm_real_atoms_outside_200_500:121"
+      ],
+      "1zz3_56_130_protein": [
+        "qm_real_atoms_outside_200_500:130"
+      ],
+      "1zz3_64_174_protein": [
+        "qm_real_atoms_outside_200_500:174"
+      ],
+      "2aoh_53_676_protein": [
+        "qm_real_atoms_outside_200_500:676"
+      ],
+      "2b7f_46_675_protein": [
+        "qm_real_atoms_outside_200_500:675"
+      ],
+      "2b7f_66_636_protein": [
+        "qm_real_atoms_outside_200_500:636"
+      ],
+      "2b7f_87_673_protein": [
+        "qm_real_atoms_outside_200_500:673"
+      ],
+      "2b8l_54_543_protein": [
+        "qm_real_atoms_outside_200_500:543"
+      ],
+      "2b8l_89_605_protein": [
+        "qm_real_atoms_outside_200_500:605"
+      ],
+      "2bjm_93_194_protein": [
+        "qm_real_atoms_outside_200_500:194"
+      ],
+      "2ea2_15_159_protein": [
+        "qm_real_atoms_outside_200_500:159"
+      ],
+      "2ea2_54_146_protein": [
+        "qm_real_atoms_outside_200_500:146"
+      ],
+      "2ea2_91_152_protein": [
+        "qm_real_atoms_outside_200_500:152"
+      ],
+      "2euk_38_686_protein": [
+        "qm_real_atoms_outside_200_500:686"
+      ],
+      "2euk_9_668_protein": [
+        "qm_real_atoms_outside_200_500:668"
+      ],
+      "2i4d_19_513_protein": [
+        "qm_real_atoms_outside_200_500:513"
+      ],
+      "2i4d_39_525_protein": [
+        "qm_real_atoms_outside_200_500:525"
+      ],
+      "2i5f_61_193_protein": [
+        "qm_real_atoms_outside_200_500:193"
+      ],
+      "2j27_18_156_protein": [
+        "qm_real_atoms_outside_200_500:156"
+      ],
+      "2j27_28_104_protein": [
+        "qm_real_atoms_outside_200_500:104"
+      ],
+      "2j27_72_133_protein": [
+        "qm_real_atoms_outside_200_500:133"
+      ],
+      "2j7w_14_108_protein": [
+        "qm_real_atoms_outside_200_500:108"
+      ],
+      "2j7w_69_165_protein": [
+        "qm_real_atoms_outside_200_500:165"
+      ],
+      "2jnp_98_161_protein": [
+        "qm_real_atoms_outside_200_500:161"
+      ],
+      "2m0o_35_179_protein": [
+        "qm_real_atoms_outside_200_500:179"
+      ],
+      "2m0o_93_172_protein": [
+        "qm_real_atoms_outside_200_500:172"
+      ],
+      "2n27_72_160_protein": [
+        "qm_real_atoms_outside_200_500:160"
+      ],
+      "2ojf_67_517_protein": [
+        "qm_real_atoms_outside_200_500:517"
+      ],
+      "2ork_28_155_protein": [
+        "qm_real_atoms_outside_200_500:155"
+      ],
+      "2p0d_15_135_protein": [
+        "qm_real_atoms_outside_200_500:135"
+      ],
+      "2p0d_38_157_protein": [
+        "qm_real_atoms_outside_200_500:157"
+      ],
+      "2p0d_69_157_protein": [
+        "qm_real_atoms_outside_200_500:157"
+      ],
+      "2p4j_14_638_protein": [
+        "qm_real_atoms_outside_200_500:638"
+      ],
+      "2p4j_70_667_protein": [
+        "qm_real_atoms_outside_200_500:667"
+      ],
+      "2p4j_93_686_protein": [
+        "qm_real_atoms_outside_200_500:686"
+      ],
+      "2q95_33_122_protein": [
+        "qm_real_atoms_outside_200_500:122"
+      ],
+      "2qnn_27_524_protein": [
+        "qm_real_atoms_outside_200_500:524"
+      ],
+      "2qp6_93_146_protein": [
+        "qm_real_atoms_outside_200_500:146"
+      ],
+      "2qzl_13_645_protein": [
+        "qm_real_atoms_outside_200_500:645"
+      ],
+      "2qzl_56_547_protein": [
+        "qm_real_atoms_outside_200_500:547"
+      ],
+      "2qzl_96_647_protein": [
+        "qm_real_atoms_outside_200_500:647"
+      ],
+      "2qzx_4_521_protein": [
+        "qm_real_atoms_outside_200_500:521"
+      ],
+      "2v10_67_642_protein": [
+        "qm_real_atoms_outside_200_500:642"
+      ],
+      "2v11_36_528_protein": [
+        "qm_real_atoms_outside_200_500:528"
+      ],
+      "2v11_73_547_protein": [
+        "qm_real_atoms_outside_200_500:547"
+      ],
+      "2v11_84_536_protein": [
+        "qm_real_atoms_outside_200_500:536"
+      ],
+      "2v2c_0_86_protein": [
+        "qm_real_atoms_outside_200_500:86"
+      ],
+      "2v2c_18_56_protein": [
+        "qm_real_atoms_outside_200_500:56"
+      ],
+      "2v2c_85_87_protein": [
+        "qm_real_atoms_outside_200_500:87"
+      ],
+      "2v2v_83_166_protein": [
+        "qm_real_atoms_outside_200_500:166"
+      ],
+      "2v77_41_177_protein": [
+        "qm_real_atoms_outside_200_500:177"
+      ],
+      "2v77_81_160_protein": [
+        "qm_real_atoms_outside_200_500:160"
+      ],
+      "2v77_96_159_protein": [
+        "qm_real_atoms_outside_200_500:159"
+      ],
+      "2x6w_59_549_protein": [
+        "qm_real_atoms_outside_200_500:549"
+      ],
+      "2x85_85_552_protein": [
+        "qm_real_atoms_outside_200_500:552"
+      ],
+      "2y1g_6_198_protein": [
+        "qm_real_atoms_outside_200_500:198"
+      ],
+      "2y1g_72_186_protein": [
+        "qm_real_atoms_outside_200_500:186"
+      ],
+      "2y1g_99_24_protein": [
+        "qm_real_atoms_outside_200_500:24"
+      ],
+      "2yne_40_530_protein": [
+        "qm_real_atoms_outside_200_500:530"
+      ],
+      "3as2_83_157_protein": [
+        "qm_real_atoms_outside_200_500:157"
+      ],
+      "3as3_21_112_protein": [
+        "qm_real_atoms_outside_200_500:112"
+      ],
+      "3as3_44_150_protein": [
+        "qm_real_atoms_outside_200_500:150"
+      ],
+      "3as3_80_117_protein": [
+        "qm_real_atoms_outside_200_500:117"
+      ],
+      "3ce3_42_538_protein": [
+        "qm_real_atoms_outside_200_500:538"
+      ],
+      "3ckp_11_551_protein": [
+        "qm_real_atoms_outside_200_500:551"
+      ],
+      "3ckp_87_512_protein": [
+        "qm_real_atoms_outside_200_500:512"
+      ],
+      "3cr4_64_178_protein": [
+        "qm_real_atoms_outside_200_500:178"
+      ],
+      "3cr4_82_170_protein": [
+        "qm_real_atoms_outside_200_500:170"
+      ]
+    },
+    "failure_reason_counts": {
+      "qm_real_atoms_outside_200_500": 321
+    },
+    "passed": 1300
+  },
+  "roots": {
+    "complex_root": "/mnt/nas/hk/orca_gas_r2scan3c_complex_dir",
+    "protein_root": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir"
+  },
+  "runtime_loader_preflight": {
+    "failed": 0,
+    "failure_examples": {},
+    "failure_reason_counts": {},
+    "passed": 1300
+  },
+  "schema": "plsurface-strict-unbound-manifest-audit-v1",
+  "selection": {
+    "all_ordered": {
+      "charge_bins": {
+        "negative": 422,
+        "neutral": 147,
+        "positive": 222
+      },
+      "pdb_ids": 791,
+      "qm_size_bins": {
+        "200_299": 215,
+        "300_399": 356,
+        "400_500": 220
+      },
+      "sulfur_bins": {
+        "contains_s": 534,
+        "no_s": 257
+      },
+      "systems": 791
+    },
+    "primary": {
+      "charge_bins": {
+        "negative": 103,
+        "neutral": 94,
+        "positive": 103
+      },
+      "pdb_ids": 300,
+      "qm_size_bins": {
+        "200_299": 100,
+        "300_399": 99,
+        "400_500": 101
+      },
+      "sulfur_bins": {
+        "contains_s": 155,
+        "no_s": 145
+      },
+      "systems": 300
+    },
+    "primary_count": 300,
+    "reserve": {
+      "charge_bins": {
+        "negative": 319,
+        "neutral": 53,
+        "positive": 119
+      },
+      "pdb_ids": 491,
+      "qm_size_bins": {
+        "200_299": 115,
+        "300_399": 257,
+        "400_500": 119
+      },
+      "sulfur_bins": {
+        "contains_s": 379,
+        "no_s": 112
+      },
+      "systems": 491
+    },
+    "reserve_count": 491,
+    "seed": 20260730,
+    "target_technical_successes": 300
+  }
+}

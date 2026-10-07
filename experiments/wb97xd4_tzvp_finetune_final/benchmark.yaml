@@ -1,0 +1,40 @@
+# Generated from configs/release/catalog.yaml by tools/generate_release_specs.py; do not edit by hand.
+name: wB97X-D4/def2-TZVP zero-shot and fine-tuned density test
+data_dir: ${PLSURFACE_DATA_ROOT}/hdf5/qmfield_r2scan3c_wb97xd4_audit_816.h5
+audit_csv: ../shared_test_set/audit_816.csv
+results_dir: results
+cache_dir: ${PLSURFACE_DATA_ROOT}/test_caches/wb97xd4_audit_816_density/density
+batch_size: 4096
+truth_paths:
+- wb97xd4_def2_tzvp/base/rho_au
+- wb97xd4_def2_tzvp/nci_dense/rho_au
+models:
+- name: PaiNN (zero-shot)
+  config: ../../configs/release/r2scan3c/painn_density.yaml
+  checkpoint: ../../models/r2scan3c_painn_paper_archive/checkpoint.pt
+- name: ChargeE3Net (zero-shot)
+  config: ../../configs/release/r2scan3c/charge3net_density.yaml
+  checkpoint: ../../models/r2scan3c_charge3net_paper_archive/checkpoint.pt
+- name: PaiNN (fine-tuned)
+  config: ../../configs/release/wb97xd4/painn_density.yaml
+  checkpoint: ../../models/wb97xd4_painn_density_archive/checkpoint.pt
+- name: ChargeE3Net (fine-tuned)
+  config: ../../configs/release/wb97xd4/charge3net_density.yaml
+  checkpoint: ../../models/wb97xd4_charge3net_density_archive/checkpoint.pt
+scoring:
+  test_probes: 66000
+  iodine_core_radius_angs: 0.5
+  gfn2_core_threshold: 0.35
+  baselines:
+    r2SCAN-3c Full (Direct):
+    - labels/rho_au
+    - nci_dense/labels/rho_au
+    FMO2/r2SCAN-3c:
+    - fmo2_r2scan3c/base/rho_au
+    - fmo2_r2scan3c/nci_dense/rho_au
+    GFN2-xTB:
+    - gfn2_xtb/base/rho_au
+    - gfn2_xtb/nci_dense/rho_au
+    SAD(def2-TZVP):
+    - dm_sad_wb97xd4_def2_tzvp/base/rho_au
+    - dm_sad_wb97xd4_def2_tzvp/nci_dense/rho_au

@@ -1,0 +1,282 @@
+{
+  "ok_count": 4,
+  "ready": {
+    "0": {
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "device": "0",
+      "event": "ready",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "rank": 0
+    },
+    "1": {
+      "affinity": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "device": "1",
+      "event": "ready",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "rank": 1
+    },
+    "2": {
+      "affinity": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "device": "2",
+      "event": "ready",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "rank": 2
+    },
+    "3": {
+      "affinity": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "device": "3",
+      "event": "ready",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "rank": 3
+    }
+  },
+  "records": [
+    {
+      "device": "1",
+      "elapsed_seconds": 904.6579272598028,
+      "finished_utc": "2026-08-02T17:13:55.257343+00:00",
+      "metrics": {
+        "all": {
+          "bias_au": -0.0031590498769115496,
+          "mae_au": 0.02455623521222914,
+          "max_abs_au": 0.11423895400053789,
+          "n": 1222,
+          "p95_abs_au": 0.05691881508658065,
+          "pearson_r": 0.9793051669993652,
+          "rmse_au": 0.03169637876412451,
+          "sign_agreement": 0.9595278246205734,
+          "sign_n": 1186,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9835321818237913
+        },
+        "context_5_to_8A": {
+          "bias_au": -0.00010230491699804445,
+          "mae_au": 0.027446382983472118,
+          "max_abs_au": 0.11423895400053789,
+          "n": 544,
+          "p95_abs_au": 0.07138514845473001,
+          "pearson_r": 0.9796770552768286,
+          "rmse_au": 0.034085040427772384,
+          "sign_agreement": 0.9466666666666667,
+          "sign_n": 525,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9843860784214338
+        },
+        "core_le_5A": {
+          "bias_au": -0.005611659402269879,
+          "mae_au": 0.022237296587515012,
+          "max_abs_au": 0.10117174948952964,
+          "n": 678,
+          "p95_abs_au": 0.05503968238256534,
+          "pearson_r": 0.9789732468057055,
+          "rmse_au": 0.02964095100006163,
+          "sign_agreement": 0.9697428139183056,
+          "sign_n": 661,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9826553038791893
+        }
+      },
+      "ok": true,
+      "output_dir": "/home/data/hk/project/PLSurfaceStage1/experiments/NN_recover_ESP_test/results/paired_pb_reaction_primary300_h100_grid1_cic025_20260801/systems/4lgu_12_307_protein",
+      "rank": 1,
+      "resumed": false,
+      "started_utc": "2026-08-02T16:58:50.599437+00:00",
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/4lgu_12_307_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/4lgu_12_307_protein",
+      "system_id": "4lgu_12_307_protein"
+    },
+    {
+      "device": "0",
+      "elapsed_seconds": 1781.631222417578,
+      "finished_utc": "2026-08-02T17:28:32.230536+00:00",
+      "metrics": {
+        "all": {
+          "bias_au": 0.00649629177213346,
+          "mae_au": 0.00724976085104484,
+          "max_abs_au": 0.022542441408792746,
+          "n": 1336,
+          "p95_abs_au": 0.016582895461614428,
+          "pearson_r": 0.9975494121592311,
+          "rmse_au": 0.008775147646468359,
+          "sign_agreement": 0.9992389649923896,
+          "sign_n": 1314,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9967590907954077
+        },
+        "context_5_to_8A": {
+          "bias_au": 0.0031950273616503564,
+          "mae_au": 0.004699716922387723,
+          "max_abs_au": 0.017617242933300442,
+          "n": 664,
+          "p95_abs_au": 0.01146544395476216,
+          "pearson_r": 0.9973672693768796,
+          "rmse_au": 0.0058630986817095505,
+          "sign_agreement": 1.0,
+          "sign_n": 663,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9965151525709547
+        },
+        "core_le_5A": {
+          "bias_au": 0.009758255415825099,
+          "mae_au": 0.009769447113884607,
+          "max_abs_au": 0.022542441408792746,
+          "n": 672,
+          "p95_abs_au": 0.01792637592098752,
+          "pearson_r": 0.998731029883768,
+          "rmse_au": 0.010914350120107696,
+          "sign_agreement": 0.9984639016897081,
+          "sign_n": 651,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9982282959531881
+        }
+      },
+      "ok": true,
+      "output_dir": "/home/data/hk/project/PLSurfaceStage1/experiments/NN_recover_ESP_test/results/paired_pb_reaction_primary300_h100_grid1_cic025_20260801/systems/2hvx_8_391_protein",
+      "rank": 0,
+      "resumed": false,
+      "started_utc": "2026-08-02T16:58:50.599399+00:00",
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/2hvx_8_391_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/2hvx_8_391_protein",
+      "system_id": "2hvx_8_391_protein"
+    },
+    {
+      "device": "1",
+      "elapsed_seconds": 1034.1477735796943,
+      "finished_utc": "2026-08-02T17:31:09.405556+00:00",
+      "metrics": {
+        "all": {
+          "bias_au": 0.003957072426691425,
+          "mae_au": 0.004443130161522601,
+          "max_abs_au": 0.018605231141736303,
+          "n": 983,
+          "p95_abs_au": 0.01272649332965287,
+          "pearson_r": 0.9984382740907441,
+          "rmse_au": 0.005890101405336934,
+          "sign_agreement": 1.0,
+          "sign_n": 952,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9980033754493016
+        },
+        "context_5_to_8A": {
+          "bias_au": 0.0023601073308832004,
+          "mae_au": 0.003083762085059789,
+          "max_abs_au": 0.01826688316403896,
+          "n": 538,
+          "p95_abs_au": 0.009055500741318515,
+          "pearson_r": 0.998811229781827,
+          "rmse_au": 0.004373635472531026,
+          "sign_agreement": 1.0,
+          "sign_n": 530,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9984449044400326
+        },
+        "core_le_5A": {
+          "bias_au": 0.005887785284095524,
+          "mae_au": 0.006086590892167527,
+          "max_abs_au": 0.018605231141736303,
+          "n": 445,
+          "p95_abs_au": 0.013860213994923952,
+          "pearson_r": 0.9979804914582852,
+          "rmse_au": 0.007315102865310609,
+          "sign_agreement": 1.0,
+          "sign_n": 422,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9971332041468586
+        }
+      },
+      "ok": true,
+      "output_dir": "/home/data/hk/project/PLSurfaceStage1/experiments/NN_recover_ESP_test/results/paired_pb_reaction_primary300_h100_grid1_cic025_20260801/systems/4or6_17_279_protein",
+      "rank": 1,
+      "resumed": false,
+      "started_utc": "2026-08-02T17:13:55.257836+00:00",
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/4or6_17_279_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/4or6_17_279_protein",
+      "system_id": "4or6_17_279_protein"
+    },
+    {
+      "device": "3",
+      "elapsed_seconds": 2263.716601487249,
+      "finished_utc": "2026-08-02T17:36:34.316026+00:00",
+      "metrics": {
+        "all": {
+          "bias_au": -0.0013035364336170447,
+          "mae_au": 0.004060855377651331,
+          "max_abs_au": 0.022298921988758033,
+          "n": 2144,
+          "p95_abs_au": 0.010779899371784479,
+          "pearson_r": 0.9989596600046436,
+          "rmse_au": 0.005287576154901365,
+          "sign_agreement": 0.9994903160040775,
+          "sign_n": 1962,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9988611262676077
+        },
+        "context_5_to_8A": {
+          "bias_au": 0.00021091741382228782,
+          "mae_au": 0.003065699495224011,
+          "max_abs_au": 0.022298921988758033,
+          "n": 996,
+          "p95_abs_au": 0.008414178343325612,
+          "pearson_r": 0.9989224993892482,
+          "rmse_au": 0.00417753245856807,
+          "sign_agreement": 1.0,
+          "sign_n": 881,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9987007702285882
+        },
+        "core_le_5A": {
+          "bias_au": -0.0026174702594442007,
+          "mae_au": 0.004924248460314754,
+          "max_abs_au": 0.02074084375741303,
+          "n": 1148,
+          "p95_abs_au": 0.01165289215757208,
+          "pearson_r": 0.9987103230395576,
+          "rmse_au": 0.006088843636794183,
+          "sign_agreement": 0.9990749306197965,
+          "sign_n": 1081,
+          "sign_threshold_au": 0.01,
+          "spearman_rho": 0.9984352160595453
+        }
+      },
+      "ok": true,
+      "output_dir": "/home/data/hk/project/PLSurfaceStage1/experiments/NN_recover_ESP_test/results/paired_pb_reaction_primary300_h100_grid1_cic025_20260801/systems/1k6c_79_500_protein",
+      "rank": 3,
+      "resumed": false,
+      "started_utc": "2026-08-02T16:58:50.599489+00:00",
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1k6c_79_500_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1k6c_79_500_protein",
+      "system_id": "1k6c_79_500_protein"
+    }
+  ],
+  "startup_failures": [],
+  "task_count": 14,
+  "updated_utc": "2026-08-02T17:36:34.316498+00:00"
+}

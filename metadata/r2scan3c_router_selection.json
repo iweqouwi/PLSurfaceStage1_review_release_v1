@@ -1,0 +1,832 @@
+{
+  "schema": "element-physics-data-trust-route-validation-selection-v2",
+  "selection_partition": "validation only",
+  "validation_files": [
+    "experiments/element_routed_safety_valve/data/validation_features.npz"
+  ],
+  "calibrated_sto": "experiments/element_routed_safety_valve/artifacts/calibrated_promolecular_references.json",
+  "calibrated_method_matched": "experiments/element_routed_safety_valve/artifacts/calibrated_method_matched_promolecular_references.json",
+  "primary_accuracy_range": "element-specific observed validation range beginning at r_norm=0.01; r_norm<0.01 stability-only",
+  "acceptance": {
+    "overall_rho_nmape_pct_lt": 5.0,
+    "worst_shell_rho_nmape_pct_lt": 10.0,
+    "worst_shell_grad_nmae_pct_lt": 15.0,
+    "effective_log_gt_88p7": 0,
+    "outside_identity": "exact"
+  },
+  "elements": {
+    "1": {
+      "atomic_number": 1,
+      "symbol": "H",
+      "choice": "identity_with_validation_outside_outlier_fallback",
+      "reason": "no physical prior has a validated contiguous dominance interval",
+      "validation_r_norm_max": 0.20000000298023224,
+      "raw_metrics": {
+        "points": 26624,
+        "rho_nmape_pct": 0.6022080507304244,
+        "grad_nmae_pct": 12.541997480349895,
+        "radial_grad_nmae_pct": 10.01024958661777,
+        "tangential_grad_nmae_pct": 18.33212014528707
+      }
+    },
+    "6": {
+      "atomic_number": 6,
+      "symbol": "C",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "calibrated_method_matched_promolecular",
+      "inner_radius_norm": 0.07000000029802322,
+      "outer_radius_norm": 0.09000000357627869,
+      "vdw_radius_angs": 1.7,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.20000000298023224,
+      "hybrid_metrics": {
+        "points": 26624,
+        "rho_nmape_pct": 0.12542356998133225,
+        "grad_nmae_pct": 0.25777774540492127,
+        "radial_grad_nmae_pct": 0.2430360843987731,
+        "tangential_grad_nmae_pct": 81.40632840858935
+      },
+      "worst_shell_rho_nmape_pct": 0.34338561502741655,
+      "worst_shell_grad_nmae_pct": 0.9969468961447576,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 8699,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 4075,
+        "residual_rmse": 0.0016032196741263742,
+        "residual_r2": 0.5313815333518479,
+        "residual_pearson_r": 0.7573168069700422,
+        "target_residual_rms": 0.0023419808219607508,
+        "predicted_residual_rms": 0.0012928177789100484
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 14336,
+          "rho_nmape_pct": 0.11912834498243809,
+          "grad_nmae_pct": 0.23302564624807,
+          "radial_grad_nmae_pct": 0.2186300804401291,
+          "tangential_grad_nmae_pct": 100.23032836826165
+        },
+        "core_raw": {
+          "points": 14336,
+          "rho_nmape_pct": 0.8830120005023012,
+          "grad_nmae_pct": 6.385032980452124,
+          "radial_grad_nmae_pct": 6.068840338586738,
+          "tangential_grad_nmae_pct": 2554.209722266933
+        },
+        "worst_shell_rho_nmape_pct": 0.2794799045127853,
+        "worst_shell_grad_nmae_pct": 0.3250978584386269,
+        "boundary_two_shells_pass": true,
+        "score": 0.03936071207969229
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 3,
+        "transition_radii_norm": [
+          0.07500000298023224,
+          0.07999999821186066,
+          0.08500000089406967
+        ],
+        "transition_metrics": {
+          "points": 4075,
+          "rho_nmape_pct": 0.23487425594328618,
+          "grad_nmae_pct": 0.6174447664527739,
+          "radial_grad_nmae_pct": 0.598590547049975,
+          "tangential_grad_nmae_pct": 72.39949655366122
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.09000000357627869,
+            "raw_rho_nmape_pct": 0.19520658030082838,
+            "physical_rho_nmape_pct": 0.26009604533273795,
+            "raw_grad_nmae_pct": 0.5295618293995515,
+            "physical_grad_nmae_pct": 0.543761426076833,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.0949999988079071,
+            "raw_rho_nmape_pct": 0.16814773744354844,
+            "physical_rho_nmape_pct": 0.27985698112587665,
+            "raw_grad_nmae_pct": 0.5824295076696391,
+            "physical_grad_nmae_pct": 0.5968324912914587,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "7": {
+      "atomic_number": 7,
+      "symbol": "N",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "method_matched_promolecular",
+      "inner_radius_norm": 0.08500000089406967,
+      "outer_radius_norm": 0.10999999940395355,
+      "vdw_radius_angs": 1.55,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.20000000298023224,
+      "hybrid_metrics": {
+        "points": 26624,
+        "rho_nmape_pct": 0.7831989199351298,
+        "grad_nmae_pct": 0.9823089173620607,
+        "radial_grad_nmae_pct": 0.9686351294760523,
+        "tangential_grad_nmae_pct": 90.01082521534778
+      },
+      "worst_shell_rho_nmape_pct": 0.9083652595096088,
+      "worst_shell_grad_nmae_pct": 2.420559246186514,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 5623,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 4135,
+        "residual_rmse": 0.005121547488566256,
+        "residual_r2": 0.5463962478383542,
+        "residual_pearson_r": 0.7614733897052399,
+        "target_residual_rms": 0.0076043637836062175,
+        "predicted_residual_rms": 0.004399826697109332
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 17408,
+          "rho_nmape_pct": 0.7932192013856997,
+          "grad_nmae_pct": 0.9778278324395674,
+          "radial_grad_nmae_pct": 0.966195156700974,
+          "tangential_grad_nmae_pct": 99.57564369906817
+        },
+        "core_raw": {
+          "points": 17408,
+          "rho_nmape_pct": 5.971809930834637,
+          "grad_nmae_pct": 86.77878277361219,
+          "radial_grad_nmae_pct": 82.4150742896267,
+          "tangential_grad_nmae_pct": 21579.06490895696
+        },
+        "worst_shell_rho_nmape_pct": 0.9083652595096088,
+        "worst_shell_grad_nmae_pct": 0.9900667699094278,
+        "boundary_two_shells_pass": true,
+        "score": 0.22383236243977778
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 3,
+        "transition_radii_norm": [
+          0.09000000357627869,
+          0.0949999988079071,
+          0.10000000149011612
+        ],
+        "transition_metrics": {
+          "points": 4135,
+          "rho_nmape_pct": 0.4794242783608589,
+          "grad_nmae_pct": 1.1546256226392448,
+          "radial_grad_nmae_pct": 1.0555072475427598,
+          "tangential_grad_nmae_pct": 72.99914872502038
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.10999999940395355,
+            "raw_rho_nmape_pct": 0.3385121609159721,
+            "physical_rho_nmape_pct": 1.3429174049188497,
+            "raw_grad_nmae_pct": 0.876996576253542,
+            "physical_grad_nmae_pct": 0.941329307734097,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.11999999731779099,
+            "raw_rho_nmape_pct": 0.3382742583424249,
+            "physical_rho_nmape_pct": 1.8889372449112816,
+            "raw_grad_nmae_pct": 0.8090166511518861,
+            "physical_grad_nmae_pct": 1.1951320758993809,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "8": {
+      "atomic_number": 8,
+      "symbol": "O",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "calibrated_method_matched_promolecular",
+      "inner_radius_norm": 0.054999999701976776,
+      "outer_radius_norm": 0.09000000357627869,
+      "vdw_radius_angs": 1.52,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.20000000298023224,
+      "hybrid_metrics": {
+        "points": 26624,
+        "rho_nmape_pct": 0.17976148121695537,
+        "grad_nmae_pct": 0.33546876347841265,
+        "radial_grad_nmae_pct": 0.23769704351659826,
+        "tangential_grad_nmae_pct": 87.23239137949132
+      },
+      "worst_shell_rho_nmape_pct": 0.41031229707851147,
+      "worst_shell_grad_nmae_pct": 1.802178711691638,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 8717,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 7185,
+        "residual_rmse": 0.0039817386561312815,
+        "residual_r2": 0.6915848665695665,
+        "residual_pearson_r": 0.8370768404097203,
+        "target_residual_rms": 0.007169764838066431,
+        "predicted_residual_rms": 0.005317212390409064
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 11264,
+          "rho_nmape_pct": 0.1602620814132406,
+          "grad_nmae_pct": 0.2804368167267856,
+          "radial_grad_nmae_pct": 0.18056611822609245,
+          "tangential_grad_nmae_pct": 99.13696718584318
+        },
+        "core_raw": {
+          "points": 11264,
+          "rho_nmape_pct": 1.3233336456535598,
+          "grad_nmae_pct": 9.526073650181608,
+          "radial_grad_nmae_pct": 9.077151841923145,
+          "tangential_grad_nmae_pct": 1048.8452595642802
+        },
+        "worst_shell_rho_nmape_pct": 0.37792469002506085,
+        "worst_shell_grad_nmae_pct": 0.38699341356117406,
+        "boundary_two_shells_pass": true,
+        "score": 0.050748204064433824
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 6,
+        "transition_radii_norm": [
+          0.05999999865889549,
+          0.06499999761581421,
+          0.07000000029802322,
+          0.07500000298023224,
+          0.07999999821186066,
+          0.08500000089406967
+        ],
+        "transition_metrics": {
+          "points": 7185,
+          "rho_nmape_pct": 0.3718771788575109,
+          "grad_nmae_pct": 0.8060841775747196,
+          "radial_grad_nmae_pct": 0.7158706994604994,
+          "tangential_grad_nmae_pct": 69.07715349727904
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.09000000357627869,
+            "raw_rho_nmape_pct": 0.267075617721884,
+            "physical_rho_nmape_pct": 0.8622960457847627,
+            "raw_grad_nmae_pct": 0.8774260166955745,
+            "physical_grad_nmae_pct": 1.0934288423920047,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.0949999988079071,
+            "raw_rho_nmape_pct": 0.2434698315692325,
+            "physical_rho_nmape_pct": 1.0266653572690574,
+            "raw_grad_nmae_pct": 0.8954932960686289,
+            "physical_grad_nmae_pct": 1.267697341138935,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "9": {
+      "atomic_number": 9,
+      "symbol": "F",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "central_method_matched_proatom",
+      "inner_radius_norm": 0.07000000029802322,
+      "outer_radius_norm": 0.11999999731779099,
+      "vdw_radius_angs": 1.47,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.20000000298023224,
+      "hybrid_metrics": {
+        "points": 26624,
+        "rho_nmape_pct": 0.25731285160842954,
+        "grad_nmae_pct": 0.3366414246719484,
+        "radial_grad_nmae_pct": 0.2485666074083594,
+        "tangential_grad_nmae_pct": 91.52609174167327
+      },
+      "worst_shell_rho_nmape_pct": 1.391568987013252,
+      "worst_shell_grad_nmae_pct": 4.072144841273203,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 4629,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 8148,
+        "residual_rmse": 0.011653629902355153,
+        "residual_r2": 0.7319536664502422,
+        "residual_pearson_r": 0.8672955064384666,
+        "target_residual_rms": 0.022509004397534754,
+        "predicted_residual_rms": 0.016319042592126885
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 14336,
+          "rho_nmape_pct": 0.2201161816686929,
+          "grad_nmae_pct": 0.2938414716210639,
+          "radial_grad_nmae_pct": 0.21574369742593466,
+          "tangential_grad_nmae_pct": 99.99998555859433
+        },
+        "core_raw": {
+          "points": 14336,
+          "rho_nmape_pct": 556.3417171967816,
+          "grad_nmae_pct": 303.965645655124,
+          "radial_grad_nmae_pct": 301.9688382660478,
+          "tangential_grad_nmae_pct": 12644.5122173994
+        },
+        "worst_shell_rho_nmape_pct": 0.6973529547914642,
+        "worst_shell_grad_nmae_pct": 0.7558837966024081,
+        "boundary_two_shells_pass": true,
+        "score": 0.06361266777514284
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 7,
+        "transition_radii_norm": [
+          0.07500000298023224,
+          0.07999999821186066,
+          0.08500000089406967,
+          0.09000000357627869,
+          0.0949999988079071,
+          0.10000000149011612,
+          0.10999999940395355
+        ],
+        "transition_metrics": {
+          "points": 8148,
+          "rho_nmape_pct": 1.0394812293064024,
+          "grad_nmae_pct": 1.459065245843043,
+          "radial_grad_nmae_pct": 1.0860946214462173,
+          "tangential_grad_nmae_pct": 73.38857904342663
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.11999999731779099,
+            "raw_rho_nmape_pct": 0.5101026675659343,
+            "physical_rho_nmape_pct": 3.767498325316966,
+            "raw_grad_nmae_pct": 1.5520700111134313,
+            "physical_grad_nmae_pct": 4.3034454260778645,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.14000000059604645,
+            "raw_rho_nmape_pct": 0.5512751452505181,
+            "physical_rho_nmape_pct": 4.846901083093375,
+            "raw_grad_nmae_pct": 2.7133367522525336,
+            "physical_grad_nmae_pct": 7.947515093803332,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "15": {
+      "atomic_number": 15,
+      "symbol": "P",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "calibrated_method_matched_promolecular",
+      "inner_radius_norm": 0.20000000298023224,
+      "outer_radius_norm": 0.2199999988079071,
+      "vdw_radius_angs": 1.8,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.6000000238418579,
+      "hybrid_metrics": {
+        "points": 46266,
+        "rho_nmape_pct": 0.03555010475057072,
+        "grad_nmae_pct": 0.05125609550597236,
+        "radial_grad_nmae_pct": 0.042853936380618046,
+        "tangential_grad_nmae_pct": 93.06560296214509
+      },
+      "worst_shell_rho_nmape_pct": 0.7405904215608818,
+      "worst_shell_grad_nmae_pct": 3.5535199711284697,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 17067,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 3089,
+        "residual_rmse": 0.001994818316152208,
+        "residual_r2": 0.588190674196201,
+        "residual_pearson_r": 0.8576993992160257,
+        "target_residual_rms": 0.0031085313990308655,
+        "predicted_residual_rms": 0.003859867986884863
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 26624,
+          "rho_nmape_pct": 0.03430449563471009,
+          "grad_nmae_pct": 0.05045158870512123,
+          "radial_grad_nmae_pct": 0.04207793079833427,
+          "tangential_grad_nmae_pct": 100.03232196112059
+        },
+        "core_raw": {
+          "points": 26624,
+          "rho_nmape_pct": 20.277476530904714,
+          "grad_nmae_pct": 49.98104654339956,
+          "radial_grad_nmae_pct": 49.95567688340866,
+          "tangential_grad_nmae_pct": 5196.343887698097
+        },
+        "worst_shell_rho_nmape_pct": 0.16687208568185136,
+        "worst_shell_grad_nmae_pct": 0.6007128448844604,
+        "boundary_two_shells_pass": true,
+        "score": 0.0102243383739501
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 2,
+        "transition_radii_norm": [
+          0.20499999821186066,
+          0.20999999344348907
+        ],
+        "transition_metrics": {
+          "points": 3089,
+          "rho_nmape_pct": 0.22683183619394273,
+          "grad_nmae_pct": 1.052708487484486,
+          "radial_grad_nmae_pct": 1.0433017548629875,
+          "tangential_grad_nmae_pct": 45.95167070248281
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.2199999988079071,
+            "raw_rho_nmape_pct": 0.39416838661886994,
+            "physical_rho_nmape_pct": 0.7388989481026614,
+            "raw_grad_nmae_pct": 0.908323690746545,
+            "physical_grad_nmae_pct": 1.4096442964598224,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.23000000417232513,
+            "raw_rho_nmape_pct": 0.49272026179131345,
+            "physical_rho_nmape_pct": 1.2837393103408614,
+            "raw_grad_nmae_pct": 1.5309587215648042,
+            "physical_grad_nmae_pct": 1.6522232170630882,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "16": {
+      "atomic_number": 16,
+      "symbol": "S",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "central_method_matched_proatom",
+      "inner_radius_norm": 0.20499999821186066,
+      "outer_radius_norm": 0.23000000417232513,
+      "vdw_radius_angs": 1.8,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.6000000238418579,
+      "hybrid_metrics": {
+        "points": 46808,
+        "rho_nmape_pct": 0.09605533551193168,
+        "grad_nmae_pct": 0.09771528949144881,
+        "radial_grad_nmae_pct": 0.07103160313224427,
+        "tangential_grad_nmae_pct": 98.71452141801075
+      },
+      "worst_shell_rho_nmape_pct": 0.8878568482661758,
+      "worst_shell_grad_nmae_pct": 5.228960393481172,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 16604,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 3072,
+        "residual_rmse": 0.003769673004936759,
+        "residual_r2": 0.7256299896792123,
+        "residual_pearson_r": 0.853944193966713,
+        "target_residual_rms": 0.007196732489242725,
+        "predicted_residual_rms": 0.005714362279161269
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 27648,
+          "rho_nmape_pct": 0.09509083709919562,
+          "grad_nmae_pct": 0.09725794284631427,
+          "radial_grad_nmae_pct": 0.07061222454749864,
+          "tangential_grad_nmae_pct": 100.00000478353037
+        },
+        "core_raw": {
+          "points": 27648,
+          "rho_nmape_pct": 20.465770464542892,
+          "grad_nmae_pct": 72.0963407487901,
+          "radial_grad_nmae_pct": 70.9873763163043,
+          "tangential_grad_nmae_pct": 16476.36362361694
+        },
+        "worst_shell_rho_nmape_pct": 0.4494137899255468,
+        "worst_shell_grad_nmae_pct": 0.9459600394942789,
+        "boundary_two_shells_pass": true,
+        "score": 0.025502030276260076
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 2,
+        "transition_radii_norm": [
+          0.20999999344348907,
+          0.2199999988079071
+        ],
+        "transition_metrics": {
+          "points": 3072,
+          "rho_nmape_pct": 0.3109548701085286,
+          "grad_nmae_pct": 0.9906165010319596,
+          "radial_grad_nmae_pct": 0.9338095594691839,
+          "tangential_grad_nmae_pct": 63.828899225646545
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.23000000417232513,
+            "raw_rho_nmape_pct": 0.37302381820438074,
+            "physical_rho_nmape_pct": 0.9813000984676398,
+            "raw_grad_nmae_pct": 1.1826922026608648,
+            "physical_grad_nmae_pct": 1.4078032069069935,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.23999999463558197,
+            "raw_rho_nmape_pct": 0.43048938512953394,
+            "physical_rho_nmape_pct": 1.4592338129414897,
+            "raw_grad_nmae_pct": 1.2949365128452144,
+            "physical_grad_nmae_pct": 1.9159252832410363,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "17": {
+      "atomic_number": 17,
+      "symbol": "Cl",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "central_method_matched_proatom",
+      "inner_radius_norm": 0.20499999821186066,
+      "outer_radius_norm": 0.25,
+      "vdw_radius_angs": 1.75,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.6000000238418579,
+      "hybrid_metrics": {
+        "points": 46990,
+        "rho_nmape_pct": 0.08869916602336482,
+        "grad_nmae_pct": 0.079813942867039,
+        "radial_grad_nmae_pct": 0.04473509060973522,
+        "tangential_grad_nmae_pct": 99.21466441446356
+      },
+      "worst_shell_rho_nmape_pct": 0.8434585335212781,
+      "worst_shell_grad_nmae_pct": 8.259401570938108,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 14764,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 5066,
+        "residual_rmse": 0.007251515815113419,
+        "residual_r2": 0.8139425773690853,
+        "residual_pearson_r": 0.9052818941548315,
+        "target_residual_rms": 0.016811454835401755,
+        "predicted_residual_rms": 0.013961868412704097
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 27648,
+          "rho_nmape_pct": 0.08748564027534943,
+          "grad_nmae_pct": 0.07919173142355852,
+          "radial_grad_nmae_pct": 0.044149422573112225,
+          "tangential_grad_nmae_pct": 99.99997723703801
+        },
+        "core_raw": {
+          "points": 27648,
+          "rho_nmape_pct": 18.29707910949848,
+          "grad_nmae_pct": 83.651795608397,
+          "radial_grad_nmae_pct": 79.6996782151707,
+          "tangential_grad_nmae_pct": 24268.824599875465
+        },
+        "worst_shell_rho_nmape_pct": 0.48453433196347584,
+        "worst_shell_grad_nmae_pct": 1.0617793678568257,
+        "boundary_two_shells_pass": true,
+        "score": 0.022776576816640456
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 4,
+        "transition_radii_norm": [
+          0.20999999344348907,
+          0.2199999988079071,
+          0.23000000417232513,
+          0.23999999463558197
+        ],
+        "transition_metrics": {
+          "points": 5066,
+          "rho_nmape_pct": 0.628221086220413,
+          "grad_nmae_pct": 1.782778240296381,
+          "radial_grad_nmae_pct": 1.6508285550661685,
+          "tangential_grad_nmae_pct": 56.14956829586837
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.25,
+            "raw_rho_nmape_pct": 0.4892622862105079,
+            "physical_rho_nmape_pct": 2.576462857803569,
+            "raw_grad_nmae_pct": 3.2257457200597086,
+            "physical_grad_nmae_pct": 3.4544362603517214,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.25999999046325684,
+            "raw_rho_nmape_pct": 0.4714174470129779,
+            "physical_rho_nmape_pct": 3.0859947985496206,
+            "raw_grad_nmae_pct": 3.0168580696680314,
+            "physical_grad_nmae_pct": 4.4560726138928315,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "35": {
+      "atomic_number": 35,
+      "symbol": "Br",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "central_method_matched_proatom",
+      "inner_radius_norm": 0.27000001072883606,
+      "outer_radius_norm": 0.3199999928474426,
+      "vdw_radius_angs": 1.85,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.6000000238418579,
+      "hybrid_metrics": {
+        "points": 47051,
+        "rho_nmape_pct": 0.03283577760236722,
+        "grad_nmae_pct": 0.035989564854629126,
+        "radial_grad_nmae_pct": 0.02093875761363395,
+        "tangential_grad_nmae_pct": 99.7808087567578
+      },
+      "worst_shell_rho_nmape_pct": 1.086051534260289,
+      "worst_shell_grad_nmae_pct": 3.907794752413946,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 8651,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 4056,
+        "residual_rmse": 0.01059799726719935,
+        "residual_r2": 0.6782132253842432,
+        "residual_pearson_r": 0.8520818571626437,
+        "target_residual_rms": 0.018682702913541665,
+        "predicted_residual_rms": 0.011833260468887758
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 34816,
+          "rho_nmape_pct": 0.032459237141095894,
+          "grad_nmae_pct": 0.035900324412975054,
+          "radial_grad_nmae_pct": 0.02085626652845926,
+          "tangential_grad_nmae_pct": 100.00024905167506
+        },
+        "core_raw": {
+          "points": 34816,
+          "rho_nmape_pct": 38.083342541857085,
+          "grad_nmae_pct": 112.82898985013134,
+          "radial_grad_nmae_pct": 112.29953299617567,
+          "tangential_grad_nmae_pct": 16326.679694289507
+        },
+        "worst_shell_rho_nmape_pct": 0.8019696475764347,
+        "worst_shell_grad_nmae_pct": 0.9179944824228318,
+        "boundary_two_shells_pass": true,
+        "score": 0.008885202389084183
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 3,
+        "transition_radii_norm": [
+          0.2800000011920929,
+          0.28999999165534973,
+          0.30000001192092896
+        ],
+        "transition_metrics": {
+          "points": 4056,
+          "rho_nmape_pct": 0.9404263137219598,
+          "grad_nmae_pct": 1.9335296990372874,
+          "radial_grad_nmae_pct": 1.762338329389166,
+          "tangential_grad_nmae_pct": 68.55021178955576
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.3199999928474426,
+            "raw_rho_nmape_pct": 0.5449286690361007,
+            "physical_rho_nmape_pct": 2.6228436633139625,
+            "raw_grad_nmae_pct": 2.0796177719921687,
+            "physical_grad_nmae_pct": 2.4028410063191834,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.3400000035762787,
+            "raw_rho_nmape_pct": 0.48902140312270426,
+            "physical_rho_nmape_pct": 3.3511401950161446,
+            "raw_grad_nmae_pct": 1.7706143956910483,
+            "physical_grad_nmae_pct": 3.607864354444002,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    },
+    "53": {
+      "atomic_number": 53,
+      "symbol": "I",
+      "choice": "C2_physics_data_trust_route",
+      "prior": "central_method_matched_proatom",
+      "inner_radius_norm": 0.3199999928474426,
+      "outer_radius_norm": 0.44999998807907104,
+      "vdw_radius_angs": 1.98,
+      "selection_partition": "validation only",
+      "validation_r_norm_max": 0.6000000238418579,
+      "hybrid_metrics": {
+        "points": 47085,
+        "rho_nmape_pct": 0.2807126390857715,
+        "grad_nmae_pct": 0.6132276666617893,
+        "radial_grad_nmae_pct": 0.43270682670744415,
+        "tangential_grad_nmae_pct": 95.85478886197386
+      },
+      "worst_shell_rho_nmape_pct": 1.557947698383447,
+      "worst_shell_grad_nmae_pct": 6.488622017232569,
+      "effective_log_gt_88p7": 0,
+      "outside_points": 3569,
+      "outside_max_abs_density_difference": 0.0,
+      "environment_transition": {
+        "points": 5089,
+        "residual_rmse": 0.01481676111045935,
+        "residual_r2": 0.7255676743348687,
+        "residual_pearson_r": 0.8546378179146384,
+        "target_residual_rms": 0.028283662468454637,
+        "predicted_residual_rms": 0.022204971187383883
+      },
+      "core_selection_evidence": {
+        "passes": true,
+        "core_prior": {
+          "points": 38912,
+          "rho_nmape_pct": 0.2564789085980574,
+          "grad_nmae_pct": 0.5813037535027219,
+          "radial_grad_nmae_pct": 0.40209231245031185,
+          "tangential_grad_nmae_pct": 99.99999860098934
+        },
+        "core_raw": {
+          "points": 38912,
+          "rho_nmape_pct": 17844.152900793055,
+          "grad_nmae_pct": 49696.97771319604,
+          "radial_grad_nmae_pct": 49489.15633358199,
+          "tangential_grad_nmae_pct": 941693.8742766302
+        },
+        "worst_shell_rho_nmape_pct": 0.6640017757016405,
+        "worst_shell_grad_nmae_pct": 3.153138175430161,
+        "boundary_two_shells_pass": true,
+        "score": 0.0900493652864596
+      },
+      "outer_selection_evidence": {
+        "passes": true,
+        "required_transition_shells": 2,
+        "transition_shells": 4,
+        "transition_radii_norm": [
+          0.3400000035762787,
+          0.36000001430511475,
+          0.3799999952316284,
+          0.4000000059604645
+        ],
+        "transition_metrics": {
+          "points": 5089,
+          "rho_nmape_pct": 1.1860536454589243,
+          "grad_nmae_pct": 2.2413311195211616,
+          "radial_grad_nmae_pct": 2.011839962826309,
+          "tangential_grad_nmae_pct": 66.44787823497953
+        },
+        "outer_dominance_pass": true,
+        "outer_dominance_shells": [
+          {
+            "r_norm": 0.44999998807907104,
+            "raw_rho_nmape_pct": 1.161178799312673,
+            "physical_rho_nmape_pct": 4.439373128986732,
+            "raw_grad_nmae_pct": 5.69470308147303,
+            "physical_grad_nmae_pct": 6.32715951037065,
+            "raw_pareto_dominates": true
+          },
+          {
+            "r_norm": 0.5,
+            "raw_rho_nmape_pct": 0.9572063210269566,
+            "physical_rho_nmape_pct": 5.750083470514534,
+            "raw_grad_nmae_pct": 6.488622017232569,
+            "physical_grad_nmae_pct": 9.903012575426398,
+            "raw_pareto_dominates": true
+          }
+        ]
+      }
+    }
+  }
+}

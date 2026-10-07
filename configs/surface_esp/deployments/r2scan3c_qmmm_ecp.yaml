@@ -1,0 +1,9 @@
+{
+  "schema": "plsurface-density-deployment-v1",
+  "name": "r2scan3c_qmmm_ecp",
+  "method": "r2scan-3c/QM-MM electrostatic embedding",
+  "checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+  "model_config": "experiments/element_routed_safety_valve/configs/router_safety.yaml",
+  "nuclear_treatment": "ecp_consistent",
+  "default_grid_level": 1
+}

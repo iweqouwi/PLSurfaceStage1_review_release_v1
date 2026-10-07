@@ -1,0 +1,20 @@
+name: pls-stage1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - ambertools=22
+  - openmm=8.2
+  - parmed=3.4
+  - pdbfixer
+  - numpy=1.26
+  - scipy
+  - h5py
+  - pandas
+  - rdkit
+  - psutil
+  - pip
+
+# ORCA is distributed separately by its vendor and is intentionally not listed
+# as a Conda dependency.  Put its bin directory on PATH before generating
+# ORCAFF files or use a local ORCA installation supplied by your site.

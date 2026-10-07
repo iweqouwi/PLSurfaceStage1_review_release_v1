@@ -1,0 +1,45 @@
+{
+  "schema": "plsurface-density-benchmark-v2",
+  "name": "TIP3P/r2SCAN-3c explicit-water density test (715-system applicability domain)",
+  "spec": "experiments/tip3p_r2scan3c_explicit_water_finetune/benchmark.yaml",
+  "spec_sha256": "f0aa170bdd2a160961a49471dd3e6142a4d21b4480fe34f4876b9fd17e4653e7",
+  "audit_csv": "experiments/tip3p_r2scan3c_explicit_water_finetune/test_set/audit_715.csv",
+  "audit_csv_sha256": "1191b8cd55b3820b762dfbe3d2d5234b28476bd97a70094cc89f64baf7a0b4d1",
+  "data_artifact": {
+    "path": "${PLSURFACE_DATA_ROOT}/hdf5/qmfield_tip3p_r2scan3c_test_715.h5",
+    "sha256": "bc3b7f535b1f4e0592569b75569ecc3de8c5852d10accf8b3c791f19a2dacf98",
+    "bytes": 3282205081,
+    "manifest": "${PLSURFACE_DATA_ROOT}/hdf5/qmfield_tip3p_r2scan3c_test_715.h5.manifest.json",
+    "manifest_sha256": "8eac62c8c4c8c2feb88817b5d5d406c4016baefcda666336c3a45a39ed6fa6b1"
+  },
+  "prediction_cache": {
+    "path": "${PLSURFACE_DATA_ROOT}/test_caches/tip3p_r2scan3c_test_715",
+    "release_cache_audit": "metadata/release_cache_audit.json",
+    "release_cache_audit_sha256": "5d8380176925c3d1793df5960c2e28be8d1c0e231b1f4162495b5108907dd5df",
+    "density_roles": {"ChargeE3Net (base)": 715, "ChargeE3Net (fine-tuned)": 715, "PaiNN (base)": 715, "PaiNN (fine-tuned)": 715}
+  },
+  "audit_pdb_ids": 715,
+  "cached_audited_systems": 715,
+  "coverage": {
+    "audit_systems": 715,
+    "common_scored_systems": 715,
+    "raw_common_points": 47190000,
+    "evaluated_common_points": 47189399,
+    "unavailable_for_common_scoring": [],
+    "mask": "density_valid with iodine exclusion radius 0.50 Angstrom",
+    "spearman": "exact global Spearman rank correlation from frozen cache metadata"
+  },
+  "model_artifacts": {
+    "ChargeE3Net (fine-tuned)": {"checkpoint": "models/tip3p_charge3net_density_archive/checkpoint_latest.pt", "checkpoint_sha256": "33034d085253c372de13b4c560003183e09ba6a72cfe0aec5320896c72e46bbc", "config": "configs/release/tip3p_r2scan3c/charge3net_density.yaml", "config_sha256": "9166b2b8d16fad3cb27665474c2445a1eacaef1cb66386e645b5b50bb354f5aa"},
+    "PaiNN (fine-tuned)": {"checkpoint": "models/tip3p_painn_density_archive/checkpoint_latest.pt", "checkpoint_sha256": "eedbdb042a85802ec1b5aa4e605b5afcdf032326f51fd86fa0725e63d281c910", "config": "configs/release/tip3p_r2scan3c/painn_density.yaml", "config_sha256": "ec3a87616f72c1496a991015ee7f9753b18f8134709433681feefda774b116e9"},
+    "ChargeE3Net (base)": {"checkpoint": "models/r2scan3c_charge3net_paper_archive/checkpoint.pt", "checkpoint_sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65", "config": "configs/release/r2scan3c/charge3net_density.yaml", "config_sha256": "71eaac99af9f472362fef63ac931b7d0e6433c6164c81948ada360bc9004dd9f"},
+    "PaiNN (base)": {"checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt", "checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b", "config": "configs/release/r2scan3c/painn_density.yaml", "config_sha256": "51e883c0b07b77cca9870f3a79d564ae9eb8ea9a63eca168230d4e68f8bd248f"}
+  },
+  "metrics": {
+    "ChargeE3Net (fine-tuned)": {"nmae_percent": 0.3835574193965407, "nmae_rho_lt_0p1_percent": 0.8245817175034299, "nmae_rho_gt_0p1_percent": 0.3682664460078518, "mae_au": 0.0012230517953844893, "rmse_au": 0.00853817353673234, "pearson": 0.9999926112466297, "spearman": 0.9999547985187388, "n_points": 47189399},
+    "PaiNN (fine-tuned)": {"nmae_percent": 0.32564561524012936, "nmae_rho_lt_0p1_percent": 0.7704501326832105, "nmae_rho_gt_0p1_percent": 0.3102235759815532, "mae_au": 0.0010383880854270837, "rmse_au": 0.03157638707152049, "pearson": 0.9998708626313845, "spearman": 0.9999456003020125, "n_points": 47189399},
+    "ChargeE3Net (base)": {"nmae_percent": 0.44733985070443283, "nmae_rho_lt_0p1_percent": 1.0575109675097212, "nmae_rho_gt_0p1_percent": 0.4261843036072191, "mae_au": 0.0014264352086106999, "rmse_au": 0.009240451164244748, "pearson": 0.9999910496606498, "spearman": 0.9999372666232411, "n_points": 47189399},
+    "PaiNN (base)": {"nmae_percent": 0.787565626, "nmae_rho_lt_0p1_percent": 2.277320703, "nmae_rho_gt_0p1_percent": 0.739649627, "mae_au": 0.002511627, "rmse_au": 0.141196001, "pearson": 0.997373668, "spearman": 0.999295152, "n_points": 47189399}
+  },
+  "created_at": "2026-08-19T10:44:26Z"
+}

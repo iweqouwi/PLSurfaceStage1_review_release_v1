@@ -1,0 +1,29 @@
+{
+  "checkpoint": "models/extended_data_table_4/full/seed3407/checkpoint.pt",
+  "config": "experiments/painn_physical_embedding_ablation/configs/runs/full_seed3407.yaml",
+  "evaluated_at": "2026-08-09T02:51:50.803369+00:00",
+  "metrics": {
+    "current_public": {
+      "all": {
+        "abs_error": 38515.222926199436,
+        "nmape_percent": 0.30112185715438466,
+        "points": 67187568,
+        "reference": 12790576.974441528
+      },
+      "ge_0p1": {
+        "abs_error": 33396.473250448704,
+        "nmape_percent": 0.2777934757929737,
+        "points": 16650088,
+        "reference": 12022050.969741821
+      },
+      "lt_0p1": {
+        "abs_error": 5118.749716967344,
+        "nmape_percent": 0.6660477088000831,
+        "points": 50537480,
+        "reference": 768525.9853515625
+      }
+    }
+  },
+  "split": "test",
+  "systems": 6108
+}

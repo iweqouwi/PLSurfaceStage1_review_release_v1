@@ -1,0 +1,16 @@
+{
+  "completed_system_count": 300,
+  "expected_system_count": 300,
+  "missing_system_ids": [],
+  "runner_alive": false,
+  "runner_pid": 4170950,
+  "schema": "paired-pb-finalization-monitor-v1",
+  "state": "completed_and_aggregated",
+  "updated_utc": "2026-08-03T03:07:59.926548+00:00",
+  "verification": {
+    "system_metrics_rows": 900,
+    "metadata_count": 300,
+    "aggregate_summary": "summary.json",
+    "final_analysis": "FINAL_FULL300_ANALYSIS.json"
+  }
+}

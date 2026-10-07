@@ -1,0 +1,17 @@
+
+extends: ../shared.yaml
+
+run:
+  seed: 2026
+  gpu_ids: [0]
+  master_port: 30226
+  log_dir: experiments/painn_physical_embedding_ablation/runs/full_seed2026
+  initialization_checkpoint_path: experiments/painn_physical_embedding_ablation/initializations/seed2026.pt
+
+data:
+  loader_seed: 2026
+
+model:
+  qmmm_field:
+    field_input_mode: full
+    field_transform_mode: asinh_rescaled

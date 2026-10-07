@@ -1,0 +1,204 @@
+{
+  "artifact_validation": {
+    "dg_inter_cube": {
+      "bytes": 2098527,
+      "grid_shape": [
+        56,
+        57,
+        49
+      ],
+      "name": "1a4w_697_TIP3P_complex_dg_inter.cube",
+      "sha256": "3fdbb04e717c4e8a9876f36c0d5e67bef3ba6791beb01c69e45848f5bd04a1b3",
+      "value_count": 156408
+    },
+    "npz": {
+      "bytes": 162848,
+      "name": "1a4w_697_TIP3P_complex_neural_nci.npz",
+      "sha256": "06210b4b4b9b4d0f6ebb301e9e8055f3c67d6c5ec48aac6de8efc618ea7ff0b6"
+    },
+    "rdg_cube": {
+      "bytes": 2098500,
+      "grid_shape": [
+        56,
+        57,
+        49
+      ],
+      "name": "1a4w_697_TIP3P_complex_rdg.cube",
+      "sha256": "b1981e4c1c40d0a696810e42a9d7a57f70d50d216c2fd00bca02481a23f28f96",
+      "value_count": 156408
+    },
+    "sl2r_cube": {
+      "bytes": 2098536,
+      "grid_shape": [
+        56,
+        57,
+        49
+      ],
+      "name": "1a4w_697_TIP3P_complex_sl2r.cube",
+      "sha256": "506ec8cf5cf2cc77b3fb7d6dc8a1d355ebb7a25e70aaab35a8c8af2db4107385",
+      "value_count": 156408
+    },
+    "vmd": {
+      "bytes": 996,
+      "name": "1a4w_697_TIP3P_complex_visualize_neural_igmh.vmd",
+      "sha256": "0b5b66b9447cdc0821b78561220ba69d621834a2b98ca621d6ff56d59448e4a9"
+    }
+  },
+  "color_head_checkpoint": "models/tip3p_painn_color_head_only_archive/checkpoint.pt",
+  "color_head_checkpoint_sha256": "c690fa5e1c7bd6d61688859324da483118d866f71a137f60f1dbfc2d73adbaba",
+  "command_scope": "GPU smoke with deterministic cap of 1200 points; full contact prescreen executed",
+  "composed_state_dict_sha256": "fdeaf73720e80f26d42ec7a4d75dd2ddac9eac153e9a71c20ad8b71d9fdd4d99",
+  "cube_grid": {
+    "nx": 56,
+    "ny": 57,
+    "nz": 49,
+    "occupied": 1200,
+    "spacing_bohr": 0.6
+  },
+  "date": "2026-08-13",
+  "density_checkpoint": "models/tip3p_painn_nci_density_base_archive/checkpoint.pt",
+  "density_checkpoint_sha256": "3ef5c35e786ec02b531c32f40745e7024b99bf5e44ad45daa908ca3bfaef08a1",
+  "evaluated_surface_points": 1200,
+  "input_hdf5_sha256": "bc3b7f535b1f4e0592569b75569ecc3de8c5852d10accf8b3c791f19a2dacf98",
+  "model_config": "configs/release/tip3p_r2scan3c/painn_density.yaml",
+  "nci_candidate_counts": {
+    "attractive_blue": 8,
+    "repulsive_red": 15,
+    "weak_green": 20
+  },
+  "nci_candidate_points": 43,
+  "npz_arrays": {
+    "color": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "color_class": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "dg_inter": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "fragment_mask": {
+      "dtype": "int8",
+      "finite": true,
+      "shape": [
+        720
+      ]
+    },
+    "grad_rho": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200,
+        3
+      ]
+    },
+    "link_atom_mask": {
+      "dtype": "int8",
+      "finite": true,
+      "shape": [
+        720
+      ]
+    },
+    "mm_charges": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        8680
+      ]
+    },
+    "mm_coords": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        8680,
+        3
+      ]
+    },
+    "qm_coords": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        720,
+        3
+      ]
+    },
+    "qm_z": {
+      "dtype": "int32",
+      "finite": true,
+      "shape": [
+        720
+      ]
+    },
+    "rdg": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "rho": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "sign_conf": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "sign_logit": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "sl2r": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "sl2r_soft": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200
+      ]
+    },
+    "surface_point_xyz": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1200,
+        3
+      ]
+    }
+  },
+  "schema": "plsurface-neural-igmh-cli-smoke-v1",
+  "status": "passed",
+  "surface": {
+    "grid_points": 748000,
+    "surface_points": 16501,
+    "vdw_overlap_points": 16776
+  },
+  "system": "1a4w_697_TIP3P_complex",
+  "vmd_uses_relative_cube_paths": true
+}

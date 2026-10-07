@@ -1,0 +1,84 @@
+# Maintainer-only assembly recipe. It intentionally uses environment variables
+# rather than author-machine paths, and it copies only declared publication code.
+schema: plsurface-source-release-v2
+
+mappings:
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: src
+    destination: src
+    include: ["*.py", "**/*.py"]
+    exclude: ["profile_qmmm_training_step.py"]
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: qmmm_region
+    destination: qmmm_region
+    include: ["*.py", "**/*.py"]
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: plsurface_common
+    destination: plsurface_common
+    include: ["*.py", "**/*.py"]
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: pipeline/io
+    destination: pipeline/io
+    include: ["*.py", "**/*.py"]
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: deepdft_dataset
+    destination: deepdft_dataset
+    include:
+      - "__init__.py"
+      - "Pipeline_qmfield_dataset.py"
+      - "Pipeline_qmfield_nci_dense.py"
+      - "orca_qmmm_manifest.py"
+      - "patch_qmfield_hdf5_mm_field.py"
+      - "samplers/*.py"
+      - "utils/*.py"
+      - "configs/*.json"
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: scripts
+    destination: scripts
+    include:
+      - "evaluate_test_r2scan3c_qmfield.py"
+      - "compare_wb97x_tzvp_vs_r2scan3c_qmfield.py"
+      - "build_surface_esp_manifest.py"
+      - "run_surface_esp.py"
+      - "run_solvated_pb_surface_esp.py"
+  - source_root: ${PLSURFACE_MAIN_SOURCE_ROOT}
+    source: data/free_atom_sto.h5
+    destination: data/free_atom_sto.h5
+  - source_root: ${PLSURFACE_STRUCT_PREPARE_ROOT}
+    source: pdbbind_prepare
+    destination: resource_build/crystal/pdbbind_prepare
+    include: ["*.py", "**/*.py"]
+    exclude: ["cleanup_outputs.py"]
+  - source_root: ${PLSURFACE_STRUCT_PREPARE_ROOT}
+    source: scripts
+    destination: resource_build/crystal/fmo2
+    include:
+      - "fmo2.py"
+      - "fmo2_benchmark.py"
+      - "fmo2_density_validation.py"
+  - source_root: ${PLSURFACE_ORCA_MD_ROOT}
+    source: .
+    destination: resource_build/md/orca_md
+    include:
+      - "__init__.py"
+      - "_version.py"
+      - "cluster.py"
+      - "config_loader.py"
+      - "create_est_inp.py"
+      - "cut_protein.py"
+      - "get_single_file.py"
+      - "ligand_selection.py"
+      - "orca_resource_policy.py"
+      - "pre_orca_check.py"
+      - "write_out_files.py"
+      - "md_processor/*.py"
+      - "config/*.json"
+      - "Maps/*.pickle"
+  - source_root: ${PLSURFACE_CHARGE3NET_SOURCE_ROOT}
+    source: src/charge3net
+    destination: third_party/charge3net/src/charge3net
+    include: ["*.py", "**/*.py"]
+  - source_root: ${PLSURFACE_CHARGE3NET_SOURCE_ROOT}
+    source: src/utils
+    destination: third_party/charge3net/src/utils
+    include: ["*.py", "**/*.py"]

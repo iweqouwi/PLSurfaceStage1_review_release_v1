@@ -1,0 +1,139 @@
+{
+  "affinity": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  ],
+  "created_utc": "2026-08-02T16:58:44.955840+00:00",
+  "devices": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "options": {
+    "ao_density_backend": "gpu4pyscf",
+    "density_chunk_size": 16384,
+    "fmm_source_compression_angs": 0.25,
+    "fmm_target_chunk_size": 4096,
+    "fmm_target_workers": 1,
+    "pb": {
+      "cg_maxiter": 600,
+      "cg_rtol": 1e-06,
+      "eps_in": 2.0,
+      "eps_out": 78.5,
+      "fmm_eps": 1e-06,
+      "grid_padding_angs": 12.0,
+      "grid_spacing_angs": 1.0,
+      "ionic_strength_m": 0.0,
+      "smooth_width_angs": 0.75,
+      "source_smoothing_angs": 0.0
+    },
+    "profile": "/home/data/hk/project/PLSurfaceStage1/configs/surface_esp/protein_only_holo_anchored_r2scan3c.yaml",
+    "reaction_becke_grid_level": 1,
+    "resume": true,
+    "run_dir": "/home/data/hk/project/PLSurfaceStage1/experiments/NN_recover_ESP_test/results/paired_pb_reaction_primary300_h100_grid1_cic025_20260801"
+  },
+  "tasks": [
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/2hvx_8_391_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/2hvx_8_391_protein",
+      "system_id": "2hvx_8_391_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/4lgu_12_307_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/4lgu_12_307_protein",
+      "system_id": "4lgu_12_307_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1k6c_79_500_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1k6c_79_500_protein",
+      "system_id": "1k6c_79_500_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/3v49_87_469_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/3v49_87_469_protein",
+      "system_id": "3v49_87_469_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/4or6_17_279_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/4or6_17_279_protein",
+      "system_id": "4or6_17_279_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/5evz_46_297_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/5evz_46_297_protein",
+      "system_id": "5evz_46_297_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1bzy_50_277_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1bzy_50_277_protein",
+      "system_id": "1bzy_50_277_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/4xv1_94_431_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/4xv1_94_431_protein",
+      "system_id": "4xv1_94_431_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1ysi_11_356_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1ysi_11_356_protein",
+      "system_id": "1ysi_11_356_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/5of0_1_469_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/5of0_1_469_protein",
+      "system_id": "5of0_1_469_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/2i1m_19_376_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/2i1m_19_376_protein",
+      "system_id": "2i1m_19_376_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1ctr_8_235_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1ctr_8_235_protein",
+      "system_id": "1ctr_8_235_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/5tt3_71_287_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/5tt3_71_287_protein",
+      "system_id": "5tt3_71_287_protein"
+    },
+    {
+      "surface_dir": "/mnt/nas/hk/PLSurfaceStage1_surface_esp_strict_unbound_300_20260730T042436Z_gpu4_full_exact/systems/1mrs_81_420_protein",
+      "system_dir": "/mnt/nas/hk/orca_gas_r2scan3c_protein_dir/1mrs_81_420_protein",
+      "system_id": "1mrs_81_420_protein"
+    }
+  ],
+  "threads_per_worker": 6
+}

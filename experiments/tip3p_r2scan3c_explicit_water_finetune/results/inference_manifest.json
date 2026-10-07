@@ -1,0 +1,50 @@
+{
+  "schema": "plsurface-frozen-cache-inference-manifest-v1",
+  "reconstruction": "release results rebuilt from the frozen 715-system HDF5/cache bundle; no model was loaded or executed during release assembly",
+  "systems": 715,
+  "frozen_cache_root": "${PLSURFACE_DATA_ROOT}/test_caches/tip3p_r2scan3c_test_715",
+  "release_cache_audit": "${PLSURFACE_DATA_ROOT}/test_caches/tip3p_r2scan3c_test_715/metadata/release_cache_audit.json",
+  "release_cache_audit_sha256": "5d8380176925c3d1793df5960c2e28be8d1c0e231b1f4162495b5108907dd5df",
+  "models": {
+    "ChargeE3Net (fine-tuned)": {
+      "checkpoint": "models/tip3p_charge3net_density_archive/checkpoint_latest.pt",
+      "checkpoint_sha256": "33034d085253c372de13b4c560003183e09ba6a72cfe0aec5320896c72e46bbc",
+      "config": "configs/release/tip3p_r2scan3c/charge3net_density.yaml",
+      "config_sha256": "9166b2b8d16fad3cb27665474c2445a1eacaef1cb66386e645b5b50bb354f5aa",
+      "cache": "density/ChargeE3Net (fine-tuned)",
+      "cache_files": 715,
+      "metric_metadata": "metadata/charge3net_density_latest/metrics.json",
+      "metric_metadata_sha256": "873a0ecdfa307bb478a3a913b55ee89d3132fd69335d3c291b614a56fff50139"
+    },
+    "PaiNN (fine-tuned)": {
+      "checkpoint": "models/tip3p_painn_density_archive/checkpoint_latest.pt",
+      "checkpoint_sha256": "eedbdb042a85802ec1b5aa4e605b5afcdf032326f51fd86fa0725e63d281c910",
+      "config": "configs/release/tip3p_r2scan3c/painn_density.yaml",
+      "config_sha256": "ec3a87616f72c1496a991015ee7f9753b18f8134709433681feefda774b116e9",
+      "cache": "density/PaiNN (fine-tuned)",
+      "cache_files": 715,
+      "metric_metadata": "metadata/painn_density_latest/metrics.json",
+      "metric_metadata_sha256": "fda027ad90cb5bf343b396dc8ea1b0e539db907ae9410e72822f43a645054024"
+    },
+    "ChargeE3Net (base)": {
+      "checkpoint": "models/r2scan3c_charge3net_paper_archive/checkpoint.pt",
+      "checkpoint_sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65",
+      "config": "configs/release/r2scan3c/charge3net_density.yaml",
+      "config_sha256": "71eaac99af9f472362fef63ac931b7d0e6433c6164c81948ada360bc9004dd9f",
+      "cache": "density/ChargeE3Net (base)",
+      "cache_files": 715,
+      "metric_metadata": "metadata/charge3net_zero_shot_base/metrics.json",
+      "metric_metadata_sha256": "b2520f7e5ab774dc8d5d50b0ff57a1be39214e23b5b70078d9a5b9b266dc1362"
+    },
+    "PaiNN (base)": {
+      "checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+      "checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b",
+      "config": "configs/release/r2scan3c/painn_density.yaml",
+      "config_sha256": "51e883c0b07b77cca9870f3a79d564ae9eb8ea9a63eca168230d4e68f8bd248f",
+      "cache": "density/PaiNN (base)",
+      "cache_files": 715,
+      "cache_audit": "metadata/release_cache_audit.json",
+      "ordered_filename_and_payload_sha256": "ef0bbd7e3acdb53efc2c2366a90a3f7846cd4b1122a5fe76943743b3b014cfcd"
+    }
+  }
+}

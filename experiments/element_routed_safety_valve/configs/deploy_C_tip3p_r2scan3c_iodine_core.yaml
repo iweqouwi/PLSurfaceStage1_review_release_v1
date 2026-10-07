@@ -1,0 +1,15 @@
+# Deployment-only overlay for model C (TIP3P explicit-water r2SCAN-3c
+# fine-tune).  This file only adds the non-learned iodine core-reconstruction
+# overlay; it does not modify the release deployment or checkpoint.
+extends: ../../../configs/release/tip3p_r2scan3c/painn_density.yaml
+
+model:
+  painn:
+    probe_decoder:
+      element_physics_trust_router:
+        core_reconstruction:
+          enabled: true
+          reference: experiments/element_routed_safety_valve/artifacts/iodine_delta_sad_core_proxy_v1.json
+          method: r2scan3c_def2_mtzvpp
+          profile: compact_0p35_0p50
+          normalization: artifact

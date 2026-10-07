@@ -1,0 +1,24 @@
+{
+  "PaiNN (base)": {
+    "checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+    "checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b",
+    "config": "configs/release/r2scan3c/painn_density.yaml",
+    "config_sha256": "51e883c0b07b77cca9870f3a79d564ae9eb8ea9a63eca168230d4e68f8bd248f",
+    "proatom_override": null,
+    "systems_targeted": 1,
+    "systems_inferred_this_run": 1,
+    "systems_reused_from_cache": 0,
+    "wall_seconds": 9.66521479561925,
+    "timing_new_systems": [
+      {
+        "wall_seconds": 6.6455547427758574,
+        "atom_seconds": 2.3668973706662655,
+        "graph_seconds": 2.293164102360606,
+        "probe_forward_seconds": 1.9106561178341508,
+        "n_points": 66000.0,
+        "system_id": "10gs",
+        "prediction_points": 66000
+      }
+    ]
+  }
+}

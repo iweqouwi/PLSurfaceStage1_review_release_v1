@@ -1,0 +1,32 @@
+# Generated from configs/release/catalog.yaml by tools/generate_release_specs.py; do not edit by hand.
+name: TIP3P/r2SCAN-3c explicit-water density test (715-system applicability domain)
+data_dir: ${PLSURFACE_DATA_ROOT}/hdf5/qmfield_tip3p_r2scan3c_test_715.h5
+audit_csv: test_set/audit_715.csv
+results_dir: results
+cache_dir: ${PLSURFACE_DATA_ROOT}/test_caches/tip3p_r2scan3c_test_715/density
+batch_size: 4096
+truth_paths:
+- labels/rho_au
+- nci_dense/labels/rho_au
+models:
+- name: ChargeE3Net (fine-tuned)
+  config: ../../configs/release/tip3p_r2scan3c/charge3net_density.yaml
+  checkpoint: ../../models/tip3p_charge3net_density_archive/checkpoint_latest.pt
+- name: PaiNN (fine-tuned)
+  config: ../../configs/release/tip3p_r2scan3c/painn_density.yaml
+  checkpoint: ../../models/tip3p_painn_density_archive/checkpoint_latest.pt
+- name: ChargeE3Net (base)
+  config: ../../configs/release/r2scan3c/charge3net_density.yaml
+  checkpoint: ../../models/r2scan3c_charge3net_paper_archive/checkpoint.pt
+- name: PaiNN (base)
+  config: ../../configs/release/r2scan3c/painn_density.yaml
+  checkpoint: ../../models/r2scan3c_painn_paper_archive/checkpoint.pt
+scoring:
+  test_probes: 66000
+  mask_mode: density_valid
+  exclusion_radii_angs:
+    '53': 0.5
+  baselines: {}
+audit_count: 715
+system_id_mode: pdb_prefix
+cache_naming: pdb_id

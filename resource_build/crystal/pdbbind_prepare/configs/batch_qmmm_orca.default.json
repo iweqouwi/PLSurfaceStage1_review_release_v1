@@ -1,0 +1,54 @@
+{
+  "prepare": {
+    "ph": 7.4,
+    "add_missing_residues": false,
+    "ligand_charge": null,
+    "ligand_charge_method": "bcc",
+    "ligand_formats": ["sdf", "mol2"],
+    "minimize": true,
+    "minimization_backend": "openmm",
+    "openmm_platform": "cpu",
+    "cuda_device_index": null,
+    "openmm_cpu_threads": 1,
+    "min_maxcyc": 200,
+    "min_ncyc": 100,
+    "min_restraint_wt": 10.0,
+    "min_cutoff": 12.0,
+    "cleanup_success": true,
+    "workers": 1
+  },
+  "qmmm": {
+    "manifest_name": "qmmm_region.json",
+    "pocket_cutoff": 5.0,
+    "pocket_selection": "ca_c_cut",
+    "charge_alteration_scheme": "cs",
+    "charge_shift_scale": 0.06
+  },
+  "orca": {
+    "method": "r2scan-3c",
+    "keywords": ["QMMM", "MiniPrint", "NoTRAH"],
+    "nprocs": 8,
+    "maxcore_mb": 1152,
+    "multiplicity": 1,
+    "run_orca_mm": true,
+    "resource_buckets": [
+      {"name": "0001_0300", "min_atoms": 1, "max_atoms": 300, "nprocs": 8, "mem": "12G", "maxcore_mb": 1152, "partition": "hpc-resource"},
+      {"name": "0301_0360", "min_atoms": 301, "max_atoms": 360, "nprocs": 8, "mem": "16G", "maxcore_mb": 1536, "partition": "hpc-resource"},
+      {"name": "0361_0420", "min_atoms": 361, "max_atoms": 420, "nprocs": 8, "mem": "20G", "maxcore_mb": 1920, "partition": "hpc-resource"},
+      {"name": "0421_0480", "min_atoms": 421, "max_atoms": 480, "nprocs": 8, "mem": "24G", "maxcore_mb": 2304, "partition": "hpc-resource"},
+      {"name": "0481_0520", "min_atoms": 481, "max_atoms": 520, "nprocs": 16, "mem": "48G", "maxcore_mb": 2304, "partition": "hpc-resource"},
+      {"name": "0521_0580", "min_atoms": 521, "max_atoms": 580, "nprocs": 16, "mem": "48G", "maxcore_mb": 2304, "partition": "hpc-resource"},
+      {"name": "0581_0650", "min_atoms": 581, "max_atoms": 650, "nprocs": 16, "mem": "64G", "maxcore_mb": 3072, "partition": "hpc-resource"},
+      {"name": "0651_0760", "min_atoms": 651, "max_atoms": 760, "nprocs": 16, "mem": "72G", "maxcore_mb": 3456, "partition": "hpc-resource"},
+      {"name": "0761_0850", "min_atoms": 761, "max_atoms": 850, "nprocs": 16, "mem": "96G", "maxcore_mb": 4608, "partition": "hpc-resource"},
+      {"name": "0851_1000", "min_atoms": 851, "max_atoms": 1000, "nprocs": 16, "mem": "104G", "maxcore_mb": 4992, "partition": "hpc-resource"},
+      {"name": "1001_1200", "min_atoms": 1001, "max_atoms": 1200, "nprocs": 16, "mem": "144G", "maxcore_mb": 6912, "partition": "hpc-fat"},
+      {"name": "1201_1500", "min_atoms": 1201, "max_atoms": 1500, "nprocs": 16, "mem": "192G", "maxcore_mb": 9216, "partition": "hpc-fat"}
+    ],
+    "blocks": {
+      "scf": {
+        "MaxIter": 300
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "role": "wB97X-D4/def2-TZVP fine-tuned ChargeE3Net density checkpoint used by the paper benchmark",
+  "backbone": "charge3net",
+  "checkpoint_sha256": "9b2c826c299b5a87d05894bc381c1fbeb562889bdf5228856a539dc57f47c0d9",
+  "state_dict_sha256": "32a40bac278111c7a4afe94e547f695ff06ef87bd39c9acf9133869e7d277854",
+  "epoch": 41,
+  "step": 53970,
+  "capabilities": ["density"]
+}

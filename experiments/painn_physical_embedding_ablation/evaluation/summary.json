@@ -1,0 +1,32 @@
+{
+  "pdb_paired_bootstrap": {},
+  "records": [
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed42_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed3407_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed3407_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed3407_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed2026_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed42_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed42_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed2026_best_test.json",
+    "/home/data/hk/project/PLSurfaceStage1_review_release_v1/experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed2026_best_test.json"
+  ],
+  "seed_summary": {
+    "full:best_checkpoint_test": {
+      "mean_nmape_percent": 0.3188232612995745,
+      "n": 3,
+      "sd_nmape_percent": 0.015694891039107723
+    },
+    "potential_only:best_checkpoint_test": {
+      "mean_nmape_percent": 0.31942061564160257,
+      "n": 3,
+      "sd_nmape_percent": 0.0020098467997751303
+    },
+    "qm_only:best_checkpoint_test": {
+      "mean_nmape_percent": 0.3916800603294133,
+      "n": 3,
+      "sd_nmape_percent": 0.01867437244985057
+    }
+  },
+  "summarized_at": "2026-08-14T07:02:38.138555+00:00"
+}

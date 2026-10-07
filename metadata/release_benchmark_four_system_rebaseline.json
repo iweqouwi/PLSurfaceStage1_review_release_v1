@@ -1,0 +1,78 @@
+{
+  "schema": "plsurface-release-benchmark-four-system-rebaseline-v1",
+  "status": "passed",
+  "comparison": "independent fresh release benchmark/evaluate_density.py public-rho NPY replay versus the newly generated authoritative cache",
+  "date": "2026-08-20",
+  "systems": [
+    "10gs",
+    "187l",
+    "1a28",
+    "1a69"
+  ],
+  "points_per_system": 66000,
+  "relative_tolerance": 0.0002,
+  "authoritative_cache_manifest": {
+    "path": "${PLSURFACE_DATA_ROOT}/test_caches/wb97xd4_audit_816_density/manifest.json",
+    "model": "PaiNN (fine-tuned)",
+    "files": 816,
+    "aggregate_sha256": "f3584ce0d53bd94c90430399e4b5207f53e2c010a31804fe5c1bf4c09856cc11"
+  },
+  "replay_command": "benchmark/evaluate_density.py --spec experiments/wb97xd4_tzvp_finetune_final/benchmark.yaml --only-models \"PaiNN (fine-tuned)\" --limit-systems 4 --force-recompute --prediction-only",
+  "authoritative_cache_root": "${PLSURFACE_DATA_ROOT}/test_caches/wb97xd4_audit_816_density/density/PaiNN (fine-tuned)",
+  "supersedes": "metadata/release_benchmark_four_system_smoke.json",
+  "roles": {
+    "wb97xd4_painn_fine_tuned": {
+      "checkpoint": "models/wb97xd4_painn_density_archive/checkpoint.pt",
+      "checkpoint_sha256": "96e12f8cf9d8a4004af6ab61bbf73955944a1d56b10978d28bc20fd1dad18053",
+      "status": "passed_numerical_reproduction",
+      "systems_compared": 4,
+      "max_system_relative_difference": 3.0285810382866144e-07,
+      "per_system": {
+        "10gs": {
+          "points": 66000,
+          "fresh_sha256": "330220ba91b89780be56b9975d6e669b2dfe6c08d7b76661326ebd28be64d53c",
+          "cache_sha256": "874accdfe3684e6b932b284f78b87d7877961980bf85e8235f9c32015f9163f4",
+          "max_abs_difference": 1.52587890625e-05,
+          "mean_abs_difference": 1.2698697418906677e-08,
+          "rmse_difference": 2.325643428407694e-07,
+          "max_relative_difference": 2.875385894494818e-07,
+          "differing_points": 6940,
+          "exact_equal_points": 59060
+        },
+        "187l": {
+          "points": 66000,
+          "fresh_sha256": "29e3f54f3c2e4fdccab58dc5eac1c9959bd58798c939eec0ff9f129578697160",
+          "cache_sha256": "298bdc7f94af820b35d9bb2ac5c2bd3e2984797c15a4cb5676195edfdd909b0f",
+          "max_abs_difference": 1.430511474609375e-05,
+          "mean_abs_difference": 9.723897082122592e-09,
+          "rmse_difference": 1.9151730555549424e-07,
+          "max_relative_difference": 2.6947227765155404e-07,
+          "differing_points": 7189,
+          "exact_equal_points": 58811
+        },
+        "1a28": {
+          "points": 66000,
+          "fresh_sha256": "e31f37ca0eced2a0b4e6f3cec30df9fd57f141e1be24f1409b4421ee46382cb3",
+          "cache_sha256": "9ef70ab27a234023159ace6b51c2cdd4c5febe1e3548d4a12b166712b227c9ec",
+          "max_abs_difference": 1.52587890625e-05,
+          "mean_abs_difference": 1.331471253940959e-08,
+          "rmse_difference": 2.500343275880796e-07,
+          "max_relative_difference": 3.0285810382866144e-07,
+          "differing_points": 7326,
+          "exact_equal_points": 58674
+        },
+        "1a69": {
+          "points": 66000,
+          "fresh_sha256": "5056fa2099bef021a1a9155e5acc77f7720fc4ee3fc41becfcc8c0560f156c61",
+          "cache_sha256": "d1c69e9cd216b185cd4111c9c37b67f931d5fe846c64a16ec911d0e74908a233",
+          "max_abs_difference": 1.33514404296875e-05,
+          "mean_abs_difference": 1.2920102452688188e-08,
+          "rmse_difference": 2.2415715087290658e-07,
+          "max_relative_difference": 2.695288834738532e-07,
+          "differing_points": 7043,
+          "exact_equal_points": 58957
+        }
+      }
+    }
+  }
+}

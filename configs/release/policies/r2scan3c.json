@@ -1,0 +1,28 @@
+{
+  "schema": "element-physics-trust-router-with-pointwise-safety-config-v3",
+  "enabled": true,
+  "proatom_reference": "models/shared/method_matched_proatoms.json",
+  "selection": "metadata/r2scan3c_router_selection.json",
+  "pointwise_safety": {
+    "enabled": true,
+    "apply_to_all_routed_elements": true,
+    "log_residual_inner": 0.5,
+    "log_residual_outer": 3.0,
+    "raw_log_density_inner": 6.0,
+    "raw_log_density_outer": 7.0,
+    "fade_width_radius_norm": 0.005,
+    "elements": {}
+  },
+  "elements": {
+    "1": {"prior": "outlier_radial_reference", "inner_radius_norm": 0.1, "outer_radius_norm": 0.12, "fit_r_norm_min": 0.03, "fit_r_norm_max": 0.21, "coefficients": [-1.2728319262011423, -0.38342605984086686, -0.004797121806436788, 0.010868308747845763, -0.00474259478423475], "outlier_log_residual_inner": 1.0, "outlier_log_residual_outer": 2.0, "claim": "identity unless validation-outside discrepancy triggers fallback"},
+    "6": {"prior": "calibrated_method_matched_promolecular", "inner_radius_norm": 0.07000000029802322, "outer_radius_norm": 0.09000000357627869, "fit_r_norm_min": 0.0009973825654014945, "fit_r_norm_max": 0.2000025361776352, "coefficients": [0.013605936940474654, 0.03584643345156099, 0.006867434432949702]},
+    "7": {"prior": "method_matched_promolecular", "inner_radius_norm": 0.08500000089406967, "outer_radius_norm": 0.10999999940395355, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]},
+    "8": {"prior": "calibrated_method_matched_promolecular", "inner_radius_norm": 0.054999999701976776, "outer_radius_norm": 0.09000000357627869, "fit_r_norm_min": 0.0009968189988285303, "fit_r_norm_max": 0.20000281929969788, "coefficients": [0.004978045472231329, 0.011600838253058379, 0.0007060547759690702]},
+    "9": {"prior": "central_method_matched_proatom", "inner_radius_norm": 0.07000000029802322, "outer_radius_norm": 0.11999999731779099, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]},
+    "15": {"prior": "calibrated_method_matched_promolecular", "inner_radius_norm": 0.20000000298023224, "outer_radius_norm": 0.2199999988079071, "fit_r_norm_min": 0.000996799091808498, "fit_r_norm_max": 0.200002983212471, "coefficients": [-0.003027360528697185, -0.0035937750357966755, -0.001688394191188691, 0.00019926165602136264, -0.0009430764463160978, -0.0004280467133587479, 0.0006232720373002944]},
+    "16": {"prior": "central_method_matched_proatom", "inner_radius_norm": 0.20499999821186066, "outer_radius_norm": 0.23000000417232513, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]},
+    "17": {"prior": "central_method_matched_proatom", "inner_radius_norm": 0.20499999821186066, "outer_radius_norm": 0.25, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]},
+    "35": {"prior": "central_method_matched_proatom", "inner_radius_norm": 0.27000001072883606, "outer_radius_norm": 0.3199999928474426, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]},
+    "53": {"prior": "central_method_matched_proatom", "inner_radius_norm": 0.3199999928474426, "outer_radius_norm": 0.44999998807907104, "fit_r_norm_min": 0.0, "fit_r_norm_max": 1.0, "coefficients": [0.0]}
+  }
+}

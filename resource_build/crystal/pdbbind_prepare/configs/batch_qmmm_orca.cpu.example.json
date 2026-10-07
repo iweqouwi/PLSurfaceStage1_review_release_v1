@@ -1,0 +1,26 @@
+{
+  "prepare": {
+    "minimization_backend": "openmm",
+    "openmm_platform": "CPU",
+    "openmm_cpu_threads": 1,
+    "workers": 1
+  },
+  "orca": {
+    "nprocs": 1,
+    "maxcore_mb": 512,
+    "run_orca_mm": true,
+    "resource_buckets": [
+      {
+        "name": "local_cpu",
+        "min_atoms": 1,
+        "max_atoms": 1000000,
+        "nprocs": 1,
+        "mem": "512MB",
+        "maxcore_mb": 512,
+        "partition": "local",
+        "max_concurrent": 1,
+        "walltime": ""
+      }
+    ]
+  }
+}

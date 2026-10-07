@@ -1,0 +1,142 @@
+# Semantic protocol shared by every formal PaiNN ablation run.
+run:
+  epochs: 220
+  nprocs: 1
+  gpu_memory_threshold_mb: 1024
+  log_steps: 50
+  checkpoint_steps: 1000
+
+data:
+  batch_size: 8
+  val_batch_size: 2
+  train_probes: 3000
+  val_probes: 33000
+  test_probes: 33000
+  val_sampling_seed: 42
+  test_sampling_seed: 42
+  val_frac: 0.01
+  split_file: experiments/element_routed_safety_valve/data/qmfield_pdb_group_split_seed42.json
+  drop_last: false
+  train_workers: 8
+  val_workers: 2
+  pin_memory: false
+  train_persistent_workers: false
+  val_persistent_workers: false
+  data_root: ${PLSURFACE_DATA_ROOT}/hdf5/r2scan3c_base
+
+graph:
+  cutoff: 4.0
+
+model:
+  backbone: painn
+  qmmm_field:
+    mm_eps: 1.0e-8
+    mm_field_chunk_size: 1024
+    field_input_mode: full
+    field_transform_mode: asinh_rescaled
+    field_center_mode: qm_mean
+    field_v_scale: 10.0
+    field_e_scale: 1.0
+    field_feature_clip: 6.0
+    use_mm_field_embedding: true
+    use_potential_gauge_residual: true
+  painn:
+    num_interactions: 3
+    hidden_size: 128
+    distance_embedding_size: null
+    output_bias_init: -1.0
+    probe_decoder:
+      color_hidden: 256
+      color_dropout: 0.0
+      element_physics_trust_router:
+        enabled: true
+        # The policy is shared with the reviewer-facing r2SCAN-3c release.
+        # Keeping only this pointer here preserves the ablation architecture
+        # while leaving all route/safety thresholds in one canonical file.
+        config_path: configs/release/policies/r2scan3c.json
+        pointwise_safety:
+          enabled: true
+          apply_to_all_routed_elements: true
+
+loss:
+  eps: 1.0e-8
+  huber_delta: 0.1
+  compute_probe_grad: false
+  rho_log_min: -20.0
+  rho_log_max: 7.0
+  log_rho_bound_mode: soft
+  log_rho_bound_tau: 0.25
+  log_rho_diff_clip: 100.0
+  log_rho_diff_clip_mode: hard
+  w_rho: 50.0
+  w_sign: 0.0
+  w_grad: 0.0
+  density_exclusion_radii_angs:
+    '53': 0.50
+
+optimizer:
+  lr: 5.0e-4
+  weight_decay: 0.0
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+  impl: foreach
+
+scheduler:
+  beta: 150000
+  alpha: 0.4
+
+trainable:
+  policy: all
+  freeze_except_color_head: false
+  color_head_name_tokens: [head_color, color_classifier]
+
+memory:
+  activation_checkpoint: false
+  checkpoint_atom_threshold: 100
+  checkpoint_mm_threshold: 6000
+  max_train_mm_atoms: null
+  max_train_probe_edges: null
+  max_train_probes: null
+  val_probe_micro_batch: 12000
+  cuda_sync_debug: false
+  grad_clip_norm: 10.0
+  # Formal paired runs forbid skipped updates. The common norm clip bounds
+  # every optimizer update; this legacy skip threshold must therefore remain
+  # disabled rather than causing variant-dependent replay/termination.
+  gnorm_spike_skip_threshold: null
+  gnorm_debug_threshold: null
+  checkpoint_probe_edge_threshold: null
+  debug_spike_stats: false
+  debug_max_events: 30
+
+precision:
+  amp_precision: fp32
+  amp_loss_policy: fp32_loss
+  float32_matmul_precision: highest
+
+resume:
+  load_model: true
+  load_optimizer: true
+  load_scheduler: true
+  load_criterion: true
+  reset_step: false
+  inherit_best_metrics: true
+  inherit_optimizer_lr: true
+  skip_model_key_tokens: []
+
+training:
+  density_only: true
+  no_curriculum: true
+  # A synchronized nonfinite/OOM skip is recoverable and remains visible in
+  # checkpoint counters. Do not turn that recovery path into a process exit.
+  require_zero_skips: false
+  validation_interval_epochs: 5
+
+validation:
+  grad_metrics: false
+  color_metrics: false
+  model_select_metric: val/ModelSelectScore
+  model_select_mode: min
+  model_select_min_delta: 0.001
+  model_select_max_raw_nonfinite: 0
+  

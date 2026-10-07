@@ -1,0 +1,30 @@
+{
+  "color_head_only": "models/tip3p_painn_color_head_only_archive/checkpoint.pt",
+  "composition_audit": {
+    "base_checkpoint_sha256": "3ef5c35e786ec02b531c32f40745e7024b99bf5e44ad45daa908ca3bfaef08a1",
+    "base_state_dict_sha256": "2ecf3c2fc01063f74b70d9d5178b026204ddcb0b366b1ccb932623d4a01200dc",
+    "color_head_checkpoint_sha256": "c690fa5e1c7bd6d61688859324da483118d866f71a137f60f1dbfc2d73adbaba",
+    "color_head_kind": "head_only",
+    "color_head_state_dict_sha256": "46345ed7e86633d082f5922833cd3043c7c669e5051cc363b3bc7a565487949f",
+    "composed_state_dict_sha256": "fdeaf73720e80f26d42ec7a4d75dd2ddac9eac153e9a71c20ad8b71d9fdd4d99",
+    "head_keys": [
+      "probe_readout.head_color.0.weight",
+      "probe_readout.head_color.0.bias",
+      "probe_readout.head_color.1.weight",
+      "probe_readout.head_color.1.bias",
+      "probe_readout.head_color.3.weight",
+      "probe_readout.head_color.3.bias",
+      "probe_readout.head_color.5.weight",
+      "probe_readout.head_color.5.bias"
+    ]
+  },
+  "density_checkpoint": "models/tip3p_painn_nci_density_base_archive/checkpoint.pt",
+  "full_color_checkpoint": "models/tip3p_painn_color_archive/checkpoint.pt",
+  "full_color_checkpoint_sha256": "687e824ddb2fed424ad779885832c01277d7f96ede4b8028def1c50e81337900",
+  "full_color_state_dict_sha256": "fdeaf73720e80f26d42ec7a4d75dd2ddac9eac153e9a71c20ad8b71d9fdd4d99",
+  "non_color_tensor_count": 115,
+  "schema": "plsurface-painn-color-head-composition-audit-v1",
+  "state_reconstruction_exact": true,
+  "status": "passed",
+  "tensor_count": 123
+}

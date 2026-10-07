@@ -1,0 +1,225 @@
+{
+  "schema": "all-element-pointwise-safety-retrospective-assessment-v1",
+  "assessment_date": "2026-07-22",
+  "validation_source": "experiments/element_routed_safety_valve/data/validation_features.npz",
+  "scope": "Retrospective false-trigger and coverage audit. O is the only element with empirically observed finite transition explosions; other elements are enabled as conservative extrapolation defense, not as a claim of observed failures or proven accuracy improvement.",
+  "design": {
+    "ordinary_pointwise_elements": [
+      6,
+      7,
+      8,
+      9,
+      15,
+      16,
+      17,
+      35,
+      53
+    ],
+    "hydrogen_policy": "existing outlier_radial_reference (do not stack ordinary valve)",
+    "all_supported_nonfinite_fallback": true,
+    "exact_finite_raw_identity_at_and_beyond_outer_boundary": true,
+    "ordinary_element_set_complete": true
+  },
+  "aggregate": {
+    "ordinary_transition_points": 43915,
+    "ordinary_transition_triggered_points": 0,
+    "ordinary_transition_false_trigger_rate": 0.0,
+    "controlled_raw_gt7_points_all_regions": 36591,
+    "controlled_raw_gt7_points_outside_physical_core": 0
+  },
+  "elements": {
+    "1": {
+      "symbol": "H",
+      "coverage_mode": "existing_outlier_radial_reference",
+      "transition_points": 2072,
+      "transition_max_abs_log_residual": 0.2841309997669419,
+      "transition_max_raw_log_density": -0.9838585257530212,
+      "transition_triggered_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 1.0,
+        "log_residual_outer": 2.0
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "6": {
+      "symbol": "C",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 4075,
+      "transition_max_abs_log_residual": 0.014808481326131773,
+      "transition_p99_abs_log_residual": 0.00922628796280367,
+      "transition_max_raw_log_density": 2.2212276458740234,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.08500000357627868
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "7": {
+      "symbol": "N",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 4135,
+      "transition_max_abs_log_residual": 0.042821112782648774,
+      "transition_p99_abs_log_residual": 0.029148046860030877,
+      "transition_max_raw_log_density": 1.9799317121505737,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.10499999940395355
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "8": {
+      "symbol": "O",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 7185,
+      "transition_max_abs_log_residual": 0.03248792440724291,
+      "transition_p99_abs_log_residual": 0.02009470958222536,
+      "transition_max_raw_log_density": 3.2795333862304688,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.08500000357627868
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "9": {
+      "symbol": "F",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 8148,
+      "transition_max_abs_log_residual": 0.16150712793091504,
+      "transition_p99_abs_log_residual": 0.07213696610237705,
+      "transition_max_raw_log_density": 2.7564616203308105,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.11499999731779098
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "15": {
+      "symbol": "P",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 3089,
+      "transition_max_abs_log_residual": 0.03306782172446687,
+      "transition_p99_abs_log_residual": 0.01605760941469141,
+      "transition_max_raw_log_density": 0.2428375482559204,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.2149999988079071
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "16": {
+      "symbol": "S",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 3072,
+      "transition_max_abs_log_residual": 0.0361555794733065,
+      "transition_p99_abs_log_residual": 0.02328035303241914,
+      "transition_max_raw_log_density": -0.030735135078430176,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.22500000417232513
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "17": {
+      "symbol": "Cl",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 5066,
+      "transition_max_abs_log_residual": 0.062364685090542715,
+      "transition_p99_abs_log_residual": 0.04450881278122875,
+      "transition_max_raw_log_density": -0.017460227012634277,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.245
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "35": {
+      "symbol": "Br",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 4056,
+      "transition_max_abs_log_residual": 0.07094704052672984,
+      "transition_p99_abs_log_residual": 0.05282088885509787,
+      "transition_max_raw_log_density": -0.24619150161743164,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.3149999928474426
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    },
+    "53": {
+      "symbol": "I",
+      "coverage_mode": "ordinary_pointwise_safety",
+      "transition_points": 5089,
+      "transition_max_abs_log_residual": 0.16398020994881213,
+      "transition_p99_abs_log_residual": 0.08436060579241424,
+      "transition_max_raw_log_density": -0.5200057625770569,
+      "transition_triggered_points": 0,
+      "transition_raw_gt7_points": 0,
+      "finite_thresholds": {
+        "log_residual_inner": 0.5,
+        "log_residual_outer": 3.0,
+        "raw_log_density_inner": 6.0,
+        "raw_log_density_outer": 7.0,
+        "fade_start_radius_norm": 0.44499998807907104
+      },
+      "nonfinite_fallback": "unconditional physical fallback for supported element"
+    }
+  },
+  "decision": {
+    "reasonable_for_defense_in_depth": true,
+    "finite_failure_confirmed_elements": [
+      8
+    ],
+    "unconfirmed_elements_must_not_be_described_as_observed_failures": [
+      1,
+      6,
+      7,
+      9,
+      15,
+      16,
+      17,
+      35,
+      53
+    ],
+    "requires_future_element_specific_enriched_sampling": true
+  }
+}

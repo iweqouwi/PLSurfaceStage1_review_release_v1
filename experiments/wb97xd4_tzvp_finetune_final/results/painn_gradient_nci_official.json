@@ -1,0 +1,20 @@
+{
+  "status": "official_retained_result",
+  "model": "PaiNN wB97X-D4 color-head checkpoint",
+  "checkpoint": "models/wb97xd4_painn_color_archive/checkpoint.pt",
+  "checkpoint_sha256": "5fbdddb757f22df89df599d4ab323d3b03924d6d6448e647e9983b6fd0f4651b",
+  "reference_level": "wB97X-D4/def2-TZVP",
+  "audit_pdb_ids": 816,
+  "cached_audit_pdb_ids": 805,
+  "geometry_exclusions": ["1bxq", "1jgl", "2bza"],
+  "source_filtered_result_sha256": "c853e217275d86a87d7fe3742125b15ed8ba7bfaf197bebb15eefb0bbc2ead5e",
+  "aggregation": "existing validated per-system sufficient-statistics aggregation on the fixed leakage-audited PDB set",
+  "gradient_magnitude_nmae_percent": 0.8020330359591545,
+  "gradient_vector_nmae_percent": 1.0174134516689002,
+  "nci_sign_accuracy_percent": 94.45381869845512,
+  "nci_positive_sign_accuracy_percent": 95.13673848785754,
+  "nci_negative_sign_accuracy_percent": 93.72062374584479,
+  "nci_sign_accuracy_abs_lambda2_gt_tau_percent": 99.74658092011724,
+  "nci_sign_accuracy_abs_lambda2_gt_2tau_percent": 99.91464738427061,
+  "lambda2_tanh_tau_au": 0.001
+}

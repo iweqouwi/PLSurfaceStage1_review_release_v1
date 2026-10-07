@@ -1,0 +1,184 @@
+{
+  "comparison": "fresh release benchmark/evaluate_density.py public-rho NPY versus final source-project NPY cache in identical HDF5 probe order",
+  "date": "2026-08-13",
+  "points_per_system": 66000,
+  "roles": {
+    "r2scan3c_charge3net_base": {
+      "checkpoint": "models/r2scan3c_charge3net_paper_archive/checkpoint.pt",
+      "checkpoint_sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65",
+      "max_system_mean_abs_difference": 4.15513467198087e-07,
+      "mean_of_system_mean_abs_differences": 3.0366465785453497e-07,
+      "per_system": {
+        "10gs": {
+          "differing_points": 25205,
+          "exact_equal_points": 40795,
+          "max_abs_difference": 0.0008249282836914062,
+          "mean_abs_difference": 3.2143586860332684e-07,
+          "points": 66000,
+          "rmse_difference": 8.19403886204211e-06
+        },
+        "187l": {
+          "differing_points": 25693,
+          "exact_equal_points": 40307,
+          "max_abs_difference": 0.0007200241088867188,
+          "mean_abs_difference": 2.0037675097806973e-07,
+          "points": 66000,
+          "rmse_difference": 5.492285969000394e-06
+        },
+        "1a28": {
+          "differing_points": 26078,
+          "exact_equal_points": 39922,
+          "max_abs_difference": 0.0007476806640625,
+          "mean_abs_difference": 2.7733254463865625e-07,
+          "points": 66000,
+          "rmse_difference": 6.5493022868416705e-06
+        },
+        "1a69": {
+          "differing_points": 25545,
+          "exact_equal_points": 40455,
+          "max_abs_difference": 0.0014944076538085938,
+          "mean_abs_difference": 4.15513467198087e-07,
+          "points": 66000,
+          "rmse_difference": 1.4304735768073728e-05
+        }
+      },
+      "source_cache_root": "/home/data/hk/project/PLSurfaceStage1/experiments/r2scan3c_test_final/cache/density/ChargeE3Net (base)",
+      "status": "passed_numerical_reproduction"
+    },
+    "r2scan3c_painn_base": {
+      "checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+      "checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b",
+      "max_system_mean_abs_difference": 1.3108506938365417e-07,
+      "mean_of_system_mean_abs_differences": 1.0254238204445507e-07,
+      "per_system": {
+        "10gs": {
+          "differing_points": 8660,
+          "exact_equal_points": 57340,
+          "max_abs_difference": 0.00043582916259765625,
+          "mean_abs_difference": 9.5062294486993e-08,
+          "points": 66000,
+          "rmse_difference": 2.5892291854337635e-06
+        },
+        "187l": {
+          "differing_points": 8975,
+          "exact_equal_points": 57025,
+          "max_abs_difference": 0.0003662109375,
+          "mean_abs_difference": 8.192284415351672e-08,
+          "points": 66000,
+          "rmse_difference": 2.6312124783411375e-06
+        },
+        "1a28": {
+          "differing_points": 8572,
+          "exact_equal_points": 57428,
+          "max_abs_difference": 0.000225067138671875,
+          "mean_abs_difference": 1.0209932015365639e-07,
+          "points": 66000,
+          "rmse_difference": 2.4998295333013066e-06
+        },
+        "1a69": {
+          "differing_points": 9081,
+          "exact_equal_points": 56919,
+          "max_abs_difference": 0.00034046173095703125,
+          "mean_abs_difference": 1.3108506938365417e-07,
+          "points": 66000,
+          "rmse_difference": 3.883820608003251e-06
+        }
+      },
+      "source_cache_root": "/home/data/hk/project/PLSurfaceStage1/experiments/r2scan3c_test_final/cache/density/PaiNN (base)",
+      "status": "passed_numerical_reproduction"
+    },
+    "wb97xd4_charge3net_fine_tuned": {
+      "checkpoint": "models/wb97xd4_charge3net_density_archive/checkpoint.pt",
+      "checkpoint_sha256": "9b2c826c299b5a87d05894bc381c1fbeb562889bdf5228856a539dc57f47c0d9",
+      "max_system_mean_abs_difference": 4.3788614041687016e-07,
+      "mean_of_system_mean_abs_differences": 3.186606957563003e-07,
+      "per_system": {
+        "10gs": {
+          "differing_points": 23746,
+          "exact_equal_points": 42254,
+          "max_abs_difference": 0.0009746551513671875,
+          "mean_abs_difference": 3.2507216245435164e-07,
+          "points": 66000,
+          "rmse_difference": 8.624847438060737e-06
+        },
+        "187l": {
+          "differing_points": 23980,
+          "exact_equal_points": 42020,
+          "max_abs_difference": 0.001190185546875,
+          "mean_abs_difference": 2.2900650123064582e-07,
+          "points": 66000,
+          "rmse_difference": 7.852956404212104e-06
+        },
+        "1a28": {
+          "differing_points": 24406,
+          "exact_equal_points": 41594,
+          "max_abs_difference": 0.00054168701171875,
+          "mean_abs_difference": 2.8267797892333353e-07,
+          "points": 66000,
+          "rmse_difference": 6.641042125368175e-06
+        },
+        "1a69": {
+          "differing_points": 23946,
+          "exact_equal_points": 42054,
+          "max_abs_difference": 0.0016508102416992188,
+          "mean_abs_difference": 4.3788614041687016e-07,
+          "points": 66000,
+          "rmse_difference": 1.540421233910084e-05
+        }
+      },
+      "source_cache_root": "/home/data/hk/project/PLSurfaceStage1/experiments/wb97xd4_tzvp_finetune_final/cache/density/ChargeE3Net (fine-tuned)",
+      "status": "passed_numerical_reproduction"
+    },
+    "wb97xd4_painn_fine_tuned": {
+      "checkpoint": "models/wb97xd4_painn_density_archive/checkpoint.pt",
+      "checkpoint_sha256": "96e12f8cf9d8a4004af6ab61bbf73955944a1d56b10978d28bc20fd1dad18053",
+      "max_system_mean_abs_difference": 7.248704665770481e-05,
+      "mean_of_system_mean_abs_differences": 6.474613643299012e-05,
+      "per_system": {
+        "10gs": {
+          "differing_points": 65522,
+          "exact_equal_points": 478,
+          "max_abs_difference": 0.02953624725341797,
+          "mean_abs_difference": 6.73061133604113e-05,
+          "points": 66000,
+          "rmse_difference": 0.00041999595599169606
+        },
+        "187l": {
+          "differing_points": 65540,
+          "exact_equal_points": 460,
+          "max_abs_difference": 0.03111743927001953,
+          "mean_abs_difference": 5.356661295225036e-05,
+          "points": 66000,
+          "rmse_difference": 0.00039925723765644593
+        },
+        "1a28": {
+          "differing_points": 65403,
+          "exact_equal_points": 597,
+          "max_abs_difference": 0.03962230682373047,
+          "mean_abs_difference": 6.562477276159398e-05,
+          "points": 66000,
+          "rmse_difference": 0.0004961595370996255
+        },
+        "1a69": {
+          "differing_points": 65440,
+          "exact_equal_points": 560,
+          "max_abs_difference": 0.03925514221191406,
+          "mean_abs_difference": 7.248704665770481e-05,
+          "points": 66000,
+          "rmse_difference": 0.0004923163687774941
+        }
+      },
+      "reason": "release checkpoint output differs materially from the legacy cache; user confirmation or the legacy checkpoint is required",
+      "source_cache_root": "/home/data/hk/project/PLSurfaceStage1/experiments/wb97xd4_tzvp_finetune_final/cache/density/PaiNN (fine-tuned)",
+      "status": "provenance_blocked"
+    }
+  },
+  "schema": "plsurface-release-benchmark-four-system-smoke-v1",
+  "status": "passed_with_wb97xd4_painn_provenance_block",
+  "systems": [
+    "10gs",
+    "187l",
+    "1a28",
+    "1a69"
+  ]
+}

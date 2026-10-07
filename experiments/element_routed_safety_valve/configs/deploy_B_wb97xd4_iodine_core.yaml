@@ -1,0 +1,15 @@
+# Deployment-only overlay for model B (wB97X-D4/def2-TZVP fine-tune).
+# It leaves the frozen checkpoint and all learned parameters unchanged and
+# selects the method-matched iodine AE-minus-ECP atomic correction.
+extends: ../../../configs/release/wb97xd4/painn_density.yaml
+
+model:
+  painn:
+    probe_decoder:
+      element_physics_trust_router:
+        core_reconstruction:
+          enabled: true
+          reference: experiments/element_routed_safety_valve/artifacts/iodine_delta_sad_core_proxy_v1.json
+          method: wb97xd4_def2_tzvp
+          profile: compact_0p35_0p50
+          normalization: artifact

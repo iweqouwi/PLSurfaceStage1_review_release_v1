@@ -1,0 +1,39 @@
+{
+  "schema": "element-router-arbitrary-checkpoint-bootstrap-smoke-v1",
+  "date": "2026-08-13",
+  "status": "passed",
+  "environment": "/home/hk/miniconda3/envs/qm2mol/bin/python",
+  "scope": "Post-training router bootstrap on one frozen PaiNN and one frozen ChargeE3Net checkpoint. Temporary output checkpoints are not release weights.",
+  "cases": {
+    "PaiNN": {
+      "source_checkpoint": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+      "source_checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b",
+      "runtime_config": "configs/release/r2scan3c/painn_density.yaml",
+      "router_module": "probe_readout.element_physics_trust_router",
+      "source_state_keys": 123,
+      "router_state_keys": 13,
+      "nonrouter_tensors_verified": 110,
+      "nonrouter_tensors_bitwise_equal": true,
+      "strict_reload_verified": true
+    },
+    "ChargeE3Net": {
+      "source_checkpoint": "models/r2scan3c_charge3net_paper_archive/checkpoint.pt",
+      "source_checkpoint_sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65",
+      "runtime_config": "configs/release/r2scan3c/charge3net_density.yaml",
+      "router_module": "probe_decoder.element_physics_trust_router",
+      "source_state_keys": 297,
+      "router_state_keys": 13,
+      "nonrouter_tensors_verified": 284,
+      "nonrouter_tensors_bitwise_equal": true,
+      "strict_reload_verified": true
+    }
+  },
+  "invariants": [
+    "All source router buffers are stripped before loading the requested runtime router configuration.",
+    "The source and target non-router key schemas must match exactly.",
+    "Every saved non-router tensor must be bitwise equal to its source tensor.",
+    "The completed output state must load strictly into a fresh model instance."
+  ],
+  "test_command": "/home/hk/miniconda3/envs/qm2mol/bin/python -m pytest -q experiments/element_routed_safety_valve/tests/test_recalibration_protocol.py",
+  "test_result": "8 passed"
+}

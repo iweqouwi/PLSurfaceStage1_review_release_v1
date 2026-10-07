@@ -1,0 +1,12 @@
+{
+  "schema": "plsurface-frozen-cache-coverage-v1",
+  "audit_pdb_ids": 715,
+  "cached_pdb_ids": 715,
+  "audit_id_file": "experiments/tip3p_r2scan3c_explicit_water_finetune/test_set/audit_715.csv",
+  "audit_id_file_sha256": "1191b8cd55b3820b762dfbe3d2d5234b28476bd97a70094cc89f64baf7a0b4d1",
+  "cached_id_manifest": "experiments/tip3p_r2scan3c_explicit_water_finetune/manifests/test/tip3p_applicability_domain_test_715_pdbids.tsv",
+  "cached_id_manifest_sha256": "2133320b1e59da738cf9fb528551b064072063cdb70908544f60ee87245ed012",
+  "excluded_geometry_systems": [],
+  "unavailable_for_common_scoring": [],
+  "coverage_contract": "All four density roles contain one float32 66000-probe NPY payload for every audit PDB."
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "plsurface-geometry-exclusions-v1",
+  "scope": "global QC exclusions for any future expansion beyond the fixed audit_816.csv",
+  "criterion": "impossible or severely unphysical internal contact",
+  "excluded_systems": [
+    {"system": "1bxq", "reason": "Cl-H QM internal distance 0.2839018 Å; non-finite PaiNN gradient output"},
+    {"system": "1jgl", "reason": "C-H QM internal distance 0.4965279 Å; extreme gradient error"},
+    {"system": "2bza", "reason": "user-confirmed malformed conformation with severe unphysical contact"}
+  ]
+}

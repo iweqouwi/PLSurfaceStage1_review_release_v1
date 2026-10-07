@@ -1,0 +1,301 @@
+{
+  "schema": "element-routed-pointwise-safety-model-lock-v6",
+  "status": "method_matched_router_locked_with_optional_iodine_core_proxy",
+  "locked_at": "2026-08-20T03:56:11.576688+08:00",
+  "task": "electron density and electron-density gradient prediction only",
+  "method": "Element-specific physical/data trust route: physical prior through a_Z, quintic C2 log-density transition from a_Z to b_Z, and exact raw PaiNN log field at and beyond b_Z. The oxygen-selected conservative smooth detector guards every ordinary routed element; H retains its validated outlier radial fallback, and all supported elements fall back on NaN/Inf. The shared module is integrated after both PaiNN-native and Charge3Net-E3 raw density readouts; physical tables remain method-specific. An optional finite-nucleus scalar-X2C neutral-atom AE-minus-ECP correction then restores iodine's 28 removed core electrons inside a compact absolute-radius gate.",
+  "pointwise_safety": {
+    "enabled": true,
+    "apply_to_all_routed_elements": true,
+    "log_residual_inner": 0.5,
+    "log_residual_outer": 3.0,
+    "raw_log_density_inner": 6.0,
+    "raw_log_density_outer": 7.0,
+    "fade_width_radius_norm": 0.005,
+    "elements": {}
+  },
+  "pointwise_safety_decision": {
+    "global_o_c2_boundaries_changed": false,
+    "checkpoint_weights_changed": false,
+    "safe_for_next_finetuning_experiment": true,
+    "known_limitation": "The smooth trigger removes catastrophic density/gradient values, but artificial dense angular cones still expose elevated gradients where trust changes rapidly; full fixed-set supervised gradients remain unchanged and finite.",
+    "finite_pointwise_scope": "C/N/O/F/P/S/Cl/Br/I; H keeps the separately validated outlier_radial_reference",
+    "all_supported_nonfinite_fallback": true,
+    "all_element_extension_reasonable_for_defense_in_depth": true,
+    "non_oxygen_finite_failure_claim_allowed": false,
+    "future_element_specific_enriched_sampling_required": true,
+    "architecture_independent_after_raw_density_readout": true,
+    "validated_backbone_integrations": [
+      "painn",
+      "charge3net"
+    ],
+    "physical_prior_tables_must_remain_method_matched": true
+  },
+  "boundaries": {
+    "H": {
+      "prior": null,
+      "a_Z": null,
+      "b_Z": null,
+      "validation_r_norm_max": 0.20000000298023224,
+      "choice": "identity_with_validation_outside_outlier_fallback"
+    },
+    "C": {
+      "prior": "calibrated_method_matched_promolecular",
+      "a_Z": 0.07000000029802322,
+      "b_Z": 0.09000000357627869,
+      "validation_r_norm_max": 0.20000000298023224,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "N": {
+      "prior": "method_matched_promolecular",
+      "a_Z": 0.08500000089406967,
+      "b_Z": 0.10999999940395355,
+      "validation_r_norm_max": 0.20000000298023224,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "O": {
+      "prior": "calibrated_method_matched_promolecular",
+      "a_Z": 0.054999999701976776,
+      "b_Z": 0.09000000357627869,
+      "validation_r_norm_max": 0.20000000298023224,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "F": {
+      "prior": "central_method_matched_proatom",
+      "a_Z": 0.07000000029802322,
+      "b_Z": 0.11999999731779099,
+      "validation_r_norm_max": 0.20000000298023224,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "P": {
+      "prior": "calibrated_method_matched_promolecular",
+      "a_Z": 0.20000000298023224,
+      "b_Z": 0.2199999988079071,
+      "validation_r_norm_max": 0.6000000238418579,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "S": {
+      "prior": "central_method_matched_proatom",
+      "a_Z": 0.20499999821186066,
+      "b_Z": 0.23000000417232513,
+      "validation_r_norm_max": 0.6000000238418579,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "Cl": {
+      "prior": "central_method_matched_proatom",
+      "a_Z": 0.20499999821186066,
+      "b_Z": 0.25,
+      "validation_r_norm_max": 0.6000000238418579,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "Br": {
+      "prior": "central_method_matched_proatom",
+      "a_Z": 0.27000001072883606,
+      "b_Z": 0.3199999928474426,
+      "validation_r_norm_max": 0.6000000238418579,
+      "choice": "C2_physics_data_trust_route"
+    },
+    "I": {
+      "prior": "central_method_matched_proatom",
+      "a_Z": 0.3199999928474426,
+      "b_Z": 0.44999998807907104,
+      "validation_r_norm_max": 0.6000000238418579,
+      "choice": "C2_physics_data_trust_route"
+    }
+  },
+  "hydrogen_exception": "No fixed physical region is claimed. PaiNN is identity unless a log-density discrepancy outside the validation envelope activates the locked radial fallback.",
+  "iodine_core_reconstruction": {
+    "status": "optional_deployment_overlay_not_a_learned_checkpoint_tensor",
+    "schema": "iodine-delta-sad-core-proxy-v1",
+    "definition": "Method-specific finite-nucleus scalar-X2C orbital-density neutral-atom delta-SAD add-back for the 28 iodine core electrons absent from Def2-ECP targets. This is a cheap core-completeness proxy, not an exact picture-change-corrected or molecular all-electron density.",
+    "recommended_profile": "compact_0p35_0p50",
+    "gate": {
+      "kind": "quintic_smootherstep_C2",
+      "definition": "w=1 for r<=a; w=1-(6t^5-15t^4+10t^3), t=(r-a)/(b-a), for a<r<b; w=0 for r>=b",
+      "recommended_profile": "compact_0p35_0p50",
+      "recommended_inner_radius_angs": 0.35,
+      "recommended_outer_radius_angs": 0.5,
+      "wide_sensitivity_profile": "wide_0p40_0p60"
+    },
+    "methods": [
+      "r2scan3c_def2_mtzvpp",
+      "wb97xd4_def2_tzvp"
+    ],
+    "model_mapping": {
+      "A_r2scan3c": "r2scan3c_def2_mtzvpp",
+      "B_wb97xd4": "wb97xd4_def2_tzvp",
+      "C_tip3p_r2scan3c": "r2scan3c_def2_mtzvpp"
+    },
+    "claim_boundary": "Approximate core-restored AE density only. The source is a finite-nucleus scalar-X2C exported-orbital density proxy, not a picture-change-corrected four-component molecular AE density."
+  },
+  "boundary_selection": "Validation only. Heavy-element outer validation was extended to r_norm=0.60; b_Z requires raw PaiNN to Pareto-dominate the selected physical prior in both density and total-gradient error at b_Z and the next observed shell.",
+  "statistical_disclosure": {
+    "test": "paired one-sided cluster bootstrap for physical-prior minus raw error in r_norm=0.01..a_Z",
+    "multiplicity": "Holm adjustment across all element-by-metric physical-core tests",
+    "nonsignificant_after_holm": [
+      {
+        "element": "N",
+        "metric": "rho_nmape",
+        "holm_adjusted_p": 0.0897910208979102,
+        "physical_pct": 0.7932192013856997,
+        "raw_pct": 5.971809930834637
+      }
+    ]
+  },
+  "accuracy_domain": "Element-specific observed validation range beginning at r_norm=0.01: H/C/N/O/F through 0.20 and P/S/Cl/Br/I through 0.60; r_norm<0.01 is stability-only.",
+  "test_status": "The all-element valve is locked as defense-in-depth coverage. Element-specific enriched sampling and a new disjoint ten-element test are still required before claiming observed-failure correction. The iodine core proxy has paired atomic calibration and one CH3I transfer sanity check; the independent A/B model test sets are not available locally, so no molecular all-electron test-set accuracy is claimed.",
+  "files": {
+    "checkpoint": {
+      "path": "experiments/element_routed_safety_valve/artifacts/router_checkpoint.pt",
+      "sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b"
+    },
+    "config": {
+      "path": "experiments/element_routed_safety_valve/configs/router_safety.yaml",
+      "sha256": "9c3ded17a7451949a29bcb9a25d83956efc9cf5de3e89c0225971887dcd9462d"
+    },
+    "router": {
+      "path": "experiments/element_routed_safety_valve/manifests/router_config.json",
+      "sha256": "d7dcb38035753187cacbd6619bb992b3186752f8bf61c01cdd5bf6e4013e9a7d"
+    },
+    "validation_selection": {
+      "path": "experiments/element_routed_safety_valve/manifests/route_selection.json",
+      "sha256": "dda6551c0a1f63cf2507db13224b1201a9090170fcf7f9aac26bcb0612fd35fa"
+    },
+    "validation_cluster_bootstrap": {
+      "path": "experiments/element_routed_safety_valve/results/validation_metrics.json",
+      "sha256": "6e8451e40d4d32c437cdcd81b5003dd0d3d15dc14732f09035a99db713cec7b7"
+    },
+    "merged_validation_data": {
+      "path": "experiments/element_routed_safety_valve/data/validation_features.npz",
+      "sha256": "b3b4a764a7d4fb3ea7bf8fd564b09ef863c35d9fba527fd45612dddd35a1400a"
+    },
+    "calibrated_method_matched_prior": {
+      "path": "experiments/element_routed_safety_valve/artifacts/calibrated_method_matched_promolecular_references.json",
+      "sha256": "531c5bd93951eb3ca41c34a9d8d7c001f17311dca8e1860975aa1a0363972867"
+    },
+    "method_matched_proatoms": {
+      "path": "experiments/element_routed_safety_valve/artifacts/method_matched_proatoms.json",
+      "sha256": "88db66c0b9997d70f915aa69f588b3863f1841aac42b453cb97d6363a69c7a9a"
+    },
+    "source_checkpoint": {
+      "path": "models/r2scan3c_painn_paper_archive/checkpoint.pt",
+      "sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b"
+    },
+    "fixed_split": {
+      "path": "experiments/element_routed_safety_valve/data/qmfield_pdb_group_split_seed42.json",
+      "sha256": "fe884b9b9aff2e3896c5e253d3e9ee6549df709e0920327de32f67b9549aabf7"
+    },
+    "oxygen_fixed_split": {
+      "path": "experiments/element_routed_safety_valve/data/tip3p_r2scan3c_pdb_group_seed42_80_10_10.json",
+      "sha256": "711e5d8d13a41026c1c00a20d9a965a16dfed4bb303cb0d1f8e079c81497743c"
+    },
+    "oxygen_centers": {
+      "path": "experiments/element_routed_safety_valve/data/oxygen_centers_seed20260721.json",
+      "sha256": "810068a4ff53197c654bc6dca00e0abeb7fd8d6075480bf6db710b721762ac9b"
+    },
+    "oxygen_safety_evidence": {
+      "path": "experiments/element_routed_safety_valve/results/safety_evidence.json",
+      "sha256": "87dae412cb523068e790b45f5b4817ebbdccdc4fb99f03bf15bddfe1ccb17f9d"
+    },
+    "all_element_safety_assessment": {
+      "path": "experiments/element_routed_safety_valve/results/all_element_safety_assessment.json",
+      "sha256": "a31cb26216a29856cfc84388b03e51fd32f9c3bb6ecdd07c34329bacc7c08a1f"
+    },
+    "source_inventory": {
+      "path": "experiments/element_routed_safety_valve/manifests/source_inventory.json",
+      "sha256": "8e2f1b5103a2353e89c32994e028d921411ed9e14c988473de330e0a84f589f0"
+    },
+    "router_implementation": {
+      "path": "src/models/physics_trust_router.py",
+      "sha256": "90e6e7bda319b5b715ffa0409e31661e5618a5e91ba3871615b3bbd0bde66e9a"
+    },
+    "painn_integration": {
+      "path": "src/models/deepdft_painn.py",
+      "sha256": "ded7ce35718688f78739bacb8d3fc42f50658636502269f6c7165d489242ae41"
+    },
+    "e3_probe_integration": {
+      "path": "src/models/e3_probe_decoder.py",
+      "sha256": "e90822b7dd1b172392d3dd0e7e9938156bf3616f40974cf92fd41dc72ed1b5d4"
+    },
+    "charge3net_integration": {
+      "path": "src/models/charge3net_adapter.py",
+      "sha256": "02eef735e4a8cde8d9d5e1cd71aeefbba68cd8dbba93bdf59acd58398fc3e8b4"
+    },
+    "native_painn_config": {
+      "path": "experiments/r2scan3c_base_train_eval/configs/painn_r2scan3c_base_train.yaml",
+      "sha256": "4ff58da8b1b983c090f38c7233608feb7f1e10c522da7199b1d9ca078ed16567"
+    },
+    "native_charge3net_config": {
+      "path": "experiments/r2scan3c_base_train_eval/configs/charge3net_r2scan3c_base_train.yaml",
+      "sha256": "e13103362e5f2394d991d23ad10bdee0184309d3689dcd187ec56390e9299594"
+    },
+    "tip3p_release_deployment": {
+      "path": "configs/release/tip3p_r2scan3c/painn_density.yaml",
+      "sha256": "ec3a87616f72c1496a991015ee7f9753b18f8134709433681feefda774b116e9"
+    },
+    "wb97xd4_release_deployment": {
+      "path": "configs/release/wb97xd4/painn_density.yaml",
+      "sha256": "983ce3aef771b26f060a405a4a028e8782c21325faba7f87f9e0cc632f0dcf59"
+    },
+    "cross_backbone_router_test": {
+      "path": "tests/test_universal_router_integration.py",
+      "sha256": "5d3122987931af47ade5743cd9e4e72e09f1749bcde6e4ebc18b01dc2eba37aa"
+    },
+    "iodine_core_proxy": {
+      "path": "experiments/element_routed_safety_valve/artifacts/iodine_delta_sad_core_proxy_v1.json",
+      "sha256": "45a4c22d04586d143e037ae8c746f0d004d68e95d8312a3a88c40ee825704f5f"
+    },
+    "iodine_core_builder": {
+      "path": "experiments/element_routed_safety_valve/tools/build_iodine_delta_sad_core_proxy.py",
+      "sha256": "4b8f4b2b9b3b5f29d19fd67a888dcd44892f45011812e7f9b529dd815bab387e"
+    },
+    "iodine_runtime_verifier": {
+      "path": "experiments/element_routed_safety_valve/tools/verify_iodine_core_runtime.py",
+      "sha256": "41cac62f5b3132655442ef46a4001fe36039f94200bbd38d7ef7d5b6ac8f6422"
+    },
+    "iodine_radial_csv": {
+      "path": "experiments/element_routed_safety_valve/results/iodine_delta_sad_core_proxy_radial_v1.csv",
+      "sha256": "e5f0c0ca3887992ef129727321384546fcc6b2e34a6677e583b503648c61a1c5"
+    },
+    "iodine_sensitivity_csv": {
+      "path": "experiments/element_routed_safety_valve/results/iodine_delta_sad_radius_sensitivity_v1.csv",
+      "sha256": "bfeadb06a2421975f388725a31a6a2686f6782b81f06c97424a687ded12b2c46"
+    },
+    "iodine_sensitivity_json": {
+      "path": "experiments/element_routed_safety_valve/results/iodine_delta_sad_radius_sensitivity_v1.json",
+      "sha256": "c3b3c62a780ba0d368bd3c3c83332cae8c08e46c3ec183f394e78178a93c91a6"
+    },
+    "iodine_ch3i_csv": {
+      "path": "experiments/element_routed_safety_valve/results/iodine_delta_sad_ch3i_sanity_v1.csv",
+      "sha256": "8f44e62154ee9dfbcb537b8fcd94a4cbe33bd3bb3033f04e4412903f8994594c"
+    },
+    "iodine_ch3i_json": {
+      "path": "experiments/element_routed_safety_valve/results/iodine_delta_sad_ch3i_sanity_v1.json",
+      "sha256": "c2eb605932d8782173985554e77b49acc6c4c9db7b9095303e2046c3c6eb4e4a"
+    },
+    "iodine_deploy_A": {
+      "path": "experiments/element_routed_safety_valve/configs/deploy_A_r2scan3c_iodine_core.yaml",
+      "sha256": "a00ee1d3be5b5deb691dbf2dff339f25a58d8e1c50f024b085a0e3deda303534"
+    },
+    "iodine_deploy_B": {
+      "path": "experiments/element_routed_safety_valve/configs/deploy_B_wb97xd4_iodine_core.yaml",
+      "sha256": "45380715f644291805fb42ff7443810e1763580f4707ec99db68c6425fefc4e5"
+    },
+    "iodine_deploy_C": {
+      "path": "experiments/element_routed_safety_valve/configs/deploy_C_tip3p_r2scan3c_iodine_core.yaml",
+      "sha256": "7cc199c462492acc3947c6c9ac84cfbf9f1240e0ea007878adba1240d1b2863c"
+    },
+    "iodine_artifact_test": {
+      "path": "experiments/element_routed_safety_valve/tests/test_iodine_delta_sad_artifact.py",
+      "sha256": "1e96461c5883f7f90221cfebe086e5f13e7363f6f2e611567ff521533cd5a957"
+    },
+    "iodine_runtime_test": {
+      "path": "experiments/element_routed_safety_valve/tests/test_iodine_ae_core_reconstruction.py",
+      "sha256": "2037f13df27a71f3cfe9e052538228049ecfd95e1c79353677b041861d7ad599"
+    },
+    "iodine_deployment_test": {
+      "path": "experiments/element_routed_safety_valve/tests/test_iodine_core_deployment_configs.py",
+      "sha256": "43e9d69ead14d10ea63ab0403934ce4fc3f231e97e072cfac5efc830e8b4d830"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+# Released r2SCAN-3c ChargeE3Net density deployment.
+#
+# The release catalog binds this architecture to its immutable checkpoint and
+# benchmark; no checkpoint path is duplicated in this model-only file.
+
+run:
+  seed: 42
+  epochs: 42
+  nprocs: 1
+  gpu_ids: [0]
+  gpu_memory_threshold_mb: 16384
+  log_dir: outputs/release/r2scan3c_charge3net_density
+  log_steps: 20
+
+data:
+  data_root: ${PLSURFACE_DATA_ROOT}/hdf5/r2scan3c_base
+  split_file: experiments/r2scan3c_base_train_eval/manifests/training/r2scan3c_training_validation_seed42.json
+  val_frac: 0.10
+  batch_size: 1
+  val_batch_size: 1
+  train_probes: 1400
+  val_probes: 8000
+  test_probes: 66000
+  train_workers: 0
+  val_workers: 0
+  pin_memory: false
+
+graph:
+  cutoff: 4.0
+
+model:
+  backbone: charge3net
+  qmmm_field:
+    mm_eps: 1.0e-8
+    mm_field_chunk_size: 1024
+    field_transform_mode: asinh_rescaled
+    field_center_mode: qm_mean
+    field_v_scale: 10.0
+    field_e_scale: 1.0
+    field_feature_clip: 6.0
+    use_mm_field_embedding: true
+    use_potential_gauge_residual: true
+  charge3net:
+    field_channels: 128
+    num_interactions: 3
+    num_neighbors: 20
+    mul: 500
+    lmax: 3
+    basis: gaussian
+    num_basis: 20
+    spin: false
+    output_bias_init: -1.0
+    probe_decoder:
+      type: e3
+      num_interactions: 3
+      num_neighbors: 20
+      mul: 500
+      lmax: 4
+      basis: gaussian
+      num_basis: 20
+      radial_hidden: 100
+      color_hidden: 256
+      color_dropout: 0.0
+      # The shared JSON owns method-level routing.  Only ChargeE3Net's
+      # deployment-specific iodine reconstruction remains as a local overlay.
+      element_physics_trust_router:
+        enabled: true
+        config_path: configs/release/policies/r2scan3c.json
+        core_reconstruction:
+          enabled: true
+          reference: models/shared/iodine_delta_sad_core_proxy_v1.json
+          method: r2scan3c_def2_mtzvpp
+          profile: compact_0p35_0p50
+          normalization: artifact
+
+loss:
+  compute_probe_grad: false
+  eps: 1.0e-8
+  huber_delta: 0.1
+  rho_log_min: -20.0
+  rho_log_max: 7.0
+  log_rho_bound_mode: soft
+  log_rho_bound_tau: 0.25
+  phase1_end: 0
+  phase2_end: 0
+  w_rho: 50.0
+  w_grad: 0.0
+  w_sign: 0.0
+  density_exclusion_radii_angs: {'53': 0.50}
+
+optimizer:
+  lr: 1.0e-5
+  weight_decay: 1.0e-6
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+  impl: foreach
+
+scheduler:
+  beta: 10000
+  alpha: 0.5
+
+trainable:
+  policy: probe_density
+  color_head_name_tokens: [head_color, color_classifier]
+
+memory:
+  activation_checkpoint: true
+  checkpoint_atom_threshold: 1000
+  checkpoint_mm_threshold: 100000
+  checkpoint_probe_edge_threshold: 0
+  val_probe_micro_batch: 500
+  grad_clip_norm: 5.0
+  gnorm_spike_skip_threshold: 100.0
+  gnorm_debug_threshold: 20.0
+
+precision:
+  amp_precision: fp32
+  amp_loss_policy: fp32_loss
+  float32_matmul_precision: highest
+
+resume:
+  load_model: true
+  load_optimizer: true
+  load_scheduler: true
+  load_criterion: true
+  reset_step: false
+  inherit_best_metrics: true
+  inherit_optimizer_lr: true
+  skip_model_key_tokens: []
+
+validation:
+  grad_metrics: false
+  color_metrics: false
+  model_select_metric: val/ModelSelectScore
+  model_select_mode: min
+  model_select_min_delta: 0.001
+  model_select_max_raw_nonfinite: 0

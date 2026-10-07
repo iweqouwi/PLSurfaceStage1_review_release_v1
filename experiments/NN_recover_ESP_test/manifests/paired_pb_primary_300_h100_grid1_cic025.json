@@ -1,0 +1,2714 @@
+{
+  "schema": "plsurface-paired-solvated-pb-manifest-v1",
+  "purpose": "Full strict-300 matched AO-density/NN-density implicit-solvent PB benchmark. Frozen release paths: source_dir and existing_surface_dir are relative to PLSURFACE_ESP_DATA_ROOT.",
+  "source_strict_manifest": "manifests/strict_unbound_300.json",
+  "fixed_surface_root": "esp/strict_unbound/systems",
+  "path_resolution": {
+    "env": "PLSURFACE_ESP_DATA_ROOT",
+    "semantics": "Every system_dir and source_files path in systems[] is relative to the published release data root. Runners resolve them through PLSURFACE_ESP_DATA_ROOT.",
+    "release_data_root": "/mnt/nas/hk/Protein-Ligand_quantum_complex/PLSurfaceStage1_release_v1"
+  },
+  "selection": "strict_unbound_300 primary tier only; immutable vacuum SES samples from esp/strict_unbound",
+  "systems": [
+    {
+      "system_id": "5mgm_67_215_protein",
+      "pdb_id": "5mgm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5mgm_67_215_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5mgm_67_215_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 215
+    },
+    {
+      "system_id": "3ee2_33_277_protein",
+      "pdb_id": "3ee2",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3ee2_33_277_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3ee2_33_277_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 277
+    },
+    {
+      "system_id": "2c92_89_478_protein",
+      "pdb_id": "2c92",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2c92_89_478_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2c92_89_478_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 478
+    },
+    {
+      "system_id": "6h78_0_396_protein",
+      "pdb_id": "6h78",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6h78_0_396_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6h78_0_396_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 396
+    },
+    {
+      "system_id": "4uu5_38_303_protein",
+      "pdb_id": "4uu5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4uu5_38_303_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4uu5_38_303_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 303
+    },
+    {
+      "system_id": "4rx8_69_355_protein",
+      "pdb_id": "4rx8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4rx8_69_355_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4rx8_69_355_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 355
+    },
+    {
+      "system_id": "5y0z_8_452_protein",
+      "pdb_id": "5y0z",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5y0z_8_452_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5y0z_8_452_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 452
+    },
+    {
+      "system_id": "3t03_73_473_protein",
+      "pdb_id": "3t03",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3t03_73_473_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3t03_73_473_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 473
+    },
+    {
+      "system_id": "6giu_9_399_protein",
+      "pdb_id": "6giu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6giu_9_399_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6giu_9_399_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 399
+    },
+    {
+      "system_id": "6r1x_23_231_protein",
+      "pdb_id": "6r1x",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6r1x_23_231_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6r1x_23_231_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 231
+    },
+    {
+      "system_id": "4btm_22_296_protein",
+      "pdb_id": "4btm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4btm_22_296_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4btm_22_296_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 296
+    },
+    {
+      "system_id": "5f2w_63_281_protein",
+      "pdb_id": "5f2w",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5f2w_63_281_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5f2w_63_281_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 281
+    },
+    {
+      "system_id": "3cl0_37_418_protein",
+      "pdb_id": "3cl0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3cl0_37_418_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3cl0_37_418_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 418
+    },
+    {
+      "system_id": "3t6y_8_278_protein",
+      "pdb_id": "3t6y",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3t6y_8_278_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3t6y_8_278_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 278
+    },
+    {
+      "system_id": "3qaq_87_418_protein",
+      "pdb_id": "3qaq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3qaq_87_418_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3qaq_87_418_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 418
+    },
+    {
+      "system_id": "3t82_55_377_protein",
+      "pdb_id": "3t82",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3t82_55_377_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3t82_55_377_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 377
+    },
+    {
+      "system_id": "2a4g_2_418_protein",
+      "pdb_id": "2a4g",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2a4g_2_418_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2a4g_2_418_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 418
+    },
+    {
+      "system_id": "5mrm_20_350_protein",
+      "pdb_id": "5mrm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5mrm_20_350_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5mrm_20_350_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 350
+    },
+    {
+      "system_id": "1o30_65_282_protein",
+      "pdb_id": "1o30",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1o30_65_282_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1o30_65_282_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 282
+    },
+    {
+      "system_id": "4qd6_69_291_protein",
+      "pdb_id": "4qd6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4qd6_69_291_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4qd6_69_291_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 291
+    },
+    {
+      "system_id": "3ux0_65_456_protein",
+      "pdb_id": "3ux0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3ux0_65_456_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3ux0_65_456_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 456
+    },
+    {
+      "system_id": "4i0s_66_362_protein",
+      "pdb_id": "4i0s",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4i0s_66_362_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4i0s_66_362_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 362
+    },
+    {
+      "system_id": "1qhc_82_387_protein",
+      "pdb_id": "1qhc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1qhc_82_387_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1qhc_82_387_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 4,
+      "qm_real_atoms": 387
+    },
+    {
+      "system_id": "3f88_17_374_protein",
+      "pdb_id": "3f88",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3f88_17_374_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3f88_17_374_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 374
+    },
+    {
+      "system_id": "2h2d_63_405_protein",
+      "pdb_id": "2h2d",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2h2d_63_405_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2h2d_63_405_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 405
+    },
+    {
+      "system_id": "3sxf_41_436_protein",
+      "pdb_id": "3sxf",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3sxf_41_436_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3sxf_41_436_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 436
+    },
+    {
+      "system_id": "4r02_77_317_protein",
+      "pdb_id": "4r02",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4r02_77_317_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4r02_77_317_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 317
+    },
+    {
+      "system_id": "2oi2_43_276_protein",
+      "pdb_id": "2oi2",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2oi2_43_276_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2oi2_43_276_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 276
+    },
+    {
+      "system_id": "2xp7_62_289_protein",
+      "pdb_id": "2xp7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2xp7_62_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2xp7_62_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "3kqa_46_223_protein",
+      "pdb_id": "3kqa",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3kqa_46_223_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3kqa_46_223_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 223
+    },
+    {
+      "system_id": "5qil_79_483_protein",
+      "pdb_id": "5qil",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5qil_79_483_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5qil_79_483_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 483
+    },
+    {
+      "system_id": "6d9s_21_259_protein",
+      "pdb_id": "6d9s",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6d9s_21_259_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6d9s_21_259_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 259
+    },
+    {
+      "system_id": "1nw5_51_417_protein",
+      "pdb_id": "1nw5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1nw5_51_417_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1nw5_51_417_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 417
+    },
+    {
+      "system_id": "2jnp_11_315_protein",
+      "pdb_id": "2jnp",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2jnp_11_315_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2jnp_11_315_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 315
+    },
+    {
+      "system_id": "2pbw_14_401_protein",
+      "pdb_id": "2pbw",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2pbw_14_401_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2pbw_14_401_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 401
+    },
+    {
+      "system_id": "2mc1_37_333_protein",
+      "pdb_id": "2mc1",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2mc1_37_333_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2mc1_37_333_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 333
+    },
+    {
+      "system_id": "5afm_29_287_protein",
+      "pdb_id": "5afm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5afm_29_287_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5afm_29_287_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 287
+    },
+    {
+      "system_id": "4bt3_0_289_protein",
+      "pdb_id": "4bt3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4bt3_0_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4bt3_0_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "3qkd_77_415_protein",
+      "pdb_id": "3qkd",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3qkd_77_415_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3qkd_77_415_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 415
+    },
+    {
+      "system_id": "2erz_36_371_protein",
+      "pdb_id": "2erz",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2erz_36_371_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2erz_36_371_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 371
+    },
+    {
+      "system_id": "5nw0_87_381_protein",
+      "pdb_id": "5nw0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5nw0_87_381_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5nw0_87_381_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 381
+    },
+    {
+      "system_id": "6qcj_3_369_protein",
+      "pdb_id": "6qcj",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6qcj_3_369_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6qcj_3_369_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 369
+    },
+    {
+      "system_id": "4mc6_6_413_protein",
+      "pdb_id": "4mc6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4mc6_6_413_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4mc6_6_413_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 413
+    },
+    {
+      "system_id": "3gpo_43_415_protein",
+      "pdb_id": "3gpo",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3gpo_43_415_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3gpo_43_415_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 415
+    },
+    {
+      "system_id": "2or4_1_333_protein",
+      "pdb_id": "2or4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2or4_1_333_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2or4_1_333_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 333
+    },
+    {
+      "system_id": "3k41_11_258_protein",
+      "pdb_id": "3k41",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3k41_11_258_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3k41_11_258_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 258
+    },
+    {
+      "system_id": "3u3z_26_248_protein",
+      "pdb_id": "3u3z",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3u3z_26_248_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3u3z_26_248_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 248
+    },
+    {
+      "system_id": "2yog_11_295_protein",
+      "pdb_id": "2yog",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2yog_11_295_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2yog_11_295_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 295
+    },
+    {
+      "system_id": "4n9e_71_453_protein",
+      "pdb_id": "4n9e",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4n9e_71_453_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4n9e_71_453_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 453
+    },
+    {
+      "system_id": "5ovx_21_259_protein",
+      "pdb_id": "5ovx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ovx_21_259_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ovx_21_259_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 259
+    },
+    {
+      "system_id": "3d0e_14_429_protein",
+      "pdb_id": "3d0e",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3d0e_14_429_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3d0e_14_429_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 429
+    },
+    {
+      "system_id": "5j74_7_345_protein",
+      "pdb_id": "5j74",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5j74_7_345_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5j74_7_345_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 345
+    },
+    {
+      "system_id": "1w14_21_422_protein",
+      "pdb_id": "1w14",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1w14_21_422_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1w14_21_422_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 422
+    },
+    {
+      "system_id": "2w6n_86_386_protein",
+      "pdb_id": "2w6n",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2w6n_86_386_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2w6n_86_386_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 386
+    },
+    {
+      "system_id": "5w5u_86_283_protein",
+      "pdb_id": "5w5u",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5w5u_86_283_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5w5u_86_283_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 283
+    },
+    {
+      "system_id": "6ink_54_210_protein",
+      "pdb_id": "6ink",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6ink_54_210_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6ink_54_210_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 210
+    },
+    {
+      "system_id": "3su3_8_415_protein",
+      "pdb_id": "3su3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3su3_8_415_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3su3_8_415_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 415
+    },
+    {
+      "system_id": "6j7l_76_392_protein",
+      "pdb_id": "6j7l",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6j7l_76_392_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6j7l_76_392_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 392
+    },
+    {
+      "system_id": "5ema_65_362_protein",
+      "pdb_id": "5ema",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ema_65_362_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ema_65_362_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 362
+    },
+    {
+      "system_id": "9abp_91_347_protein",
+      "pdb_id": "9abp",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/9abp_91_347_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/9abp_91_347_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 347
+    },
+    {
+      "system_id": "2i4d_59_476_protein",
+      "pdb_id": "2i4d",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2i4d_59_476_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2i4d_59_476_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 476
+    },
+    {
+      "system_id": "3le8_14_451_protein",
+      "pdb_id": "3le8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3le8_14_451_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3le8_14_451_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 451
+    },
+    {
+      "system_id": "4e5i_19_313_protein",
+      "pdb_id": "4e5i",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4e5i_19_313_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4e5i_19_313_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 313
+    },
+    {
+      "system_id": "5etm_0_294_protein",
+      "pdb_id": "5etm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5etm_0_294_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5etm_0_294_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 294
+    },
+    {
+      "system_id": "6b22_95_225_protein",
+      "pdb_id": "6b22",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6b22_95_225_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6b22_95_225_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 225
+    },
+    {
+      "system_id": "4h2o_66_279_protein",
+      "pdb_id": "4h2o",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4h2o_66_279_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4h2o_66_279_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 279
+    },
+    {
+      "system_id": "5f5i_8_404_protein",
+      "pdb_id": "5f5i",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5f5i_8_404_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5f5i_8_404_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 404
+    },
+    {
+      "system_id": "6mvu_85_209_protein",
+      "pdb_id": "6mvu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6mvu_85_209_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6mvu_85_209_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 209
+    },
+    {
+      "system_id": "3gc4_13_414_protein",
+      "pdb_id": "3gc4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3gc4_13_414_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3gc4_13_414_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 414
+    },
+    {
+      "system_id": "6mil_19_384_protein",
+      "pdb_id": "6mil",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6mil_19_384_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6mil_19_384_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 384
+    },
+    {
+      "system_id": "2y4l_14_440_protein",
+      "pdb_id": "2y4l",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2y4l_14_440_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2y4l_14_440_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 440
+    },
+    {
+      "system_id": "3vi5_37_385_protein",
+      "pdb_id": "3vi5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3vi5_37_385_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3vi5_37_385_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 385
+    },
+    {
+      "system_id": "3kqm_69_256_protein",
+      "pdb_id": "3kqm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3kqm_69_256_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3kqm_69_256_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 256
+    },
+    {
+      "system_id": "4mbc_70_276_protein",
+      "pdb_id": "4mbc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4mbc_70_276_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4mbc_70_276_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 276
+    },
+    {
+      "system_id": "3bl9_61_435_protein",
+      "pdb_id": "3bl9",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3bl9_61_435_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3bl9_61_435_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 435
+    },
+    {
+      "system_id": "2i0g_33_387_protein",
+      "pdb_id": "2i0g",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2i0g_33_387_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2i0g_33_387_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 387
+    },
+    {
+      "system_id": "5fnu_83_384_protein",
+      "pdb_id": "5fnu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5fnu_83_384_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5fnu_83_384_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 384
+    },
+    {
+      "system_id": "2ew6_17_305_protein",
+      "pdb_id": "2ew6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2ew6_17_305_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2ew6_17_305_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 305
+    },
+    {
+      "system_id": "5wa6_98_472_protein",
+      "pdb_id": "5wa6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5wa6_98_472_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5wa6_98_472_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 472
+    },
+    {
+      "system_id": "2p2a_10_454_protein",
+      "pdb_id": "2p2a",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2p2a_10_454_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2p2a_10_454_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 454
+    },
+    {
+      "system_id": "6bfn_98_326_protein",
+      "pdb_id": "6bfn",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6bfn_98_326_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6bfn_98_326_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 326
+    },
+    {
+      "system_id": "2vl8_53_295_protein",
+      "pdb_id": "2vl8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2vl8_53_295_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2vl8_53_295_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 295
+    },
+    {
+      "system_id": "1q5k_8_293_protein",
+      "pdb_id": "1q5k",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1q5k_8_293_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1q5k_8_293_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 293
+    },
+    {
+      "system_id": "4h4b_20_263_protein",
+      "pdb_id": "4h4b",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4h4b_20_263_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4h4b_20_263_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 4,
+      "qm_real_atoms": 263
+    },
+    {
+      "system_id": "2osc_95_461_protein",
+      "pdb_id": "2osc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2osc_95_461_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2osc_95_461_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 461
+    },
+    {
+      "system_id": "1oeb_44_277_protein",
+      "pdb_id": "1oeb",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1oeb_44_277_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1oeb_44_277_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -5,
+      "qm_real_atoms": 277
+    },
+    {
+      "system_id": "3lqj_43_445_protein",
+      "pdb_id": "3lqj",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3lqj_43_445_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3lqj_43_445_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -7,
+      "qm_real_atoms": 445
+    },
+    {
+      "system_id": "5hjb_78_355_protein",
+      "pdb_id": "5hjb",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5hjb_78_355_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5hjb_78_355_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 355
+    },
+    {
+      "system_id": "5apj_14_478_protein",
+      "pdb_id": "5apj",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5apj_14_478_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5apj_14_478_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 478
+    },
+    {
+      "system_id": "3bft_41_354_protein",
+      "pdb_id": "3bft",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3bft_41_354_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3bft_41_354_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 354
+    },
+    {
+      "system_id": "5ef8_72_230_protein",
+      "pdb_id": "5ef8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ef8_72_230_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ef8_72_230_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 230
+    },
+    {
+      "system_id": "5ap0_66_297_protein",
+      "pdb_id": "5ap0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ap0_66_297_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ap0_66_297_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 297
+    },
+    {
+      "system_id": "2j50_36_458_protein",
+      "pdb_id": "2j50",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2j50_36_458_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2j50_36_458_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 458
+    },
+    {
+      "system_id": "1gx0_18_371_protein",
+      "pdb_id": "1gx0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1gx0_18_371_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1gx0_18_371_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 371
+    },
+    {
+      "system_id": "4x14_58_323_protein",
+      "pdb_id": "4x14",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4x14_58_323_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4x14_58_323_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 323
+    },
+    {
+      "system_id": "3qi3_50_328_protein",
+      "pdb_id": "3qi3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3qi3_50_328_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3qi3_50_328_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 328
+    },
+    {
+      "system_id": "3atu_8_418_protein",
+      "pdb_id": "3atu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3atu_8_418_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3atu_8_418_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 418
+    },
+    {
+      "system_id": "4tn4_76_420_protein",
+      "pdb_id": "4tn4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4tn4_76_420_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4tn4_76_420_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 420
+    },
+    {
+      "system_id": "2wo8_38_344_protein",
+      "pdb_id": "2wo8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2wo8_38_344_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2wo8_38_344_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 344
+    },
+    {
+      "system_id": "4x13_13_285_protein",
+      "pdb_id": "4x13",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4x13_13_285_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4x13_13_285_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 285
+    },
+    {
+      "system_id": "4nnr_26_254_protein",
+      "pdb_id": "4nnr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4nnr_26_254_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4nnr_26_254_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 254
+    },
+    {
+      "system_id": "6ipi_56_204_protein",
+      "pdb_id": "6ipi",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6ipi_56_204_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6ipi_56_204_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 204
+    },
+    {
+      "system_id": "3uwl_11_426_protein",
+      "pdb_id": "3uwl",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3uwl_11_426_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3uwl_11_426_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 426
+    },
+    {
+      "system_id": "4bvb_40_242_protein",
+      "pdb_id": "4bvb",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4bvb_40_242_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4bvb_40_242_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 242
+    },
+    {
+      "system_id": "3l0n_83_446_protein",
+      "pdb_id": "3l0n",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3l0n_83_446_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3l0n_83_446_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 446
+    },
+    {
+      "system_id": "1vyw_20_325_protein",
+      "pdb_id": "1vyw",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1vyw_20_325_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1vyw_20_325_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 325
+    },
+    {
+      "system_id": "1i32_64_412_protein",
+      "pdb_id": "1i32",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1i32_64_412_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1i32_64_412_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 412
+    },
+    {
+      "system_id": "2o5d_18_395_protein",
+      "pdb_id": "2o5d",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2o5d_18_395_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2o5d_18_395_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 395
+    },
+    {
+      "system_id": "3cr5_82_224_protein",
+      "pdb_id": "3cr5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3cr5_82_224_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3cr5_82_224_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 224
+    },
+    {
+      "system_id": "3arq_9_256_protein",
+      "pdb_id": "3arq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3arq_9_256_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3arq_9_256_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 256
+    },
+    {
+      "system_id": "4hup_63_461_protein",
+      "pdb_id": "4hup",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4hup_63_461_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4hup_63_461_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 461
+    },
+    {
+      "system_id": "4o75_96_304_protein",
+      "pdb_id": "4o75",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4o75_96_304_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4o75_96_304_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 304
+    },
+    {
+      "system_id": "5vgi_50_326_protein",
+      "pdb_id": "5vgi",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5vgi_50_326_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5vgi_50_326_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 326
+    },
+    {
+      "system_id": "6gu4_83_389_protein",
+      "pdb_id": "6gu4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6gu4_83_389_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6gu4_83_389_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 389
+    },
+    {
+      "system_id": "5npf_40_413_protein",
+      "pdb_id": "5npf",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5npf_40_413_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5npf_40_413_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 413
+    },
+    {
+      "system_id": "4xv9_95_474_protein",
+      "pdb_id": "4xv9",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4xv9_95_474_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4xv9_95_474_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 474
+    },
+    {
+      "system_id": "3m89_95_346_protein",
+      "pdb_id": "3m89",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3m89_95_346_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3m89_95_346_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 346
+    },
+    {
+      "system_id": "6apt_40_292_protein",
+      "pdb_id": "6apt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6apt_40_292_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6apt_40_292_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 292
+    },
+    {
+      "system_id": "1gyy_8_281_protein",
+      "pdb_id": "1gyy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1gyy_8_281_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1gyy_8_281_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 281
+    },
+    {
+      "system_id": "2gz2_33_217_protein",
+      "pdb_id": "2gz2",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2gz2_33_217_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2gz2_33_217_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 217
+    },
+    {
+      "system_id": "4azy_45_408_protein",
+      "pdb_id": "4azy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4azy_45_408_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4azy_45_408_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 408
+    },
+    {
+      "system_id": "4bd3_19_259_protein",
+      "pdb_id": "4bd3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4bd3_19_259_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4bd3_19_259_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 259
+    },
+    {
+      "system_id": "6jag_48_462_protein",
+      "pdb_id": "6jag",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6jag_48_462_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6jag_48_462_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 462
+    },
+    {
+      "system_id": "6m8w_82_323_protein",
+      "pdb_id": "6m8w",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6m8w_82_323_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6m8w_82_323_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 323
+    },
+    {
+      "system_id": "3hv7_53_484_protein",
+      "pdb_id": "3hv7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3hv7_53_484_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3hv7_53_484_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 484
+    },
+    {
+      "system_id": "3sgx_28_302_protein",
+      "pdb_id": "3sgx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3sgx_28_302_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3sgx_28_302_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 302
+    },
+    {
+      "system_id": "6e86_18_236_protein",
+      "pdb_id": "6e86",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6e86_18_236_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6e86_18_236_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 236
+    },
+    {
+      "system_id": "4rvr_12_255_protein",
+      "pdb_id": "4rvr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4rvr_12_255_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4rvr_12_255_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 255
+    },
+    {
+      "system_id": "3ckp_75_494_protein",
+      "pdb_id": "3ckp",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3ckp_75_494_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3ckp_75_494_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 494
+    },
+    {
+      "system_id": "3fe7_10_365_protein",
+      "pdb_id": "3fe7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3fe7_10_365_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3fe7_10_365_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 365
+    },
+    {
+      "system_id": "3su4_90_343_protein",
+      "pdb_id": "3su4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3su4_90_343_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3su4_90_343_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 343
+    },
+    {
+      "system_id": "2xh5_26_388_protein",
+      "pdb_id": "2xh5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2xh5_26_388_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2xh5_26_388_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 388
+    },
+    {
+      "system_id": "5v9t_68_425_protein",
+      "pdb_id": "5v9t",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5v9t_68_425_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5v9t_68_425_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 425
+    },
+    {
+      "system_id": "5umy_43_438_protein",
+      "pdb_id": "5umy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5umy_43_438_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5umy_43_438_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 438
+    },
+    {
+      "system_id": "3eys_44_343_protein",
+      "pdb_id": "3eys",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3eys_44_343_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3eys_44_343_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 343
+    },
+    {
+      "system_id": "4r0a_62_238_protein",
+      "pdb_id": "4r0a",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4r0a_62_238_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4r0a_62_238_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 238
+    },
+    {
+      "system_id": "3kqt_37_251_protein",
+      "pdb_id": "3kqt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3kqt_37_251_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3kqt_37_251_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 251
+    },
+    {
+      "system_id": "4i67_60_269_protein",
+      "pdb_id": "4i67",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4i67_60_269_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4i67_60_269_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 269
+    },
+    {
+      "system_id": "4h1e_73_446_protein",
+      "pdb_id": "4h1e",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4h1e_73_446_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4h1e_73_446_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 446
+    },
+    {
+      "system_id": "4amx_86_280_protein",
+      "pdb_id": "4amx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4amx_86_280_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4amx_86_280_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 280
+    },
+    {
+      "system_id": "4z9l_97_411_protein",
+      "pdb_id": "4z9l",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4z9l_97_411_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4z9l_97_411_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 411
+    },
+    {
+      "system_id": "4rrs_32_331_protein",
+      "pdb_id": "4rrs",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4rrs_32_331_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4rrs_32_331_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 331
+    },
+    {
+      "system_id": "5u9d_10_432_protein",
+      "pdb_id": "5u9d",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5u9d_10_432_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5u9d_10_432_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 432
+    },
+    {
+      "system_id": "5vew_45_368_protein",
+      "pdb_id": "5vew",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5vew_45_368_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5vew_45_368_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 368
+    },
+    {
+      "system_id": "6cj1_6_258_protein",
+      "pdb_id": "6cj1",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6cj1_6_258_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6cj1_6_258_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 258
+    },
+    {
+      "system_id": "3qsd_87_286_protein",
+      "pdb_id": "3qsd",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3qsd_87_286_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3qsd_87_286_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 286
+    },
+    {
+      "system_id": "4ncn_89_405_protein",
+      "pdb_id": "4ncn",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4ncn_89_405_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4ncn_89_405_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 405
+    },
+    {
+      "system_id": "1rr6_59_354_protein",
+      "pdb_id": "1rr6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1rr6_59_354_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1rr6_59_354_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 354
+    },
+    {
+      "system_id": "5f74_27_363_protein",
+      "pdb_id": "5f74",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5f74_27_363_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5f74_27_363_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 4,
+      "qm_real_atoms": 363
+    },
+    {
+      "system_id": "3fpm_37_348_protein",
+      "pdb_id": "3fpm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3fpm_37_348_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3fpm_37_348_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 348
+    },
+    {
+      "system_id": "6r4k_26_435_protein",
+      "pdb_id": "6r4k",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6r4k_26_435_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6r4k_26_435_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 435
+    },
+    {
+      "system_id": "4emv_25_404_protein",
+      "pdb_id": "4emv",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4emv_25_404_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4emv_25_404_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 404
+    },
+    {
+      "system_id": "4dmw_54_334_protein",
+      "pdb_id": "4dmw",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4dmw_54_334_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4dmw_54_334_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 334
+    },
+    {
+      "system_id": "1gwv_15_233_protein",
+      "pdb_id": "1gwv",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1gwv_15_233_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1gwv_15_233_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 233
+    },
+    {
+      "system_id": "3d9m_40_282_protein",
+      "pdb_id": "3d9m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3d9m_40_282_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3d9m_40_282_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 282
+    },
+    {
+      "system_id": "1w1g_69_229_protein",
+      "pdb_id": "1w1g",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1w1g_69_229_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1w1g_69_229_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 229
+    },
+    {
+      "system_id": "1agm_58_471_protein",
+      "pdb_id": "1agm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1agm_58_471_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1agm_58_471_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 471
+    },
+    {
+      "system_id": "1r78_16_258_protein",
+      "pdb_id": "1r78",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1r78_16_258_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1r78_16_258_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 258
+    },
+    {
+      "system_id": "1qxl_3_485_protein",
+      "pdb_id": "1qxl",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1qxl_3_485_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1qxl_3_485_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 485
+    },
+    {
+      "system_id": "1n43_36_355_protein",
+      "pdb_id": "1n43",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1n43_36_355_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1n43_36_355_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 355
+    },
+    {
+      "system_id": "6ak4_88_445_protein",
+      "pdb_id": "6ak4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6ak4_88_445_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6ak4_88_445_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 445
+    },
+    {
+      "system_id": "4b4m_9_397_protein",
+      "pdb_id": "4b4m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4b4m_9_397_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4b4m_9_397_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 397
+    },
+    {
+      "system_id": "6pga_53_285_protein",
+      "pdb_id": "6pga",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6pga_53_285_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6pga_53_285_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 285
+    },
+    {
+      "system_id": "3rtx_22_234_protein",
+      "pdb_id": "3rtx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3rtx_22_234_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3rtx_22_234_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 234
+    },
+    {
+      "system_id": "5qim_82_493_protein",
+      "pdb_id": "5qim",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5qim_82_493_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5qim_82_493_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 493
+    },
+    {
+      "system_id": "5adt_9_368_protein",
+      "pdb_id": "5adt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5adt_9_368_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5adt_9_368_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 368
+    },
+    {
+      "system_id": "5we9_36_367_protein",
+      "pdb_id": "5we9",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5we9_36_367_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5we9_36_367_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 367
+    },
+    {
+      "system_id": "5wg5_81_398_protein",
+      "pdb_id": "5wg5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5wg5_81_398_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5wg5_81_398_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 398
+    },
+    {
+      "system_id": "6md7_71_457_protein",
+      "pdb_id": "6md7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6md7_71_457_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6md7_71_457_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 457
+    },
+    {
+      "system_id": "4q18_51_441_protein",
+      "pdb_id": "4q18",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4q18_51_441_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4q18_51_441_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 441
+    },
+    {
+      "system_id": "1h1r_81_367_protein",
+      "pdb_id": "1h1r",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1h1r_81_367_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1h1r_81_367_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 367
+    },
+    {
+      "system_id": "4bgy_21_292_protein",
+      "pdb_id": "4bgy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4bgy_21_292_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4bgy_21_292_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 292
+    },
+    {
+      "system_id": "3p8o_96_285_protein",
+      "pdb_id": "3p8o",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3p8o_96_285_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3p8o_96_285_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 285
+    },
+    {
+      "system_id": "2oc1_51_298_protein",
+      "pdb_id": "2oc1",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2oc1_51_298_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2oc1_51_298_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 298
+    },
+    {
+      "system_id": "2xru_12_410_protein",
+      "pdb_id": "2xru",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2xru_12_410_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2xru_12_410_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 410
+    },
+    {
+      "system_id": "3r00_80_259_protein",
+      "pdb_id": "3r00",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3r00_80_259_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3r00_80_259_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 259
+    },
+    {
+      "system_id": "2y6o_6_410_protein",
+      "pdb_id": "2y6o",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2y6o_6_410_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2y6o_6_410_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 410
+    },
+    {
+      "system_id": "4wup_8_316_protein",
+      "pdb_id": "4wup",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4wup_8_316_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4wup_8_316_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 316
+    },
+    {
+      "system_id": "1ppw_67_413_protein",
+      "pdb_id": "1ppw",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1ppw_67_413_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1ppw_67_413_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 413
+    },
+    {
+      "system_id": "4q46_17_346_protein",
+      "pdb_id": "4q46",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4q46_17_346_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4q46_17_346_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 4,
+      "qm_real_atoms": 346
+    },
+    {
+      "system_id": "4u6e_99_219_protein",
+      "pdb_id": "4u6e",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4u6e_99_219_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4u6e_99_219_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 219
+    },
+    {
+      "system_id": "2w6z_91_270_protein",
+      "pdb_id": "2w6z",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2w6z_91_270_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2w6z_91_270_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 270
+    },
+    {
+      "system_id": "5diu_62_434_protein",
+      "pdb_id": "5diu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5diu_62_434_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5diu_62_434_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 434
+    },
+    {
+      "system_id": "4ijq_91_398_protein",
+      "pdb_id": "4ijq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4ijq_91_398_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4ijq_91_398_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 398
+    },
+    {
+      "system_id": "6czf_82_390_protein",
+      "pdb_id": "6czf",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6czf_82_390_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6czf_82_390_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 8,
+      "qm_real_atoms": 390
+    },
+    {
+      "system_id": "3vha_87_318_protein",
+      "pdb_id": "3vha",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3vha_87_318_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3vha_87_318_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 318
+    },
+    {
+      "system_id": "6eqm_97_456_protein",
+      "pdb_id": "6eqm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6eqm_97_456_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6eqm_97_456_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 456
+    },
+    {
+      "system_id": "3otq_50_414_protein",
+      "pdb_id": "3otq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3otq_50_414_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3otq_50_414_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 414
+    },
+    {
+      "system_id": "5ewy_5_343_protein",
+      "pdb_id": "5ewy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ewy_5_343_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ewy_5_343_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 343
+    },
+    {
+      "system_id": "5am6_21_287_protein",
+      "pdb_id": "5am6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5am6_21_287_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5am6_21_287_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 287
+    },
+    {
+      "system_id": "3kyf_33_293_protein",
+      "pdb_id": "3kyf",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3kyf_33_293_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3kyf_33_293_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 293
+    },
+    {
+      "system_id": "3tvl_88_299_protein",
+      "pdb_id": "3tvl",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3tvl_88_299_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3tvl_88_299_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 299
+    },
+    {
+      "system_id": "2c6e_77_462_protein",
+      "pdb_id": "2c6e",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2c6e_77_462_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2c6e_77_462_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 462
+    },
+    {
+      "system_id": "6dzq_81_202_protein",
+      "pdb_id": "6dzq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6dzq_81_202_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6dzq_81_202_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 202
+    },
+    {
+      "system_id": "6chn_87_435_protein",
+      "pdb_id": "6chn",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6chn_87_435_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6chn_87_435_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 435
+    },
+    {
+      "system_id": "1p17_46_301_protein",
+      "pdb_id": "1p17",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1p17_46_301_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1p17_46_301_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 301
+    },
+    {
+      "system_id": "2y67_12_473_protein",
+      "pdb_id": "2y67",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2y67_12_473_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2y67_12_473_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 473
+    },
+    {
+      "system_id": "3frz_25_306_protein",
+      "pdb_id": "3frz",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3frz_25_306_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3frz_25_306_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 306
+    },
+    {
+      "system_id": "5aoi_30_289_protein",
+      "pdb_id": "5aoi",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5aoi_30_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5aoi_30_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "1q6m_30_289_protein",
+      "pdb_id": "1q6m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1q6m_30_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1q6m_30_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "2xqq_34_424_protein",
+      "pdb_id": "2xqq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2xqq_34_424_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2xqq_34_424_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 424
+    },
+    {
+      "system_id": "6p86_96_384_protein",
+      "pdb_id": "6p86",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6p86_96_384_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6p86_96_384_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 384
+    },
+    {
+      "system_id": "4zg7_89_369_protein",
+      "pdb_id": "4zg7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4zg7_89_369_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4zg7_89_369_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 369
+    },
+    {
+      "system_id": "1sqt_90_323_protein",
+      "pdb_id": "1sqt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1sqt_90_323_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1sqt_90_323_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 323
+    },
+    {
+      "system_id": "5ewz_34_463_protein",
+      "pdb_id": "5ewz",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ewz_34_463_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ewz_34_463_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 463
+    },
+    {
+      "system_id": "6q7a_61_428_protein",
+      "pdb_id": "6q7a",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6q7a_61_428_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6q7a_61_428_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 428
+    },
+    {
+      "system_id": "1u32_91_315_protein",
+      "pdb_id": "1u32",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1u32_91_315_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1u32_91_315_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 315
+    },
+    {
+      "system_id": "5mme_96_289_protein",
+      "pdb_id": "5mme",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5mme_96_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5mme_96_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "5urm_5_283_protein",
+      "pdb_id": "5urm",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5urm_5_283_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5urm_5_283_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 283
+    },
+    {
+      "system_id": "2o1c_65_260_protein",
+      "pdb_id": "2o1c",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2o1c_65_260_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2o1c_65_260_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 260
+    },
+    {
+      "system_id": "4crl_77_415_protein",
+      "pdb_id": "4crl",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4crl_77_415_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4crl_77_415_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 415
+    },
+    {
+      "system_id": "3ctr_20_212_protein",
+      "pdb_id": "3ctr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3ctr_20_212_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3ctr_20_212_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 212
+    },
+    {
+      "system_id": "3v78_81_422_protein",
+      "pdb_id": "3v78",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3v78_81_422_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3v78_81_422_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 422
+    },
+    {
+      "system_id": "4rhy_85_364_protein",
+      "pdb_id": "4rhy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4rhy_85_364_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4rhy_85_364_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 364
+    },
+    {
+      "system_id": "5xmr_76_469_protein",
+      "pdb_id": "5xmr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5xmr_76_469_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5xmr_76_469_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 469
+    },
+    {
+      "system_id": "3d28_66_311_protein",
+      "pdb_id": "3d28",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3d28_66_311_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3d28_66_311_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 311
+    },
+    {
+      "system_id": "5uf0_48_234_protein",
+      "pdb_id": "5uf0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5uf0_48_234_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5uf0_48_234_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 234
+    },
+    {
+      "system_id": "2jt5_13_271_protein",
+      "pdb_id": "2jt5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2jt5_13_271_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2jt5_13_271_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 271
+    },
+    {
+      "system_id": "3cbs_29_431_protein",
+      "pdb_id": "3cbs",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3cbs_29_431_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3cbs_29_431_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 431
+    },
+    {
+      "system_id": "5akg_15_308_protein",
+      "pdb_id": "5akg",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5akg_15_308_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5akg_15_308_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 308
+    },
+    {
+      "system_id": "2a0t_85_349_protein",
+      "pdb_id": "2a0t",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2a0t_85_349_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2a0t_85_349_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 4,
+      "qm_real_atoms": 349
+    },
+    {
+      "system_id": "3s3r_90_377_protein",
+      "pdb_id": "3s3r",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3s3r_90_377_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3s3r_90_377_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 377
+    },
+    {
+      "system_id": "4jx7_19_402_protein",
+      "pdb_id": "4jx7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4jx7_19_402_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4jx7_19_402_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 402
+    },
+    {
+      "system_id": "3d7m_23_407_protein",
+      "pdb_id": "3d7m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3d7m_23_407_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3d7m_23_407_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 407
+    },
+    {
+      "system_id": "3tt4_40_340_protein",
+      "pdb_id": "3tt4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3tt4_40_340_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3tt4_40_340_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 340
+    },
+    {
+      "system_id": "4p2t_4_298_protein",
+      "pdb_id": "4p2t",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4p2t_4_298_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4p2t_4_298_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 298
+    },
+    {
+      "system_id": "3mle_30_275_protein",
+      "pdb_id": "3mle",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3mle_30_275_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3mle_30_275_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 275
+    },
+    {
+      "system_id": "4e5f_54_255_protein",
+      "pdb_id": "4e5f",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4e5f_54_255_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4e5f_54_255_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 255
+    },
+    {
+      "system_id": "4l4m_61_424_protein",
+      "pdb_id": "4l4m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4l4m_61_424_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4l4m_61_424_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 424
+    },
+    {
+      "system_id": "5toe_67_284_protein",
+      "pdb_id": "5toe",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5toe_67_284_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5toe_67_284_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 284
+    },
+    {
+      "system_id": "4zjw_89_413_protein",
+      "pdb_id": "4zjw",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4zjw_89_413_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4zjw_89_413_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 413
+    },
+    {
+      "system_id": "4nmt_48_361_protein",
+      "pdb_id": "4nmt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4nmt_48_361_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4nmt_48_361_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 361
+    },
+    {
+      "system_id": "4gr0_96_422_protein",
+      "pdb_id": "4gr0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4gr0_96_422_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4gr0_96_422_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 422
+    },
+    {
+      "system_id": "5lm4_79_326_protein",
+      "pdb_id": "5lm4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5lm4_79_326_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5lm4_79_326_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 326
+    },
+    {
+      "system_id": "3nf7_90_276_protein",
+      "pdb_id": "3nf7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3nf7_90_276_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3nf7_90_276_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 276
+    },
+    {
+      "system_id": "4li0_79_289_protein",
+      "pdb_id": "4li0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4li0_79_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4li0_79_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "5aae_41_462_protein",
+      "pdb_id": "5aae",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5aae_41_462_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5aae_41_462_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 462
+    },
+    {
+      "system_id": "6py0_54_391_protein",
+      "pdb_id": "6py0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6py0_54_391_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6py0_54_391_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 391
+    },
+    {
+      "system_id": "6iph_46_316_protein",
+      "pdb_id": "6iph",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6iph_46_316_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6iph_46_316_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 316
+    },
+    {
+      "system_id": "2feq_9_399_protein",
+      "pdb_id": "2feq",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2feq_9_399_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2feq_9_399_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -7,
+      "qm_real_atoms": 399
+    },
+    {
+      "system_id": "3v0l_14_405_protein",
+      "pdb_id": "3v0l",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3v0l_14_405_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3v0l_14_405_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 405
+    },
+    {
+      "system_id": "4li7_11_478_protein",
+      "pdb_id": "4li7",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4li7_11_478_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4li7_11_478_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 478
+    },
+    {
+      "system_id": "5uv2_84_381_protein",
+      "pdb_id": "5uv2",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5uv2_84_381_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5uv2_84_381_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 381
+    },
+    {
+      "system_id": "2w68_17_241_protein",
+      "pdb_id": "2w68",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2w68_17_241_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2w68_17_241_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 241
+    },
+    {
+      "system_id": "4k60_58_239_protein",
+      "pdb_id": "4k60",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4k60_58_239_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4k60_58_239_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 239
+    },
+    {
+      "system_id": "6en5_89_401_protein",
+      "pdb_id": "6en5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6en5_89_401_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6en5_89_401_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 401
+    },
+    {
+      "system_id": "3ldp_18_287_protein",
+      "pdb_id": "3ldp",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3ldp_18_287_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3ldp_18_287_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 287
+    },
+    {
+      "system_id": "3tfv_44_420_protein",
+      "pdb_id": "3tfv",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3tfv_44_420_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3tfv_44_420_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 420
+    },
+    {
+      "system_id": "1q72_22_326_protein",
+      "pdb_id": "1q72",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1q72_22_326_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1q72_22_326_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 326
+    },
+    {
+      "system_id": "3db8_45_418_protein",
+      "pdb_id": "3db8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3db8_45_418_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3db8_45_418_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 418
+    },
+    {
+      "system_id": "4msc_27_311_protein",
+      "pdb_id": "4msc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4msc_27_311_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4msc_27_311_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 311
+    },
+    {
+      "system_id": "5u66_61_277_protein",
+      "pdb_id": "5u66",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5u66_61_277_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5u66_61_277_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 277
+    },
+    {
+      "system_id": "5wep_51_266_protein",
+      "pdb_id": "5wep",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5wep_51_266_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5wep_51_266_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 266
+    },
+    {
+      "system_id": "2w0s_18_421_protein",
+      "pdb_id": "2w0s",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2w0s_18_421_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2w0s_18_421_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 421
+    },
+    {
+      "system_id": "5ap3_81_382_protein",
+      "pdb_id": "5ap3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5ap3_81_382_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5ap3_81_382_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 382
+    },
+    {
+      "system_id": "3vws_66_316_protein",
+      "pdb_id": "3vws",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3vws_66_316_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3vws_66_316_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 3,
+      "qm_real_atoms": 316
+    },
+    {
+      "system_id": "4pmt_87_323_protein",
+      "pdb_id": "4pmt",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4pmt_87_323_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4pmt_87_323_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 323
+    },
+    {
+      "system_id": "3d20_41_492_protein",
+      "pdb_id": "3d20",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3d20_41_492_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3d20_41_492_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 492
+    },
+    {
+      "system_id": "5x28_37_476_protein",
+      "pdb_id": "5x28",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5x28_37_476_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5x28_37_476_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 476
+    },
+    {
+      "system_id": "3vid_98_220_protein",
+      "pdb_id": "3vid",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3vid_98_220_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3vid_98_220_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 220
+    },
+    {
+      "system_id": "6od6_79_260_protein",
+      "pdb_id": "6od6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6od6_79_260_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6od6_79_260_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 260
+    },
+    {
+      "system_id": "2lp8_47_446_protein",
+      "pdb_id": "2lp8",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2lp8_47_446_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2lp8_47_446_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 446
+    },
+    {
+      "system_id": "1h4n_10_261_protein",
+      "pdb_id": "1h4n",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1h4n_10_261_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1h4n_10_261_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 261
+    },
+    {
+      "system_id": "2jds_71_485_protein",
+      "pdb_id": "2jds",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2jds_71_485_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2jds_71_485_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 485
+    },
+    {
+      "system_id": "2uy5_67_304_protein",
+      "pdb_id": "2uy5",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2uy5_67_304_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2uy5_67_304_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 304
+    },
+    {
+      "system_id": "4wt2_68_489_protein",
+      "pdb_id": "4wt2",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4wt2_68_489_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4wt2_68_489_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 489
+    },
+    {
+      "system_id": "6k3l_5_328_protein",
+      "pdb_id": "6k3l",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6k3l_5_328_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6k3l_5_328_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 328
+    },
+    {
+      "system_id": "4urn_84_218_protein",
+      "pdb_id": "4urn",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4urn_84_218_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4urn_84_218_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 218
+    },
+    {
+      "system_id": "2qp6_23_226_protein",
+      "pdb_id": "2qp6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2qp6_23_226_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2qp6_23_226_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 226
+    },
+    {
+      "system_id": "6k4r_30_400_protein",
+      "pdb_id": "6k4r",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6k4r_30_400_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6k4r_30_400_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 400
+    },
+    {
+      "system_id": "1zs0_7_344_protein",
+      "pdb_id": "1zs0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1zs0_7_344_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1zs0_7_344_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 344
+    },
+    {
+      "system_id": "5lli_10_358_protein",
+      "pdb_id": "5lli",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5lli_10_358_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5lli_10_358_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 358
+    },
+    {
+      "system_id": "4i9z_43_336_protein",
+      "pdb_id": "4i9z",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4i9z_43_336_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4i9z_43_336_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 336
+    },
+    {
+      "system_id": "4v1c_88_422_protein",
+      "pdb_id": "4v1c",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4v1c_88_422_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4v1c_88_422_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 422
+    },
+    {
+      "system_id": "2vpp_9_401_protein",
+      "pdb_id": "2vpp",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2vpp_9_401_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2vpp_9_401_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 401
+    },
+    {
+      "system_id": "1xt3_41_228_protein",
+      "pdb_id": "1xt3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1xt3_41_228_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1xt3_41_228_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 228
+    },
+    {
+      "system_id": "4yee_73_277_protein",
+      "pdb_id": "4yee",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4yee_73_277_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4yee_73_277_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 277
+    },
+    {
+      "system_id": "4azc_4_226_protein",
+      "pdb_id": "4azc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4azc_4_226_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4azc_4_226_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -4,
+      "qm_real_atoms": 226
+    },
+    {
+      "system_id": "5alg_76_500_protein",
+      "pdb_id": "5alg",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5alg_76_500_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5alg_76_500_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 500
+    },
+    {
+      "system_id": "5knr_11_320_protein",
+      "pdb_id": "5knr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5knr_11_320_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5knr_11_320_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -3,
+      "qm_real_atoms": 320
+    },
+    {
+      "system_id": "3jrx_87_460_protein",
+      "pdb_id": "3jrx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3jrx_87_460_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3jrx_87_460_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 460
+    },
+    {
+      "system_id": "4or4_90_325_protein",
+      "pdb_id": "4or4",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4or4_90_325_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4or4_90_325_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 325
+    },
+    {
+      "system_id": "6hmb_37_289_protein",
+      "pdb_id": "6hmb",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6hmb_37_289_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6hmb_37_289_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 289
+    },
+    {
+      "system_id": "4tyb_77_224_protein",
+      "pdb_id": "4tyb",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4tyb_77_224_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4tyb_77_224_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 224
+    },
+    {
+      "system_id": "6pxc_26_422_protein",
+      "pdb_id": "6pxc",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/6pxc_26_422_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/6pxc_26_422_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 5,
+      "qm_real_atoms": 422
+    },
+    {
+      "system_id": "5z5v_90_318_protein",
+      "pdb_id": "5z5v",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5z5v_90_318_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5z5v_90_318_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 318
+    },
+    {
+      "system_id": "2hvx_8_391_protein",
+      "pdb_id": "2hvx",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2hvx_8_391_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2hvx_8_391_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 391
+    },
+    {
+      "system_id": "4lgu_12_307_protein",
+      "pdb_id": "4lgu",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4lgu_12_307_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4lgu_12_307_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 307
+    },
+    {
+      "system_id": "1k6c_79_500_protein",
+      "pdb_id": "1k6c",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1k6c_79_500_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1k6c_79_500_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 500
+    },
+    {
+      "system_id": "3v49_87_469_protein",
+      "pdb_id": "3v49",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/3v49_87_469_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/3v49_87_469_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 469
+    },
+    {
+      "system_id": "4or6_17_279_protein",
+      "pdb_id": "4or6",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4or6_17_279_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4or6_17_279_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 2,
+      "qm_real_atoms": 279
+    },
+    {
+      "system_id": "5evz_46_297_protein",
+      "pdb_id": "5evz",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5evz_46_297_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5evz_46_297_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 297
+    },
+    {
+      "system_id": "1bzy_50_277_protein",
+      "pdb_id": "1bzy",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1bzy_50_277_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1bzy_50_277_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 277
+    },
+    {
+      "system_id": "4xv1_94_431_protein",
+      "pdb_id": "4xv1",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/4xv1_94_431_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/4xv1_94_431_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 431
+    },
+    {
+      "system_id": "1ysi_11_356_protein",
+      "pdb_id": "1ysi",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1ysi_11_356_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1ysi_11_356_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -2,
+      "qm_real_atoms": 356
+    },
+    {
+      "system_id": "5of0_1_469_protein",
+      "pdb_id": "5of0",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5of0_1_469_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5of0_1_469_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 469
+    },
+    {
+      "system_id": "2i1m_19_376_protein",
+      "pdb_id": "2i1m",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/2i1m_19_376_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/2i1m_19_376_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 376
+    },
+    {
+      "system_id": "1ctr_8_235_protein",
+      "pdb_id": "1ctr",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1ctr_8_235_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1ctr_8_235_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": -1,
+      "qm_real_atoms": 235
+    },
+    {
+      "system_id": "5tt3_71_287_protein",
+      "pdb_id": "5tt3",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/5tt3_71_287_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/5tt3_71_287_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 0,
+      "qm_real_atoms": 287
+    },
+    {
+      "system_id": "1mrs_81_420_protein",
+      "pdb_id": "1mrs",
+      "source_dir": "orca_raw/MD_gas_r2scan3c_protein_ESP_test_dir/1mrs_81_420_protein",
+      "existing_surface_dir": "esp/strict_unbound/systems/1mrs_81_420_protein",
+      "selection_tier": "primary",
+      "qm_charge_e": 1,
+      "qm_real_atoms": 420
+    }
+  ]
+}

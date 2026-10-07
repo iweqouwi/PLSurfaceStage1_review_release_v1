@@ -1,0 +1,100 @@
+# PaiNN fine-tuning on wB97X-D4/def2-TZVP density data.
+# The r2SCAN-3c checkpoint initializes model weights only. Training state is
+# reset, and no deployment-time element routing or near-core mask is used.
+run:
+  seed: 42
+  epochs: 37
+  nprocs: 1
+  gpu_ids: [0]
+  gpu_memory_threshold_mb: 4096
+  log_dir: experiments/wb97xd4_tzvp_finetune_final/runs/painn_wb97xd4_def2_tzvp_finetune
+  checkpoint_path: models/r2scan3c_painn_paper_archive/checkpoint.pt
+  log_steps: 50
+
+data:
+  data_root: ${PLSURFACE_DATA_ROOT}/hdf5/wb97xd4_def2_tzvp
+  split_file: experiments/wb97xd4_tzvp_finetune_final/manifests/training/wb97xd4_tzvp_pdb_group_element_stratified_seed42_90_10.json
+  val_frac: 0.01
+  batch_size: 2
+  val_batch_size: 1
+  train_probes: 3000
+  val_probes: 65000
+  test_probes: 66000
+  train_workers: 0
+  val_workers: 0
+  pin_memory: false
+
+graph:
+  cutoff: 4.0
+
+model:
+  backbone: painn
+  qmmm_field:
+    mm_eps: 1.0e-8
+    mm_field_chunk_size: 1024
+    field_transform_mode: asinh_rescaled
+    field_center_mode: qm_mean
+    field_v_scale: 10.0
+    field_e_scale: 1.0
+    field_feature_clip: 6.0
+    use_mm_field_embedding: true
+    use_potential_gauge_residual: true
+  painn:
+    num_interactions: 3
+    hidden_size: 128
+    distance_embedding_size: null
+    output_bias_init: -1.0
+    probe_decoder:
+      color_hidden: 256
+      color_dropout: 0.0
+
+loss:
+  compute_probe_grad: false
+  eps: 1.0e-8
+  huber_delta: 0.1
+  rho_log_min: -20.0
+  rho_log_max: 7.0
+  log_rho_bound_mode: soft
+  log_rho_bound_tau: 0.25
+  w_rho: 50.0
+  w_grad: 0.0
+  w_sign: 0.0
+
+optimizer:
+  lr: 1.0e-5
+  weight_decay: 1.0e-6
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+  impl: foreach
+
+scheduler:
+  beta: 10000
+  alpha: 0.5
+
+trainable:
+  policy: probe_density
+  color_head_name_tokens: [head_color, color_classifier]
+
+memory:
+  activation_checkpoint: true
+  checkpoint_atom_threshold: 100
+  checkpoint_mm_threshold: 6000
+
+precision:
+  amp_precision: fp32
+  amp_loss_policy: fp32_loss
+  float32_matmul_precision: highest
+
+resume:
+  load_model: true
+  load_optimizer: false
+  load_scheduler: false
+  load_criterion: false
+  reset_step: true
+  inherit_best_metrics: false
+  inherit_optimizer_lr: false
+  skip_model_key_tokens: []
+
+validation:
+  grad_metrics: false
+  color_metrics: false

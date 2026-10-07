@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "pdb_ids": 715,
+    "systems": 715
+  },
+  "created_at_utc": "2026-08-12T16:54:25.698885+00:00",
+  "description": "Frozen 715-system PDB-disjoint TIP3P/r2SCAN-3c applicability-domain test partition.",
+  "index_file": "tip3p_applicability_domain_test_715_indices.json",
+  "packaged_hdf5_relative_path": "${PLSURFACE_DATA_ROOT}/hdf5/qmfield_tip3p_r2scan3c_test_715.h5",
+  "partition": "test",
+  "pdb_id_file": "tip3p_applicability_domain_test_715_pdbids.tsv",
+  "schema": "plsurface-tip3p-applicability-domain-test-v1",
+  "selection_contract": "Create the single-file HDF5 by applying reader_index exactly once to the original sorted shard/group inventory. Verify its sorted group names against system_key; never apply reader_index to the packaged single-file HDF5.",
+  "source_dataset_manifest": "../training/dataset_manifest_applicability_domain_715.json",
+  "source_dataset_manifest_sha256": "7e63d67e855143a9d342ed72f664dbc9daa9dc35683c2aadeb27c90a153bf397",
+  "source_split_file": "../training/split_applicability_domain_715.json",
+  "source_split_sha256": "2405ebf103206123aca5eb6e5b5206e8f8714e0ceaef6e51ce92ad68f3f477ff",
+  "usage_note": "The single-file HDF5 named in DATA_LAYOUT.md contains exactly these systems. This file preserves the original source-reader indices for auditability; it is not a split file to be applied to the packaged single-file HDF5."
+}

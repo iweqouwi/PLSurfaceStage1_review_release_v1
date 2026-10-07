@@ -1,0 +1,74 @@
+{
+  "_comment": "基础 QMField HDF5 固化配置。坐标单位固定为 Å，电子结构性质固定为原子单位；不要再兼容旧 e/Å 数据。",
+  "paths": {
+    "_comment": "输入/输出路径。已有 qmmm_region.json 会直接复用；缺失时默认从完整 ORCA 原始文件自动重建。",
+    "data_dir": "/mnt/nas/hk/Protein-Ligand_quantum_complex/PLSurfaceStage1_release_v1/orca_raw/MD_gas_r2scan3c_complex_dir",
+    "output_dir": "/mnt/nas/hk/Protein-Ligand_quantum_complex/PLSurfaceStage1_release_v1/hdf5/r2scan3c_base",
+    "file_prefix": "qmfield_",
+    "manifest_name": "qmmm_region.json",
+    "build_missing_manifests": true,
+    "sto_table": "/home/hk/project/PLSurfaceStage1/data/free_atom_sto.h5"
+  },
+  "hardware": {
+    "_comment": "CPU producer 负责采样、rho_pro 和可选 chk 预加载；每个 GPU worker 只拷贝一次 dm_real，并复用同一个 WavefunctionContext。",
+    "num_cpu_workers": 6,
+    "gpu_ids": [0, 1, 2, 3],
+    "task_queue_size": 64,
+    "preloaded_task_queue_size": 6,
+    "write_queue_size": 16,
+    "preload_wavefunction_in_cpu": true,
+    "precompute_rho_pro_in_cpu": true,
+    "rho_grad_batch_size": 30000,
+    "hessian_batch_size": 10000,
+    "min_rho_grad_batch_size": 1024,
+    "min_hessian_batch_size": 256
+  },
+  "storage": {
+    "_comment": "每个体系先写 complete=false，全部字段成功后再置 true；resume 时会跳过 complete=true 的体系并清理 incomplete group。",
+    "max_items_per_file": 1000,
+    "overwrite_existing_groups": false,
+    "cleanup_incomplete_on_resume": true
+  },
+  "sampling": {
+    "_comment": "基础分布保持已验证的区域权重：既覆盖分子内部密度，也覆盖片段界面和表面区域。",
+    "target_total_points": 60000,
+    "voxel_size_angs": 0.12,
+    "seed": 20260855,
+    "component_policy": "connected_components",
+    "region_fractions": {
+      "core_shell": 0.12,
+      "bond_tube": 0.13,
+      "contact_nci": 0.30,
+      "qm_surface": 0.10,
+      "qm_body": 0.30,
+      "background": 0.05
+    },
+    "contact_vdw_scale": 1.5,
+    "contact_rho_pro_max_au": 0.15,
+    "background_min_norm_vdw": 1.35,
+    "background_max_norm_vdw": 1.8,
+    "background_max_nearest_angs": 3.4,
+    "background_strategy": "near_field_low_density_shell",
+    "fill_shortfall": true,
+    "shortfall_fill_regions": ["contact_nci", "qm_body", "qm_surface", "bond_tube", "core_shell"],
+    "exclude_link_atoms_from_contact": false
+  },
+  "gradient_selection": {
+    "_comment": "只在界面和 QM 表面点监督梯度/RDG，避免把 GPU 时间浪费在不需要 Hessian 预筛的全量内部点上。",
+    "regions": ["contact_nci", "qm_surface"],
+    "definition": "region in {contact_nci, qm_surface}",
+    "applies_to": ["grad_rho", "rdg", "hessian_prescreen"]
+  },
+  "hessian_selection": {
+    "_comment": "Hessian 只在稀疏梯度点中按 rho/RDG 连续阈值筛选；selection_reason=1 表示 rho/RDG NCI 预筛命中。",
+    "rho_max_au": 0.10,
+    "rdg_max": 0.50,
+    "definition": "sparse gradient points with rho<=0.10 AND RDG<=0.50",
+    "applies_to": ["delta_g_inter", "hessian", "lambda2", "sign_lambda2_rho"]
+  },
+  "validation": {
+    "_comment": "要求 ORCA 计数一致，并在进入 GPU 前逐项校验 chk 与 manifest 的原子数、元素顺序和坐标。",
+    "require_orca_count_match": true,
+    "wavefunction_manifest_coord_tolerance_angs": 0.001
+  }
+}

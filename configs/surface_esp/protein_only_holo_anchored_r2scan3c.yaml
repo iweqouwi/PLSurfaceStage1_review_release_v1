@@ -1,0 +1,43 @@
+{
+  "schema": "plsurface-surface-esp-profile-v1",
+  "name": "protein_only_holo_anchored_r2scan3c",
+  "deployment": "deployments/r2scan3c_qmmm_ecp.yaml",
+  "state": {
+    "name": "protein_only_holo_anchored",
+    "semantics": "Protein-only QM/MM wavefunction at frozen holo receptor geometry. The holo ligand is a full-CIF geometry-only anchor for the ligand-facing SES patch; it is absent from QM density and MM/charge-shift ESP sources.",
+    "require_protein_system": true,
+    "require_no_qm_ligand": true,
+    "ligand_anchor_source": "cif_holo_reference_ligand",
+    "ligand_charge_exclusion_radius_angs": 0.25,
+    "qm_real_atoms_min": 200,
+    "qm_real_atoms_max": 500
+  },
+  "surface": {
+    "receptor_selection": "protein_only",
+    "probe_radius_angs": 1.5,
+    "msms_density": 3.0,
+    "core_cutoff_angs": 5.0,
+    "context_cutoff_angs": 8.0,
+    "sample_spacing_angs": 1.0
+  },
+  "numerics": {
+    "device": "cuda:0",
+    "grid_level": null,
+    "grid_backend": "gpu4pyscf",
+    "grid_device": "cuda:0",
+    "coulomb_backend": "torch_cuda",
+    "coulomb_device": "cuda:0",
+    "taper_width_angs": 0.25,
+    "cpu_workers": 24,
+    "probe_batch_size": 2048,
+    "msms_binary": null
+  },
+  "reference": {
+    "enabled": true,
+    "core_rate": 1.0,
+    "context_rate": 1.0,
+    "backend": "gpu4pyscf",
+    "device": "cuda:0",
+    "point_batch_size": 2048
+  }
+}

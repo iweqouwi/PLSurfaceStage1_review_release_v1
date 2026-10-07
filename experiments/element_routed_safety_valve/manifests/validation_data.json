@@ -1,0 +1,128 @@
+{
+  "schema": "physics-trust-merged-validation-data-v1",
+  "definition": "Deduplicated concatenation of standard, light-element subcore, heavy-element subcore, and nearest-center-filtered extended outer validation shells.",
+  "selection_partition": "validation only",
+  "deduplication_key": "dataset_index, atom_index, nominal radius, direction id, rounded radial unit vector",
+  "source_components_before_cleanup": [
+    {
+      "logical_name": "standard_validation",
+      "size_bytes": 23472891,
+      "sha256": "148586edfc4c2dde6f0c585c567fe84ccc8aab3955aaaf53634a0b4420f7cd42"
+    },
+    {
+      "logical_name": "subcore_validation",
+      "size_bytes": 5439963,
+      "sha256": "7f0282a980763b7cb3279770be3280da22d46977ce6c184fc27e4b353152473a"
+    },
+    {
+      "logical_name": "heavy_subcore_validation",
+      "size_bytes": 7556824,
+      "sha256": "26baaee0612a9947799b653ac257499dc635666041ae23eccc459cf77d568eb9"
+    },
+    {
+      "logical_name": "extended_outer_validation",
+      "size_bytes": 11408262,
+      "sha256": "604f9ff5c20aa97cb865c2318c7bbc3ab4e72454b393e27af958896242c536da"
+    }
+  ],
+  "merged_file": "experiments/element_routed_safety_valve/data/validation_features.npz",
+  "merged_sha256": "b3b4a764a7d4fb3ea7bf8fd564b09ef863c35d9fba527fd45612dddd35a1400a",
+  "points": 408280,
+  "fields": [
+    "atom_index",
+    "center_id",
+    "central_matched_grad",
+    "central_matched_rho",
+    "central_sto_grad",
+    "central_sto_rho",
+    "dataset_index",
+    "direction_id",
+    "element",
+    "i_ecp_grad",
+    "i_ecp_rho",
+    "matched_promol_grad",
+    "matched_promol_rho",
+    "pdb_group",
+    "promol_grad",
+    "promol_rho",
+    "r_norm",
+    "r_norm_nominal",
+    "radial_ref_grad",
+    "radial_ref_rho",
+    "radial_unit",
+    "raw_grad_stable",
+    "raw_log",
+    "raw_log_grad_angs",
+    "raw_rho_stable",
+    "system_id",
+    "target",
+    "target_grad"
+  ],
+  "elements": {
+    "1": {
+      "points": 30720,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.20000000298023224
+    },
+    "6": {
+      "points": 30720,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.20000000298023224
+    },
+    "7": {
+      "points": 30720,
+      "pdb_groups": 7,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.20000000298023224
+    },
+    "8": {
+      "points": 30720,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.20000000298023224
+    },
+    "9": {
+      "points": 30720,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.20000000298023224
+    },
+    "15": {
+      "points": 50362,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.6000000238418579
+    },
+    "16": {
+      "points": 50904,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.6000000238418579
+    },
+    "17": {
+      "points": 51086,
+      "pdb_groups": 8,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.6000000238418579
+    },
+    "35": {
+      "points": 51147,
+      "pdb_groups": 6,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.6000000238418579
+    },
+    "53": {
+      "points": 51181,
+      "pdb_groups": 7,
+      "r_norm_nominal_min": 0.0010000000474974513,
+      "r_norm_nominal_max": 0.6000000238418579
+    }
+  },
+  "extended_outer_filter": {
+    "initial_points": 102400,
+    "retained_points": 101080,
+    "removed_non_nearest_points": 1320
+  }
+}

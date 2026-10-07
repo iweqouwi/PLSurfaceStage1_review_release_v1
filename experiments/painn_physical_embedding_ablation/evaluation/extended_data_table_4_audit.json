@@ -1,0 +1,247 @@
+{
+  "records": {
+    "full": {
+      "2026": {
+        "checkpoint": "models/extended_data_table_4/full/seed2026/checkpoint.pt",
+        "checkpoint_sha256": "322562a6fd64032e93be5b72e5822d3908d25dd1302e228b372197742340b778",
+        "nmape_percent": {
+          "all": 0.32430872590715193,
+          "ge_0p1": 0.30276910115538286,
+          "lt_0p1": 0.6612530681349452
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed2026_best_test.json",
+        "result_sha256": "fa8b0e2e3afb8ceaf5e057422988d200f06ca517053445cdf406abd90651861c"
+      },
+      "3407": {
+        "checkpoint": "models/extended_data_table_4/full/seed3407/checkpoint.pt",
+        "checkpoint_sha256": "4e6e26d7fe78afc8dcc6a2ac8f76e8aa6e4bb0fc134062c073c3306e88291db3",
+        "nmape_percent": {
+          "all": 0.30112185715438466,
+          "ge_0p1": 0.2777934757929737,
+          "lt_0p1": 0.6660477088000831
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed3407_best_test.json",
+        "result_sha256": "691196fc94e6e0ea9d3f2a19aeab8dc3fdcd5168440cd57fcbe7cd64d816ef03"
+      },
+      "42": {
+        "checkpoint": "models/extended_data_table_4/full/seed42/checkpoint.pt",
+        "checkpoint_sha256": "d9e3f3da4e2f28b065ac48fe7970b3bc96217f9b7f52ee34dedee8d77089e4f9",
+        "nmape_percent": {
+          "all": 0.3310392008371868,
+          "ge_0p1": 0.306804822290264,
+          "lt_0p1": 0.7101375595587542
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/full_seed42_best_test.json",
+        "result_sha256": "1dcf7e7a65ab372206372c65181d4bc81c9fbc01793b43f22cdcaca657af1d00"
+      }
+    },
+    "potential_only": {
+      "2026": {
+        "checkpoint": "models/extended_data_table_4/potential_only/seed2026/checkpoint.pt",
+        "checkpoint_sha256": "58c6e3013c3d249d05ea03b0ee708fde0623d0ba85684fecd80e878fdc804e93",
+        "nmape_percent": {
+          "all": 0.32145087252785237,
+          "ge_0p1": 0.2935391289818101,
+          "lt_0p1": 0.7580742430086663
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed2026_best_test.json",
+        "result_sha256": "27ece2973de48cfa0bb2a138cf4276e1a58d499f29e0d20bacada2f86335421b"
+      },
+      "3407": {
+        "checkpoint": "models/extended_data_table_4/potential_only/seed3407/checkpoint.pt",
+        "checkpoint_sha256": "927e562581ed7226a156d9891a919910589ed0a9c4aa2e750550c55fe4e6adf4",
+        "nmape_percent": {
+          "all": 0.31937915392300037,
+          "ge_0p1": 0.2908756241116607,
+          "lt_0p1": 0.7652598493268111
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed3407_best_test.json",
+        "result_sha256": "ca39292764aab692f2362e17e133ad690a64fd30acb7b48cb8ffb81e220d7e4f"
+      },
+      "42": {
+        "checkpoint": "models/extended_data_table_4/potential_only/seed42/checkpoint.pt",
+        "checkpoint_sha256": "87e0eb658326f8985eb3b7a8b8b10d334be8cac3396eeb6153bc7ea8621e2500",
+        "nmape_percent": {
+          "all": 0.31743182047395496,
+          "ge_0p1": 0.2890546085035689,
+          "lt_0p1": 0.7613365211435008
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/potential_only_seed42_best_test.json",
+        "result_sha256": "4f7b6a4a700666ed0aef7ad1678be381c739e1679cf469ee1b5a21aedefd4083"
+      }
+    },
+    "qm_only": {
+      "2026": {
+        "checkpoint": "models/extended_data_table_4/qm_only/seed2026/checkpoint.pt",
+        "checkpoint_sha256": "60d907f3aeaa41bfd3e819fdf09cca2c052d1116b4b0c3b448c253cf9af59fb2",
+        "nmape_percent": {
+          "all": 0.3812736273586395,
+          "ge_0p1": 0.33743947879897596,
+          "lt_0p1": 1.0669711592429414
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed2026_best_test.json",
+        "result_sha256": "c5ed7e5f4130b3187bb9b31560620d8afad554842fbf80560d8e1d86145f09f7"
+      },
+      "3407": {
+        "checkpoint": "models/extended_data_table_4/qm_only/seed3407/checkpoint.pt",
+        "checkpoint_sha256": "b56aa3abab8ca86c0444af3cf6559b5b93904343c14ab5f62d02490acdcbc263",
+        "nmape_percent": {
+          "all": 0.38052748881744813,
+          "ge_0p1": 0.33625800680793366,
+          "lt_0p1": 1.0730349530232384
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed3407_best_test.json",
+        "result_sha256": "2ce5fafc4ee01b10bbaf3b3aec2e9c125930b377c740ac5aaf537a705bd28dc2"
+      },
+      "42": {
+        "checkpoint": "models/extended_data_table_4/qm_only/seed42/checkpoint.pt",
+        "checkpoint_sha256": "b4864b46c8192be3a5255016437132c38198eaa6a33b9ff5fd7339c8f5dd4cfe",
+        "nmape_percent": {
+          "all": 0.41323906481215256,
+          "ge_0p1": 0.3689229319073076,
+          "lt_0p1": 1.1064762662703709
+        },
+        "result": "experiments/painn_physical_embedding_ablation/evaluation/best_checkpoint_test/qm_only_seed42_best_test.json",
+        "result_sha256": "1e6874bb3f23e0b8403feba34f9bb7495df5020b30f5a3cca21a383f33f08d69"
+      }
+    }
+  },
+  "schema": "plsurface-extended-data-table-4-audit-v1",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "status": "passed",
+  "summary": {
+    "full": {
+      "all": {
+        "mean": 0.31882326129957445,
+        "paper_rounded": [
+          0.3188,
+          0.0157
+        ],
+        "sample_std": 0.015694891039107723,
+        "values": [
+          0.3310392008371868,
+          0.32430872590715193,
+          0.30112185715438466
+        ]
+      },
+      "ge_0p1": {
+        "mean": 0.2957891330795402,
+        "paper_rounded": [
+          0.2958,
+          0.0157
+        ],
+        "sample_std": 0.01571478673578795,
+        "values": [
+          0.306804822290264,
+          0.30276910115538286,
+          0.2777934757929737
+        ]
+      },
+      "lt_0p1": {
+        "mean": 0.6791461121645942,
+        "paper_rounded": [
+          0.6791,
+          0.0269
+        ],
+        "sample_std": 0.026946233567340917,
+        "values": [
+          0.7101375595587542,
+          0.6612530681349452,
+          0.6660477088000831
+        ]
+      }
+    },
+    "potential_only": {
+      "all": {
+        "mean": 0.31942061564160257,
+        "paper_rounded": [
+          0.3194,
+          0.002
+        ],
+        "sample_std": 0.0020098467997751303,
+        "values": [
+          0.31743182047395496,
+          0.32145087252785237,
+          0.31937915392300037
+        ]
+      },
+      "ge_0p1": {
+        "mean": 0.2911564538656799,
+        "paper_rounded": [
+          0.2912,
+          0.0023
+        ],
+        "sample_std": 0.0022554112691476197,
+        "values": [
+          0.2890546085035689,
+          0.2935391289818101,
+          0.2908756241116607
+        ]
+      },
+      "lt_0p1": {
+        "mean": 0.7615568711596594,
+        "paper_rounded": [
+          0.7616,
+          0.0036
+        ],
+        "sample_std": 0.0035978674429523443,
+        "values": [
+          0.7613365211435008,
+          0.7580742430086663,
+          0.7652598493268111
+        ]
+      }
+    },
+    "qm_only": {
+      "all": {
+        "mean": 0.3916800603294134,
+        "paper_rounded": [
+          0.3917,
+          0.0187
+        ],
+        "sample_std": 0.01867437244985057,
+        "values": [
+          0.41323906481215256,
+          0.3812736273586395,
+          0.38052748881744813
+        ]
+      },
+      "ge_0p1": {
+        "mean": 0.34754013917140575,
+        "paper_rounded": [
+          0.3475,
+          0.0185
+        ],
+        "sample_std": 0.018527461723244983,
+        "values": [
+          0.3689229319073076,
+          0.33743947879897596,
+          0.33625800680793366
+        ]
+      },
+      "lt_0p1": {
+        "mean": 1.0821607928455168,
+        "paper_rounded": [
+          1.0822,
+          0.0213
+        ],
+        "sample_std": 0.021274963799230728,
+        "values": [
+          1.1064762662703709,
+          1.0669711592429414,
+          1.0730349530232384
+        ]
+      }
+    }
+  },
+  "systems_per_run": 6108,
+  "valid_probe_counts": {
+    "all": 67187568,
+    "ge_0p1": 16650088,
+    "lt_0p1": 50537480
+  }
+}

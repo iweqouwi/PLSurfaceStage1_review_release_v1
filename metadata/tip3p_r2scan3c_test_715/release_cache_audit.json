@@ -1,0 +1,53 @@
+{
+  "charge3net_zero_shot": {
+    "cache_audit": "metadata/charge3net_zero_shot_base/cache_audit.json",
+    "cache_audit_sha256": "0585ebb70aa7b92e2e1c5e7a74d318054557fde732529fe92afa14fefbf17816",
+    "cache_format": "per_pdb_float32_npy",
+    "cache_path": "density/ChargeE3Net (base)",
+    "cache_systems": 715,
+    "checkpoint_sha256": "98ae244bf24fab324d133153ed99bb9484edb2fc2dbf9b59e9f58b084b40da65",
+    "density_nmape_pct": 0.44733985070443283,
+    "frozen_hdf5_sha256": "bc3b7f535b1f4e0592569b75569ecc3de8c5852d10accf8b3c791f19a2dacf98",
+    "metrics_metadata": "metadata/charge3net_zero_shot_base/metrics.json",
+    "metrics_metadata_sha256": "b2520f7e5ab774dc8d5d50b0ff57a1be39214e23b5b70078d9a5b9b266dc1362",
+    "npy_recomputation_matches_online_accumulators": true,
+    "ordered_filename_and_payload_sha256": "d1712b952b6f36584d3233b2cb556435fcfebec35542348d9741ed95ee56458a"
+  },
+  "charge3net_zero_shot_cache_included": true,
+  "charge3net_zero_shot_rule": "Use models/r2scan3c_charge3net_paper_archive/checkpoint.pt; complete 715-system per-PDB float32 NPY cache is at density/ChargeE3Net (base).",
+  "date": "2026-08-14",
+  "density_roles": {
+    "ChargeE3Net (base)": 715,
+    "ChargeE3Net (fine-tuned)": 715,
+    "PaiNN (base)": 715,
+    "PaiNN (fine-tuned)": 715
+  },
+  "nci_fields": [
+    "density_gradient_mask",
+    "density_gradient_prediction",
+    "density_gradient_target",
+    "density_prediction",
+    "density_target",
+    "density_valid_mask",
+    "nci_hessian_mask",
+    "nci_lambda2_target",
+    "nci_rdg_mask",
+    "nci_rdg_target",
+    "nci_sign_prediction",
+    "nearest_atomic_number",
+    "nearest_norm_vdw",
+    "probe_region_id",
+    "probe_source",
+    "raw_log_rho",
+    "selected_probe_index"
+  ],
+  "nci_files_per_field": 715,
+  "nci_role": "PaiNN (fine-tuned)",
+  "painn_base_checkpoint_sha256": "7cb14837ced2b18f4f658ab7938af3b11244730aeb58cedf047c12a4515d0e1b",
+  "painn_base_copy_verification": "all 715 destination arrays exactly equal the local GPU rerun arrays",
+  "painn_base_ordered_filename_and_payload_sha256": "ef0bbd7e3acdb53efc2c2366a90a3f7846cd4b1122a5fe76943743b3b014cfcd",
+  "pdb_coverage_identical_across_all_roles_and_fields": true,
+  "schema": "plsurface-tip3p-npy-release-cache-audit-v1",
+  "status": "passed",
+  "total_npy_files": 15015
+}
