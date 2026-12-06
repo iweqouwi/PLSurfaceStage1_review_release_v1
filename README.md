@@ -32,3 +32,9 @@ YAML descriptions are in
 The existing Surface ESP and Extended Data Table 4 workflows remain in their
 original directories and are intentionally outside this compact release
 catalog.
+
+## License
+
+Original code, configuration and model checkpoints in this repository are
+released under the MIT License (see [LICENSE](LICENSE)). Vendored third-party
+components under `third_party/` retain their own license terms.
